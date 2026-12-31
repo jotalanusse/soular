@@ -1,0 +1,157 @@
+---
+source: crates/inspect/tests/inspect/snapshots.rs
+assertion_line: 154
+description: soular-inspect string-tables 160768106.dem
+---
+{
+  "data": {
+    "items": [
+      {
+        "created_row_count": 1,
+        "message_count": 1,
+        "row_count": 1,
+        "table_id": 0,
+        "table_name": "genericprecache",
+        "total_value_size_bytes": 1,
+        "updated_row_count": 0
+      },
+      {
+        "created_row_count": 198,
+        "message_count": 64,
+        "row_count": 198,
+        "table_id": 1,
+        "table_name": "instancebaseline",
+        "total_value_size_bytes": 36592,
+        "updated_row_count": 0
+      },
+      {
+        "created_row_count": 64,
+        "message_count": 12,
+        "row_count": 64,
+        "table_id": 2,
+        "table_name": "userinfo",
+        "total_value_size_bytes": 80,
+        "updated_row_count": 15
+      },
+      {
+        "created_row_count": 1,
+        "message_count": 1,
+        "row_count": 1,
+        "table_id": 3,
+        "table_name": "server_query_info",
+        "total_value_size_bytes": 4,
+        "updated_row_count": 0
+      },
+      {
+        "created_row_count": 835,
+        "message_count": 108,
+        "row_count": 835,
+        "table_id": 4,
+        "table_name": "EntityNames",
+        "total_value_size_bytes": 0,
+        "updated_row_count": 0
+      },
+      {
+        "created_row_count": 5,
+        "message_count": 1,
+        "row_count": 5,
+        "table_id": 5,
+        "table_name": "EffectDispatch",
+        "total_value_size_bytes": 0,
+        "updated_row_count": 0
+      },
+      {
+        "created_row_count": 0,
+        "message_count": 0,
+        "row_count": 0,
+        "table_id": 6,
+        "table_name": "VguiScreen",
+        "total_value_size_bytes": 0,
+        "updated_row_count": 0
+      },
+      {
+        "created_row_count": 0,
+        "message_count": 0,
+        "row_count": 0,
+        "table_id": 7,
+        "table_name": "InfoPanel",
+        "total_value_size_bytes": 0,
+        "updated_row_count": 0
+      },
+      {
+        "created_row_count": 2,
+        "message_count": 1,
+        "row_count": 2,
+        "table_id": 8,
+        "table_name": "Scenes",
+        "total_value_size_bytes": 0,
+        "updated_row_count": 0
+      },
+      {
+        "created_row_count": 14,
+        "message_count": 1,
+        "row_count": 14,
+        "table_id": 9,
+        "table_name": "AnimTaskTypes",
+        "total_value_size_bytes": 0,
+        "updated_row_count": 0
+      },
+      {
+        "created_row_count": 81,
+        "message_count": 15,
+        "row_count": 81,
+        "table_id": 10,
+        "table_name": "AnimAssetData",
+        "total_value_size_bytes": 266841,
+        "updated_row_count": 0
+      },
+      {
+        "created_row_count": 1940,
+        "message_count": 42840,
+        "row_count": 1940,
+        "table_id": 11,
+        "table_name": "ActiveModifiers",
+        "total_value_size_bytes": 55880,
+        "updated_row_count": 73211
+      },
+      {
+        "created_row_count": 1940,
+        "message_count": 40478,
+        "row_count": 1940,
+        "table_id": 12,
+        "table_name": "ActiveModifierHotEntries",
+        "total_value_size_bytes": 15520,
+        "updated_row_count": 79093
+      },
+      {
+        "created_row_count": 0,
+        "message_count": 0,
+        "row_count": 0,
+        "table_id": 13,
+        "table_name": "ResponseKeys",
+        "total_value_size_bytes": 0,
+        "updated_row_count": 0
+      },
+      {
+        "created_row_count": 109,
+        "message_count": 90,
+        "row_count": 109,
+        "table_id": 14,
+        "table_name": "CombatLogNames",
+        "total_value_size_bytes": 0,
+        "updated_row_count": 0
+      }
+    ],
+    "last_tick": 103959,
+    "limit": 100,
+    "offset": 0,
+    "returned": 15,
+    "row_change_count": 157509,
+    "seen_slot_count": 14,
+    "total_matching": 15,
+    "view": "summary"
+  },
+  "game_version": 6962,
+  "soular_version": "[soular_version]",
+  "subcommand": "string-tables"
+}

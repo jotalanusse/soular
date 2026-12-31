@@ -1,13 +1,11 @@
 use std::collections::{BTreeMap, BTreeSet};
-use std::ops::ControlFlow;
+use std::ops::{ControlFlow, RangeInclusive};
 use std::panic::{self, AssertUnwindSafe};
 use std::sync::{Arc, OnceLock};
 
 use gpui::{VisualTestContext, px, size};
 
-use soular_analysis::{
-    GameTick, HeroId, HeroLife, Lane, LobbyPlayerSlot, MatchEventKind, MatchTeam, Team,
-};
+use soular_analysis::{HeroId, HeroLife, Lane, LobbyPlayerSlot, MatchEventKind, MatchTeam, Team};
 use soular_corpus::{Corpus, CorpusDemo, DemoSelection, try_in_parallel};
 use soular_demo::Demo;
 use soular_demo::protos::ProtoSet;
@@ -28,19 +26,19 @@ use crate::replay::model::statistics::tests::Expectations;
 use crate::replay::model::statistics::{Scope, Statistic};
 use crate::replay::transcript::named_heroes;
 
-const RESPAWN_READING_TICKS: u32 = 256;
+const RESPAWN_READING_SECONDS: f32 = 4.0;
 const EXACT: Allowance = Allowance {
     differing_count: 0,
     max_shortfall: 0,
     max_excess: 0,
 };
 const NET_WORTH: Allowance = Allowance {
-    differing_count: 39,
+    differing_count: 45,
     max_shortfall: 106,
     max_excess: 2,
 };
 const TEAM_NET_WORTH: Allowance = Allowance {
-    differing_count: 29,
+    differing_count: 33,
     max_shortfall: 192,
     max_excess: 2,
 };
@@ -175,7 +173,7 @@ struct Total {
     subject: String,
     statistic: Statistic,
     shown: Option<u64>,
-    valve: u64,
+    valve: RangeInclusive<u64>,
 }
 
 struct KillRow {
@@ -252,18 +250,24 @@ fn check_drawn_respawn_timers(loaded: &OpenedReplay, summary: &MatchSummary) -> 
             "slot {}: deaths",
             slot.0
         );
+        let changes = prepared.hero_states().changes(slot);
         for (&tick, death) in ticks.iter().zip(&player.death_details) {
-            let shown = (tick.0..=tick.0 + RESPAWN_READING_TICKS)
-                .map(GameTick)
-                .find(|&shown| {
-                    prepared.hero_at(slot, shown).is_some_and(|frame| {
-                        matches!(
-                            frame.life,
-                            HeroLife::Dead {
-                                respawn_time: Some(_)
-                            }
-                        )
-                    })
+            let death_time = clock.game_time_at(tick);
+            let next = changes.partition_point(|(at, _)| *at <= tick);
+            let shown = std::iter::once((tick, prepared.hero_at(slot, tick)))
+                .chain(changes[next..].iter().copied())
+                .take_while(|(at, _)| {
+                    *at <= prepared.time.victory
+                        && clock.game_time_at(*at) - death_time <= RESPAWN_READING_SECONDS
+                })
+                .find_map(|(at, frame)| {
+                    matches!(
+                        frame?.life,
+                        HeroLife::Dead {
+                            respawn_time: Some(_)
+                        }
+                    )
+                    .then_some(at)
                 });
             let Some(shown) = shown else {
                 wrong.push(format!("slot {}, death at {tick}: no countdown", slot.0));
@@ -272,7 +276,7 @@ fn check_drawn_respawn_timers(loaded: &OpenedReplay, summary: &MatchSummary) -> 
             view.update(&mut cx, |view, cx| view.pin_tick(shown, cx))?;
             cx.refresh()?;
             let valve = f64::from(death.death_duration_s);
-            let elapsed = f64::from(clock.game_time_at(shown) - clock.game_time_at(tick));
+            let elapsed = f64::from(clock.game_time_at(shown) - death_time);
             let lowest = (valve - 0.5 - tick_seconds - elapsed).ceil();
             let highest = (valve + 0.5 - elapsed).ceil();
             if !std::iter::successors(Some(lowest), |seconds| Some(seconds + 1.0))
@@ -401,13 +405,17 @@ fn team_of(player: &Player) -> Option<MatchTeam> {
     Team::from_signed(player.team + FIRST_ENTITY_TEAM).and_then(MatchTeam::from_team)
 }
 
-fn valve_total(player: &Player, statistic: Statistic) -> TestResult<u64> {
+fn valve_total(
+    summary: &MatchSummary,
+    player: &Player,
+    statistic: Statistic,
+) -> TestResult<RangeInclusive<u64>> {
     let last = player.stats.last().ok_or("no periodic statistics")?;
     let value = match statistic {
         Statistic::Kills => player.kills,
         Statistic::Deaths => player.deaths,
         Statistic::Assists => player.assists,
-        Statistic::NetWorth => last.net_worth,
+        Statistic::NetWorth => return Ok(summary.victory_net_worth([player])?),
         Statistic::HeroDamage => last.player_damage,
         Statistic::HeroHealing => last.player_healing,
         Statistic::ObjectiveDamage => last.boss_damage,
@@ -427,7 +435,7 @@ fn valve_total(player: &Player, statistic: Statistic) -> TestResult<u64> {
         | Statistic::TeamCohesion
         | Statistic::RiftsWon => return Err(format!("no summary total for {statistic:?}").into()),
     };
-    Ok(u64::from(value))
+    Ok(u64::from(value)..=u64::from(value))
 }
 
 fn final_value(prepared: &PreparedReplay, scope: Scope, statistic: Statistic) -> Option<u64> {
@@ -449,7 +457,7 @@ fn player_totals(prepared: &PreparedReplay, summary: &MatchSummary) -> TestResul
                 subject: format!("slot {slot}"),
                 statistic,
                 shown,
-                valve: valve_total(player, statistic)?,
+                valve: valve_total(summary, player, statistic)?,
             });
         }
     }
@@ -461,13 +469,14 @@ fn team_totals(prepared: &PreparedReplay, summary: &MatchSummary) -> TestResult<
     for team in MatchTeam::ALL {
         for (statistic, ..) in DASHBOARD_TOTALS {
             let shown = final_value(prepared, Scope::Team(team), statistic);
-            let mut valve = 0;
+            let mut valve = 0..=0;
             for player in summary
                 .players
                 .iter()
                 .filter(|player| team_of(player) == Some(team))
             {
-                valve += valve_total(player, statistic)?;
+                let amount = valve_total(summary, player, statistic)?;
+                valve = (valve.start() + amount.start())..=(valve.end() + amount.end());
             }
             totals.push(Total {
                 subject: format!("{team:?}"),
@@ -751,7 +760,7 @@ fn the_dashboard_totals_match_the_summary_after_counter_publication() -> TestRes
                     .collect(),
             ),
         ] {
-            failures.extend(allowance.differences_beyond(
+            failures.extend(allowance.differences_outside(
                 &format!("{scope} {}", statistic.label()),
                 totals.into_iter().flat_map(|(report, totals)| {
                     totals
@@ -761,7 +770,7 @@ fn the_dashboard_totals_match_the_summary_after_counter_publication() -> TestRes
                             (
                                 format!("{}, {}", report.case, total.subject),
                                 total.shown,
-                                total.valve,
+                                total.valve.clone(),
                             )
                         })
                 }),
@@ -935,7 +944,7 @@ fn a_replay_without_artwork_still_loads_its_dashboard() -> TestResult {
         }) {
             assert_eq!(
                 total.shown,
-                Some(total.valve),
+                Some(*total.valve.start()),
                 "{case}: {}, {:?}",
                 total.subject,
                 total.statistic

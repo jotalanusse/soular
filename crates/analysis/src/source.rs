@@ -1,4 +1,5 @@
 mod collector;
+mod egg_souls;
 mod match_start;
 mod melee;
 mod messages;
@@ -109,9 +110,7 @@ pub(crate) fn read(input: impl Read, plan: &ReplayPlan) -> Result<ReplayAnalysis
         FrameReader::new(input).map_err(soular_demo::DemoError::from)?,
         options(&classes, plan),
     )?;
-    scan(reader, collector, classes.len(), plan, |_| {
-        ControlFlow::Continue(())
-    })
+    scan(reader, collector, plan, |_| ControlFlow::Continue(()))
 }
 
 pub(crate) fn analyze_demo(
@@ -122,7 +121,7 @@ pub(crate) fn analyze_demo(
     let collector = Collector::new(plan);
     let classes = collector.classes(plan);
     let reader = demo.into_entity_reader(options(&classes, plan));
-    scan(reader, collector, classes.len(), plan, progress)
+    scan(reader, collector, plan, progress)
 }
 
 fn options(classes: &[&str], plan: &ReplayPlan) -> EntityOptions {
@@ -139,7 +138,6 @@ fn options(classes: &[&str], plan: &ReplayPlan) -> EntityOptions {
 fn scan(
     mut reader: EntityReader<impl Read>,
     mut collector: Collector,
-    entity_class_count: usize,
     plan: &ReplayPlan,
     mut progress: impl FnMut(ScanProgress) -> ControlFlow<()>,
 ) -> Result<ReplayAnalysis, AnalysisError> {
@@ -147,10 +145,7 @@ fn scan(
     let proto_set = reader.message_reader().proto_set();
     let messages = Messages::new(proto_set, &collector, plan)?;
     let mut start = StartReader::for_plan(plan, reader.message_reader())?;
-    let mut statistics = ScanStatistics {
-        entity_class_count,
-        ..Default::default()
-    };
+    let mut statistics = ScanStatistics::default();
     let mut last_tick = GameTick(0);
     let mut bounds: Option<MatchBounds> = None;
     let mut next_progress_bytes = 0;

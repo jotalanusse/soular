@@ -93,6 +93,14 @@ impl Entities {
         })
     }
 
+    /// Number of classes in this schema selected for field decoding.
+    pub fn selected_class_count(&self) -> usize {
+        self.is_class_decoded
+            .iter()
+            .filter(|&&selected| selected)
+            .count()
+    }
+
     pub fn schema(&self) -> &Arc<Schema> {
         &self.schema
     }

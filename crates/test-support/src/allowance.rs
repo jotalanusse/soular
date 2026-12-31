@@ -16,19 +16,33 @@ impl Allowance {
         check: &str,
         comparisons: impl IntoIterator<Item = (String, Option<u64>, u64)>,
     ) -> Option<String> {
+        self.differences_outside(
+            check,
+            comparisons
+                .into_iter()
+                .map(|(case, ours, valve)| (case, ours, valve..=valve)),
+        )
+    }
+
+    /// Check the gap to the nearest endpoint when Valve publishes two readings.
+    pub fn differences_outside(
+        self,
+        check: &str,
+        comparisons: impl IntoIterator<Item = (String, Option<u64>, std::ops::RangeInclusive<u64>)>,
+    ) -> Option<String> {
         let mut differences = Vec::new();
         let mut outside = Vec::new();
         for (case, ours, valve) in comparisons {
             let Some(ours) = ours else {
-                outside.push(format!("{case}: no value, Valve {valve}"));
+                outside.push(format!("{case}: no value, Valve {valve:?}"));
                 continue;
             };
-            if ours == valve {
+            if valve.contains(&ours) {
                 continue;
             }
-            let line = format!("{case}: ours {ours}, Valve {valve}");
-            if valve.saturating_sub(ours) > self.max_shortfall
-                || ours.saturating_sub(valve) > self.max_excess
+            let line = format!("{case}: ours {ours}, Valve {valve:?}");
+            if valve.start().saturating_sub(ours) > self.max_shortfall
+                || ours.saturating_sub(*valve.end()) > self.max_excess
             {
                 outside.push(line.clone());
             }

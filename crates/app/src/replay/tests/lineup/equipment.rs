@@ -88,14 +88,9 @@ fn check_tile_paint(
     })
 }
 
-fn check_shop_names(build: GameVersion) -> TestResult {
+fn check_shop_names(build: GameVersion, expected: &[(&str, &str)]) -> TestResult {
     let images = crate::artwork::shop_item_images(build);
-    for (definition, name) in [
-        ("upgrade_medic_bullets", "Restorative Shot"),
-        ("upgrade_endurance", "Extra Regen"),
-        ("upgrade_close_range", "Close Quarters"),
-        ("upgrade_weapon_backstabber", "Stalker"),
-    ] {
+    for &(definition, name) in expected {
         let item = images
             .iter()
             .find(|image| image.definition == definition)
@@ -103,6 +98,20 @@ fn check_shop_names(build: GameVersion) -> TestResult {
         assert_eq!(item.name_english.as_deref(), Some(name), "{definition}");
     }
     Ok(())
+}
+
+#[test]
+fn seasonal_shop_tooltips_distinguish_the_hatched_item() -> TestResult {
+    check_shop_names(
+        GameVersion(6965),
+        &[
+            ("upgrade_six_geese_a_laying", "Six Geese A-Laying"),
+            (
+                "upgrade_six_geese_a_laying_hatched",
+                "Six Geese A-Laying (Hatched)",
+            ),
+        ],
+    )
 }
 
 #[test]
@@ -115,7 +124,15 @@ fn lineup_sorts_by_shop_tier_and_seeks_across_purchases_and_sales() -> TestResul
     let Some(mut page) = ReplayPage::open_in(cx, LINEUP_PAGE_SIZE)? else {
         return Ok(());
     };
-    check_shop_names(page.prepared.game_version)?;
+    check_shop_names(
+        page.prepared.game_version,
+        &[
+            ("upgrade_medic_bullets", "Restorative Shot"),
+            ("upgrade_endurance", "Extra Regen"),
+            ("upgrade_close_range", "Close Quarters"),
+            ("upgrade_weapon_backstabber", "Stalker"),
+        ],
+    )?;
     let image_bounds = |visual: &mut VisualTestContext, name: &str| {
         visual.debug_bounds(crate::test_support::selector(format!(
             "lineup-item-image-9-{}",

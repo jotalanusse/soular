@@ -4,7 +4,7 @@ use std::path::Path;
 
 use soular_demo::Demo;
 use soular_demo::events::MessageSelection;
-use soular_demo::ids::{AccountId, GameTick, HeroId, LobbyPlayerSlot, MatchId, Tick};
+use soular_demo::ids::{AccountId, GameTick, HeroId, LobbyPlayerSlot, MatchId, StringToken, Tick};
 use soular_demo::protos::{ProtoSet, ProtobufMessage, decode, with_proto_set};
 
 use crate::MatchSummaryError;
@@ -146,6 +146,10 @@ impl MatchSummary {
                     last_hits: required(player.last_hits, "players.last_hits")?,
                     level: required(player.level, "players.level")?,
                     abandon_match_time_s: required(player.abandon_match_time_s, "players.abandon_match_time_s")?,
+                    unsold_items: player.items.iter()
+                        .filter(|item| item.sold_time_s == Some(0))
+                        .map(|item| required(item.item_id, "items.item_id").map(StringToken))
+                        .collect::<Result<_, _>>()?,
                     death_details,
                     power_up_buffs,
                     stats,
@@ -244,6 +248,8 @@ pub struct Player {
     pub level: u32,
     /// 0 when the player did not abandon.
     pub abandon_match_time_s: u32,
+    /// Item IDs with a sale time of zero in the final inventory.
+    pub unsold_items: Vec<StringToken>,
     /// In the order of `game_time_s`.
     pub death_details: Vec<Death>,
     pub power_up_buffs: Vec<PowerUpBuff>,

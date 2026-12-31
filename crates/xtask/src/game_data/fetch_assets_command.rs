@@ -29,6 +29,7 @@ pub(super) const ENGLISH_HERO_LOCALIZATION: &str =
     "game/citadel/resource/localization/citadel_heroes/citadel_heroes_english.txt";
 pub(super) const ENGLISH_ITEM_NAMES: &str =
     "game/citadel/resource/localization/citadel_gc_mod_names/citadel_gc_mod_names_english.txt";
+pub(super) const SEASONAL_ITEM_NAMES: &str = "game/citadel/resource/localization/citadel_christmas_items/citadel_christmas_items_english.txt";
 const FIRST_FILES: &[&str] = &[
     INDEX,
     STEAM_INFO,
@@ -98,6 +99,11 @@ impl<'listing> RequestedVersion<'listing> {
                 path.to_owned(),
                 request.require_file(path, 0, &listing_path)?,
             );
+        }
+        if let Some(source) = request.listing.get(SEASONAL_ITEM_NAMES) {
+            request
+                .files
+                .insert(SEASONAL_ITEM_NAMES.to_owned(), source.clone());
         }
         Ok(request)
     }
@@ -321,6 +327,7 @@ fn acquire_files(
 
 fn is_candidate_path(path: &str) -> bool {
     FIRST_FILES.contains(&path)
+        || path == SEASONAL_ITEM_NAMES
         || path
             .strip_prefix("game/citadel/pak01_")
             .and_then(|number| number.strip_suffix(".vpk"))
@@ -409,6 +416,13 @@ esac
         })
     }
 
+    fn installed_entry(root: &Path, path: &str, contents: &[u8]) -> TestResult<serde_json::Value> {
+        let target = root.join(path);
+        fs::create_dir_all(target.parent().ok_or("missing installed directory")?)?;
+        fs::write(target, contents)?;
+        Ok(listing_entry(path, contents))
+    }
+
     #[test]
     fn a_content_manifest_id_with_a_leading_zero_is_refused() -> TestResult {
         let directory = TemporaryDirectory::new("fetch-assets-leading-zero")?;
@@ -418,6 +432,47 @@ esac
             assert_eq!(read_versions(&path).is_ok(), is_valid, "{line}");
         }
         Ok(())
+    }
+
+    const SHARD: &[u8] = b"archive contents";
+
+    fn write_asset_listings(root: &Path, installation: &Path) -> TestResult<(String, String)> {
+        let index = vpk::tests::example_vpk()?;
+        let shard_hash = Sha1::from_content(SHARD).to_string();
+        let mut listing_files = Vec::new();
+        for &path in FIRST_FILES.iter().filter(|&&name| name != STEAM_INFO) {
+            let contents = if path == INDEX {
+                &index[..]
+            } else {
+                path.as_bytes()
+            };
+            listing_files.push(installed_entry(installation, path, contents)?);
+        }
+        fs::write(root.join(&shard_hash), SHARD)?;
+        let shard_path = shard_path(212);
+        listing_files.push(listing_entry(&shard_path, SHARD));
+        for (version, manifest) in [(GameVersion(10), "101"), (GameVersion(11), "102")] {
+            let info = format!("ServerVersion={version}\n");
+            let hash = Sha1::from_content(info.as_bytes());
+            fs::write(root.join(hash.to_string()), &info)?;
+            let mut files = listing_files.clone();
+            files.push(listing_entry(STEAM_INFO, info.as_bytes()));
+            if version == GameVersion(11) {
+                files.push(installed_entry(
+                    installation,
+                    SEASONAL_ITEM_NAMES,
+                    b"seasonal names",
+                )?);
+            }
+            fs::write(
+                root.join(format!("{manifest}.json")),
+                serde_json::to_vec(&serde_json::json!({
+                    "manifest_id": manifest,
+                    "files": files,
+                }))?,
+            )?;
+        }
+        Ok((shard_path, shard_hash))
     }
 
     #[test]
@@ -438,38 +493,7 @@ esac
             work_root: &work_root,
         };
 
-        let index = vpk::tests::example_vpk()?;
-        let shard = b"archive contents";
-        let shard_hash = Sha1::from_content(shard).to_string();
-        let mut listing_files = Vec::new();
-        for &path in FIRST_FILES.iter().filter(|&&name| name != STEAM_INFO) {
-            let contents = if path == INDEX {
-                &index[..]
-            } else {
-                path.as_bytes()
-            };
-            let target = installation.join(path);
-            fs::create_dir_all(target.parent().ok_or("missing installed directory")?)?;
-            fs::write(target, contents)?;
-            listing_files.push(listing_entry(path, contents));
-        }
-        fs::write(root.join(&shard_hash), shard)?;
-        let shard_path = shard_path(212);
-        listing_files.push(listing_entry(&shard_path, shard));
-        for (version, manifest) in [(GameVersion(10), "101"), (GameVersion(11), "102")] {
-            let info = format!("ServerVersion={version}\n");
-            let hash = Sha1::from_content(info.as_bytes());
-            fs::write(root.join(hash.to_string()), &info)?;
-            let mut files = listing_files.clone();
-            files.push(listing_entry(STEAM_INFO, info.as_bytes()));
-            fs::write(
-                root.join(format!("{manifest}.json")),
-                serde_json::to_vec(&serde_json::json!({
-                    "manifest_id": manifest,
-                    "files": files,
-                }))?,
-            )?;
-        }
+        let (shard_path, shard_hash) = write_asset_listings(root, &installation)?;
         let mut archive = AssetStore::new(&archive_root);
         let wrong_versions = BTreeMap::from([(GameVersion(11), "101".parse()?)]);
         assert!(
@@ -506,7 +530,7 @@ esac
         let job = read_text(&root.join("request"))?;
         assert_eq!(job, format!("101 {shard_path} {shard_hash}"));
         let store = Stores::new(&archive_root).asset_packages();
-        assert_eq!(soular_store::files(&store)?.len(), FIRST_FILES.len() + 2);
+        assert_eq!(soular_store::files(&store)?.len(), FIRST_FILES.len() + 3);
         let check = || {
             check_versions(
                 &mut AssetStore::new(&archive_root),
@@ -516,9 +540,9 @@ esac
         };
         check()?;
         let blob =
-            soular_game_data::source_path(&archive_root, &shard_path, Sha256::from_content(shard))?;
+            soular_game_data::source_path(&archive_root, &shard_path, Sha256::from_content(SHARD))?;
         soular_store::remove_object(&blob)?;
-        fs::write(blob, vec![0; shard.len()])?;
+        fs::write(blob, vec![0; SHARD.len()])?;
         assert!(check().is_err_and(|error| error.to_string().contains("SHA-256")));
         Ok(())
     }

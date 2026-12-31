@@ -17,7 +17,7 @@ use soular_ids::{GameVersion, HeroId};
 use crate::error::XtaskError;
 use crate::files::{read_text, write_line};
 use crate::game_data::fetch_assets_command::{
-    AssetStore, ENGLISH_HERO_LOCALIZATION, ENGLISH_ITEM_NAMES, INDEX, invalid,
+    AssetStore, ENGLISH_HERO_LOCALIZATION, INDEX, invalid,
 };
 use crate::game_data::import_presentation_command::compiled_path;
 
@@ -455,8 +455,6 @@ pub(in crate::game_data) fn verify(
             &path,
             ENGLISH_HERO_LOCALIZATION,
         )?;
-        let item_names =
-            super::localization_source(&mut archive, &archive_manifest, &path, ENGLISH_ITEM_NAMES)?;
         let catalog = Catalog::open(root, build).map_err(|e| invalid(&path, e.to_string()))?;
         let heroes = resource(&catalog, HEROES_RESOURCE_PATH, &path)?;
         let abilities = resource(&catalog, ABILITIES_RESOURCE_PATH, &path)?;
@@ -473,10 +471,9 @@ pub(in crate::game_data) fn verify(
         };
         source.heroes(released, &heroes, &abilities, &names, &mut coverage)?;
         source.objectives(&mut coverage)?;
-        let names = english_localization(&read_text(&item_names)?, |name| {
+        let names = super::item_names(&mut archive, &archive_manifest, &path, |name| {
             abilities.get(name).is_some()
-        })
-        .map_err(|error| invalid(&item_names, error.to_string()))?;
+        })?;
         coverage.shop_items += source.shop_items(&abilities, &names)?;
         if build == manifest.game_version {
             source.general_images()?;

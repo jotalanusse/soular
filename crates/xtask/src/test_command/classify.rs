@@ -37,6 +37,12 @@ pub(super) const RULES: &[Rule] = &[
     Rule::of("soular-entities", TestPattern::Every, Suite::Logic),
     Rule::in_binary(
         "soular-analysis",
+        "empty_slots",
+        TestPattern::Every,
+        Suite::Stats,
+    ),
+    Rule::in_binary(
+        "soular-analysis",
         "parry_rate",
         TestPattern::Every,
         Suite::Stats,

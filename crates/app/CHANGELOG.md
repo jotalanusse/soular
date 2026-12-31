@@ -1,3 +1,7 @@
+## 0.1.1
+
+- Added replay support for 16 more Deadlock builds, from 6938 through 6965.
+
 ## 0.1.0
 
 - Open a local Deadlock replay or drag it into **Replays**. Pause, change speed and jump to a fight from the timeline or the event list.

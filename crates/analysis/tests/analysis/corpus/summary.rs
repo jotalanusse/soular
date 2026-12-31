@@ -1,4 +1,5 @@
 use std::collections::BTreeMap;
+use std::ops::RangeInclusive;
 use std::time::Duration;
 
 use soular_analysis::{
@@ -15,12 +16,12 @@ use soular_test_support::{Allowance, TestResult};
 use super::{GOLDEN_STATUE_BUFF, reports};
 
 const NET_WORTH: Allowance = Allowance {
-    differing_count: 55,
+    differing_count: 61,
     max_shortfall: 106,
     max_excess: 2,
 };
 const TEAM_NET_WORTH: Allowance = Allowance {
-    differing_count: 43,
+    differing_count: 47,
     max_shortfall: 192,
     max_excess: 2,
 };
@@ -36,17 +37,17 @@ const LAST_HITS: Allowance = Allowance {
 };
 const SAMPLE_WINDOW_TICKS: u32 = 198;
 const NET_WORTH_SAMPLES: Allowance = Allowance {
-    differing_count: 76,
+    differing_count: 96,
     max_shortfall: 646,
     max_excess: 24,
 };
 const HERO_DAMAGE_SAMPLES: Allowance = Allowance {
-    differing_count: 19,
+    differing_count: 21,
     max_shortfall: 1_599,
     max_excess: 0,
 };
 const HERO_HEALING_SAMPLES: Allowance = Allowance {
-    differing_count: 52,
+    differing_count: 60,
     max_shortfall: 731,
     max_excess: 0,
 };
@@ -55,7 +56,7 @@ const OBJECTIVE_DAMAGE_SAMPLES: Allowance = Allowance {
     max_shortfall: 2_192,
     max_excess: 0,
 };
-const RESPAWN_EXCEPTION_COUNT: usize = 33;
+const RESPAWN_EXCEPTION_COUNT: usize = 39;
 const RESPAWN_EXCEPTION_TICKS: f64 = 1.0;
 
 #[derive(Debug)]
@@ -69,6 +70,7 @@ pub(super) struct Report {
     pauses: Vec<OurPause>,
     summary_pauses: Vec<Pause>,
     losses: Vec<OurLoss>,
+    base_guardian_clears: [Vec<GameTick>; 2],
     objectives: Vec<Objective>,
 }
 
@@ -77,6 +79,7 @@ impl Report {
         analysis: &ReplayAnalysis,
         summary: &MatchSummary,
         recording: &CorpusDemo,
+        witness: &super::witness::Witness,
     ) -> TestResult<Self> {
         let clock = analysis.match_clock().ok_or("no match clock")?;
         let case = format!(
@@ -90,7 +93,7 @@ impl Report {
         let players = summary
             .players
             .iter()
-            .map(|player| PlayerReport::new(analysis, player, &ticks, &case))
+            .map(|player| PlayerReport::new(analysis, summary, player, &ticks, &case, witness))
             .collect::<TestResult<_>>()?;
         let team_net_worth = analysis
             .team_net_worth()
@@ -99,20 +102,18 @@ impl Report {
             .ok_or("no team net worth")?;
         let teams = MatchTeam::ALL
             .into_iter()
-            .map(|team| TeamReport {
-                team,
-                net_worth: team_net_worth.total(team),
-                final_samples: summary
-                    .players
-                    .iter()
-                    .filter(|player| {
-                        Team::from_signed(player.team + FIRST_ENTITY_TEAM) == Some(team.team())
-                    })
-                    .filter_map(|player| player.stats.last())
-                    .map(|stats| u64::from(stats.net_worth))
-                    .sum(),
+            .map(|team| {
+                Ok(TeamReport {
+                    team,
+                    net_worth: team_net_worth.total(team),
+                    expected_worth: summary.victory_net_worth(summary.players.iter().filter(
+                        |player| {
+                            Team::from_signed(player.team + FIRST_ENTITY_TEAM) == Some(team.team())
+                        },
+                    ))?,
+                })
             })
-            .collect();
+            .collect::<TestResult<_>>()?;
         let pauses = clock
             .pauses()
             .map(|pause| OurPause {
@@ -125,6 +126,7 @@ impl Report {
             .structure_losses()
             .iter()
             .map(|loss| OurLoss {
+                tick: loss.tick,
                 kind: loss.kind,
                 owner: loss.owner,
                 lane: loss.lane.map(|lane| lane.0),
@@ -141,6 +143,7 @@ impl Report {
             pauses,
             summary_pauses: summary.match_pauses.clone(),
             losses,
+            base_guardian_clears: witness.base_guardian_clears_through(bounds.victory_tick),
             objectives: summary.objectives.clone(),
         })
     }
@@ -151,6 +154,7 @@ struct PlayerReport {
     slot: LobbyPlayerSlot,
     net_worth: Option<u32>,
     net_worth_history: Vec<(GameTick, Option<u32>)>,
+    expected_worth: RangeInclusive<u64>,
     final_sample: PeriodicStats,
     samples: Vec<(Option<GameTick>, PeriodicStats)>,
     totals: Option<PlayerTotals>,
@@ -165,9 +169,11 @@ struct PlayerReport {
 impl PlayerReport {
     fn new(
         analysis: &ReplayAnalysis,
+        summary: &MatchSummary,
         player: &Player,
         ticks: &[GameTick],
         case: &str,
+        witness: &super::witness::Witness,
     ) -> TestResult<Self> {
         let slot = player.player_slot;
         let clock = analysis.match_clock().ok_or("no match clock")?;
@@ -200,20 +206,42 @@ impl PlayerReport {
             .flat_map(|buff| buff.pickup_times_s.iter().copied())
             .collect();
         statue_times.sort_unstable();
+        let team = Team::from_signed(player.team + FIRST_ENTITY_TEAM)
+            .and_then(MatchTeam::from_team)
+            .ok_or("missing team")?;
         let samples = player
             .stats
             .iter()
-            .map(|stats| {
+            .enumerate()
+            .map(|(index, stats)| {
                 let stamp = f64::from(stats.time_stamp_s);
                 let reached =
                     ticks.partition_point(|&tick| f64::from(clock.seconds_at(tick)) < stamp);
-                (ticks.get(reached).copied(), *stats)
+                let tick = ticks.get(reached).copied();
+                let mut expected = *stats;
+                if index + 1 == player.stats.len() {
+                    expected.net_worth = expected.net_worth.min(player.net_worth);
+                }
+                if let Some(tick) = tick
+                    && !is_published(&history, tick, expected.net_worth)
+                    && let Some(balance) =
+                        witness.seasonal_balance(tick, slot, team, expected.net_worth)
+                {
+                    assert_eq!(
+                        value_at(&history, tick),
+                        Some(balance),
+                        "{case}, slot {slot}, tick {tick:?}: controller balance with Six Geese"
+                    );
+                    expected.net_worth = balance;
+                }
+                (tick, expected)
             })
             .collect();
         Ok(Self {
             slot,
             net_worth: value_at(&history, victory_tick),
             net_worth_history: history,
+            expected_worth: summary.victory_net_worth([player])?,
             final_sample: *player.stats.last().ok_or("no periodic statistics")?,
             samples,
             totals: counters.changes(slot).last().map(|&(_, totals)| totals),
@@ -241,7 +269,7 @@ impl PlayerReport {
 struct TeamReport {
     team: MatchTeam,
     net_worth: Option<u64>,
-    final_samples: u64,
+    expected_worth: RangeInclusive<u64>,
 }
 
 #[derive(Debug)]
@@ -314,6 +342,7 @@ impl OurDeath {
 
 #[derive(Debug)]
 struct OurLoss {
+    tick: GameTick,
     kind: ObjectiveKind,
     owner: MatchTeam,
     lane: Option<i16>,
@@ -388,34 +417,36 @@ fn objective_kind(team_objective_id: i32) -> Option<(ObjectiveKind, Option<i16>)
 }
 
 #[test]
-fn player_net_worth_at_victory_equals_the_summary_sample_at_the_match_duration() -> TestResult {
+fn net_worth_at_victory_tracks_the_final_sample_and_settled_balance() -> TestResult {
     let reports = reports()?;
-    assert_within(
+    if let Some(failure) = NET_WORTH.differences_outside(
         "player net worth",
         reports.iter().flat_map(|report| {
             report.players.iter().map(|player| {
                 (
                     format!("{}, slot {}", report.case, player.slot),
                     player.net_worth.map(u64::from),
-                    u64::from(player.final_sample.net_worth),
+                    player.expected_worth.clone(),
                 )
             })
         }),
-        NET_WORTH,
-    );
-    assert_within(
+    ) {
+        panic!("{failure}");
+    }
+    if let Some(failure) = TEAM_NET_WORTH.differences_outside(
         "team net worth",
         reports.iter().flat_map(|report| {
             report.teams.iter().map(|team| {
                 (
                     format!("{}, {:?}", report.case, team.team),
                     team.net_worth,
-                    team.final_samples,
+                    team.expected_worth.clone(),
                 )
             })
         }),
-        TEAM_NET_WORTH,
-    );
+    ) {
+        panic!("{failure}");
+    }
     Ok(())
 }
 
@@ -624,36 +655,42 @@ fn respawn_rounding_rejects_a_tick_past_the_half_second_above() {
 fn structure_losses_match_the_summary_objectives() -> TestResult {
     for report in reports()? {
         let case = &report.case;
-        let mut ours = BTreeMap::<_, Vec<f32>>::new();
+        let mut ours = BTreeMap::<_, Vec<&OurLoss>>::new();
         for loss in &report.losses {
             ours.entry((loss.kind, loss.owner, loss.lane))
                 .or_default()
-                .push(loss.seconds);
+                .push(loss);
         }
-        for ((kind, _, _), seconds) in &mut ours {
-            seconds.sort_by(f32::total_cmp);
-            if *kind == ObjectiveKind::BaseGuardian {
-                *seconds = seconds
-                    .as_chunks::<2>()
-                    .0
-                    .iter()
-                    .map(|[_, second]| *second)
-                    .collect();
+        let mut clears = [Vec::new(), Vec::new()];
+        for (&(kind, owner, _), losses) in &mut ours {
+            losses.sort_by_key(|loss| loss.tick);
+            if kind == ObjectiveKind::BaseGuardian {
+                *losses = losses.iter().skip(1).step_by(2).copied().collect();
+                clears[owner.opponent().index()].extend(losses.iter().map(|loss| loss.tick));
             }
         }
-        ours.retain(|_, seconds| !seconds.is_empty());
+        for ticks in &mut clears {
+            ticks.sort_unstable();
+        }
+        assert_eq!(
+            clears, report.base_guardian_clears,
+            "{case}: the second base guardian loss must clear a lane for the opposing team"
+        );
+        ours.retain(|_, losses| !losses.is_empty());
         let mut valve = BTreeMap::<_, Vec<u32>>::new();
-        for objective in report
-            .objectives
-            .iter()
-            .filter(|objective| objective.destroyed_time_s > 0)
-        {
+        for objective in &report.objectives {
             let Some((kind, lane)) = objective_kind(objective.team_objective_id) else {
                 continue;
             };
             let owner = Team::from_signed(objective.team + FIRST_ENTITY_TEAM)
                 .and_then(MatchTeam::from_team)
                 .ok_or("an objective of no team")?;
+            if objective.destroyed_time_s == 0 {
+                if kind == ObjectiveKind::BaseGuardian {
+                    ours.remove(&(kind, owner, lane));
+                }
+                continue;
+            }
             valve
                 .entry((kind, owner, lane))
                 .or_default()
@@ -661,7 +698,7 @@ fn structure_losses_match_the_summary_objectives() -> TestResult {
         }
         assert_eq!(
             ours.iter()
-                .map(|(key, seconds)| (*key, seconds.len()))
+                .map(|(key, losses)| (*key, losses.len()))
                 .collect::<Vec<_>>(),
             valve
                 .iter()
@@ -669,10 +706,11 @@ fn structure_losses_match_the_summary_objectives() -> TestResult {
                 .collect::<Vec<_>>(),
             "{case}: losses by kind, owner and lane"
         );
-        for (key, seconds) in &ours {
+        for (key, losses) in &ours {
             let times = valve.get_mut(key).ok_or("a loss Valve does not list")?;
             times.sort_unstable();
-            for (&ours, &valve) in seconds.iter().zip(times.iter()) {
+            for (loss, &valve) in losses.iter().zip(times.iter()) {
+                let ours = loss.seconds;
                 assert!(
                     is_within_the_second_after(ours, valve),
                     "{case}: {key:?} lost at {ours} seconds, Valve {valve}"

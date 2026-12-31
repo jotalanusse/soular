@@ -21,6 +21,7 @@ use crate::{
     ReplayAnalysis, ReplayParts, ReplayPlan, RosterPlayer, ScanStatistics,
 };
 
+use super::egg_souls::EggSouls;
 use super::projection::{ControllerReading, Credit, GameRules, Projection};
 use super::{BOSS_CLASS, CONTROLLER_CLASS, PAWN_CLASS, RULES_CLASS};
 
@@ -148,6 +149,11 @@ impl Collector {
             rules: id(RULES_CLASS)?,
             controller,
             hero_pawn,
+            egg_souls: if self.net_worth.is_some() {
+                EggSouls::bind(schema)?
+            } else {
+                None
+            },
             boss: (!self.objectives.is_empty())
                 .then(|| id(BOSS_CLASS))
                 .transpose()?,
@@ -162,10 +168,7 @@ impl Collector {
         spatial: Option<SpatialCollector>,
         world: Option<WorldCollector>,
     ) -> Result<ReplayAnalysis, AnalysisError> {
-        statistics.entity_class_count += self
-            .cooldowns
-            .as_ref()
-            .map_or(0, CooldownCollector::class_count);
+        statistics.entity_class_count = reader.entities().map_or(0, Entities::selected_class_count);
         statistics.input_offset_bytes = reader.frame_reader().offset_bytes();
         let (team_net_worth, player_net_worth) = self
             .net_worth
@@ -228,6 +231,9 @@ impl Collector {
             || self.transcript.is_some()
         {
             classes.push(PAWN_CLASS);
+        }
+        if self.net_worth.is_some() {
+            classes.push(EggSouls::CLASS);
         }
         if self.tracks_melee() {
             classes.push(super::MELEE_CLASS);
@@ -342,21 +348,39 @@ impl Collector {
                 });
             }
         }
+        self.record_net_worth(tick, entities, class_ids, projection);
+        self.collect_hero_states(tick, reader, entities, class_ids, projection);
+        Ok(())
+    }
+
+    fn record_net_worth(
+        &mut self,
+        tick: GameTick,
+        entities: &Entities,
+        class_ids: &ClassIds,
+        projection: &Projection,
+    ) {
         if self.first_tick.is_some()
             && let Some(net_worth) = self.net_worth.as_mut()
         {
+            let egg_souls = class_ids
+                .egg_souls
+                .as_ref()
+                .filter(|_| !self.stale_balances.is_empty())
+                .map_or([0; 2], |egg| egg.by_team(entities));
             for balance in self.stale_balances.values() {
                 let value = entities
                     .entity_by_handle(balance.pawn)
                     .filter(EntityView::is_visible)
                     .and_then(projection.pawn_net_worth)
+                    .and_then(|gold| {
+                        i32::try_from(i64::from(gold) + egg_souls[balance.player.team.index()]).ok()
+                    })
                     .unwrap_or(balance.controller_value);
                 net_worth.update(tick, balance.player, value);
             }
             net_worth.record(tick);
         }
-        self.collect_hero_states(tick, reader, entities, class_ids, projection);
-        Ok(())
     }
 
     fn collect_net_worth(&mut self, tick: GameTick, reading: &ControllerReading<'_>) {
@@ -504,6 +528,7 @@ pub(super) struct ClassIds {
     rules: ClassId,
     controller: Option<ClassId>,
     hero_pawn: Option<ClassId>,
+    egg_souls: Option<EggSouls>,
     boss: Option<ClassId>,
 }
 

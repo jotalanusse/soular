@@ -126,6 +126,31 @@ fn healing_can_skip_an_intermediate_summary_value_between_publications() -> Test
 }
 
 #[test]
+fn disconnected_net_worth_tracks_six_geese_on_the_exact_tick() -> TestResult {
+    let Some(demo) = Corpus::open_workspace()?.selected_demo(MatchId(160_535_042))? else {
+        return Ok(());
+    };
+    let replay = ReplayPlan::new([Metric::PlayerNetWorth]).open(&demo.path)?;
+    let history = replay.player_net_worth().ok_or("missing net worth")?;
+    let slot = LobbyPlayerSlot(12);
+    for (tick, expected) in [
+        (99_541, 22_939),
+        (99_542, 22_940),
+        (99_555, 22_941),
+        (99_578, 22_947),
+        (99_579, 22_948),
+        (99_870, 22_982),
+    ] {
+        let value = history
+            .iter()
+            .rfind(|row| row.player.lobby_player_slot == slot && row.tick <= GameTick(tick))
+            .and_then(|row| row.net_worth);
+        assert_eq!(value, Some(expected), "tick {tick}");
+    }
+    Ok(())
+}
+
+#[test]
 fn connected_player_net_worth_can_lead_the_periodic_summary() -> TestResult {
     let corpus = Corpus::open_workspace()?;
     let Some(demo) = corpus.selected_demo(MatchId(147_028_618))? else {

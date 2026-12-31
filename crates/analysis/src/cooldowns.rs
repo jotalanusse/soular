@@ -106,10 +106,6 @@ impl CooldownCollector {
         })
     }
 
-    pub(super) fn class_count(&self) -> usize {
-        self.classes.iter().flatten().count()
-    }
-
     pub(super) fn collect(
         &mut self,
         states: &mut HeroStates,

@@ -8,6 +8,8 @@
 mod error;
 mod summary;
 
+use soular_demo::ids::StringToken;
+
 pub use error::MatchSummaryError;
 
 pub use summary::{
@@ -19,22 +21,40 @@ pub use summary::{
 /// the first playing team, which entities number 2.
 pub const FIRST_ENTITY_TEAM: i32 = 2;
 
-/// At victory the controller can have received part of the income between
-/// the last periodic sample and the settled balance. The settled value also
-/// rules out a duplicated Six Geese payout in the periodic sample.
-pub fn victory_net_worth<'a>(
-    players: impl IntoIterator<Item = &'a Player>,
-) -> Result<std::ops::RangeInclusive<u64>, MatchSummaryError> {
-    let mut lower = 0;
-    let mut settled = 0;
-    for player in players {
-        let sample = player.stats.last().ok_or(MatchSummaryError::MissingField {
-            field: "players.stats",
-        })?;
-        lower += u64::from(sample.net_worth.min(player.net_worth));
-        settled += u64::from(player.net_worth);
+impl MatchSummary {
+    /// The last sample describes victory. An unhatched Six Geese can add a
+    /// team share before the balance settles. Hatching can instead duplicate
+    /// a payout in the sample. Other teams keep the original exact target.
+    pub fn victory_net_worth<'a>(
+        &self,
+        players: impl IntoIterator<Item = &'a Player>,
+    ) -> Result<std::ops::RangeInclusive<u64>, MatchSummaryError> {
+        const GEESE: StringToken = StringToken::from_name("upgrade_six_geese_a_laying");
+        const HATCHED: StringToken = StringToken::from_name("upgrade_six_geese_a_laying_hatched");
+        let (mut lower, mut upper) = (0, 0);
+        for player in players {
+            let owns = |item| {
+                self.players
+                    .iter()
+                    .any(|other| other.team == player.team && other.unsold_items.contains(&item))
+            };
+            let sample = player.stats.last().ok_or(MatchSummaryError::MissingField {
+                field: "players.stats",
+            })?;
+            let value = if owns(HATCHED) {
+                sample.net_worth.min(player.net_worth)
+            } else {
+                sample.net_worth
+            };
+            lower += u64::from(value);
+            upper += u64::from(if owns(GEESE) {
+                value.max(player.net_worth)
+            } else {
+                value
+            });
+        }
+        Ok(lower..=upper)
     }
-    Ok(lower..=settled)
 }
 
 /// Whether `seconds`, a time we compute, is Valve's whole second `valve_seconds` or at most

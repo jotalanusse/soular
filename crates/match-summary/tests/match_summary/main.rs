@@ -1,6 +1,7 @@
 use std::collections::BTreeSet;
 
 use soular_corpus::{Corpus, CorpusDemo, DemoSelection, try_in_parallel};
+use soular_demo::ids::{LobbyPlayerSlot, MatchId};
 use soular_match_summary::{FIRST_ENTITY_TEAM, MatchSummary};
 use soular_test_support::TestResult;
 
@@ -107,5 +108,34 @@ fn check(demo: &CorpusDemo) -> TestResult {
 fn the_post_match_summary_reader_decodes_every_field_the_oracles_use() -> TestResult {
     let demos = Corpus::open_workspace()?.present_demos(DemoSelection::All)?;
     try_in_parallel(&demos, check)?;
+    Ok(())
+}
+
+#[test]
+fn victory_targets_distinguish_late_income_from_held_and_hatched_souls() -> TestResult {
+    let corpus = Corpus::open_workspace()?;
+    for (id, slot, sample, settled, expected) in [
+        (115_744_862, 4, 26_142, 26_441, 26_142..=26_142),
+        (160_535_042, 9, 27_199, 27_255, 27_199..=27_255),
+        (159_139_229, 1, 32_370, 31_040, 31_040..=31_040),
+    ] {
+        let Some(demo) = corpus.selected_demo(MatchId(id))? else {
+            continue;
+        };
+        let summary = MatchSummary::read(&demo.path)?;
+        let player = summary
+            .player_by_slot(LobbyPlayerSlot(slot))
+            .ok_or("missing player")?;
+        assert_eq!(
+            player.stats.last().map(|stats| stats.net_worth),
+            Some(sample)
+        );
+        assert_eq!(player.net_worth, settled);
+        assert_eq!(
+            summary.victory_net_worth([player])?,
+            expected,
+            "match {id}, slot {slot}"
+        );
+    }
     Ok(())
 }

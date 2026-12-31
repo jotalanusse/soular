@@ -405,13 +405,17 @@ fn team_of(player: &Player) -> Option<MatchTeam> {
     Team::from_signed(player.team + FIRST_ENTITY_TEAM).and_then(MatchTeam::from_team)
 }
 
-fn valve_total(player: &Player, statistic: Statistic) -> TestResult<RangeInclusive<u64>> {
+fn valve_total(
+    summary: &MatchSummary,
+    player: &Player,
+    statistic: Statistic,
+) -> TestResult<RangeInclusive<u64>> {
     let last = player.stats.last().ok_or("no periodic statistics")?;
     let value = match statistic {
         Statistic::Kills => player.kills,
         Statistic::Deaths => player.deaths,
         Statistic::Assists => player.assists,
-        Statistic::NetWorth => return Ok(soular_match_summary::victory_net_worth([player])?),
+        Statistic::NetWorth => return Ok(summary.victory_net_worth([player])?),
         Statistic::HeroDamage => last.player_damage,
         Statistic::HeroHealing => last.player_healing,
         Statistic::ObjectiveDamage => last.boss_damage,
@@ -453,7 +457,7 @@ fn player_totals(prepared: &PreparedReplay, summary: &MatchSummary) -> TestResul
                 subject: format!("slot {slot}"),
                 statistic,
                 shown,
-                valve: valve_total(player, statistic)?,
+                valve: valve_total(summary, player, statistic)?,
             });
         }
     }
@@ -471,7 +475,7 @@ fn team_totals(prepared: &PreparedReplay, summary: &MatchSummary) -> TestResult<
                 .iter()
                 .filter(|player| team_of(player) == Some(team))
             {
-                let amount = valve_total(player, statistic)?;
+                let amount = valve_total(summary, player, statistic)?;
                 valve = (valve.start() + amount.start())..=(valve.end() + amount.end());
             }
             totals.push(Total {

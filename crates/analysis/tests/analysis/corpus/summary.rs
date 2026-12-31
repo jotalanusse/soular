@@ -93,7 +93,7 @@ impl Report {
         let players = summary
             .players
             .iter()
-            .map(|player| PlayerReport::new(analysis, player, &ticks, &case, witness))
+            .map(|player| PlayerReport::new(analysis, summary, player, &ticks, &case, witness))
             .collect::<TestResult<_>>()?;
         let team_net_worth = analysis
             .team_net_worth()
@@ -106,11 +106,11 @@ impl Report {
                 Ok(TeamReport {
                     team,
                     net_worth: team_net_worth.total(team),
-                    expected_worth: soular_match_summary::victory_net_worth(
-                        summary.players.iter().filter(|player| {
+                    expected_worth: summary.victory_net_worth(summary.players.iter().filter(
+                        |player| {
                             Team::from_signed(player.team + FIRST_ENTITY_TEAM) == Some(team.team())
-                        }),
-                    )?,
+                        },
+                    ))?,
                 })
             })
             .collect::<TestResult<_>>()?;
@@ -169,6 +169,7 @@ struct PlayerReport {
 impl PlayerReport {
     fn new(
         analysis: &ReplayAnalysis,
+        summary: &MatchSummary,
         player: &Player,
         ticks: &[GameTick],
         case: &str,
@@ -240,7 +241,7 @@ impl PlayerReport {
             slot,
             net_worth: value_at(&history, victory_tick),
             net_worth_history: history,
-            expected_worth: soular_match_summary::victory_net_worth([player])?,
+            expected_worth: summary.victory_net_worth([player])?,
             final_sample: *player.stats.last().ok_or("no periodic statistics")?,
             samples,
             totals: counters.changes(slot).last().map(|&(_, totals)| totals),

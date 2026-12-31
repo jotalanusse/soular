@@ -1,8 +1,8 @@
 //! Valve's post-match summary of a demo (`CMsgMatchMetaDataContents` inside
 //! `CCitadelUserMsg_PostMatchDetails`) and the victory before it, read for tests.
 //!
-//! The values are Valve's, unchanged and with nothing derived from them, so a test
-//! can compare what soular computes with a source that shares none of its code.
+//! The reader preserves Valve's values. Comparison helpers use only these raw
+//! observations and share no code with the analysis being tested.
 //! Only tests depend on this crate (`cargo xtask conventions check`).
 
 mod error;
@@ -18,6 +18,24 @@ pub use summary::{
 /// The entity team (`m_iTeamNum`) of the summary's team 0: `ECitadelLobbyTeam` counts from
 /// the first playing team, which entities number 2.
 pub const FIRST_ENTITY_TEAM: i32 = 2;
+
+/// At victory the controller can have received part of the income between
+/// the last periodic sample and the settled balance. The settled value also
+/// rules out a duplicated Six Geese payout in the periodic sample.
+pub fn victory_net_worth<'a>(
+    players: impl IntoIterator<Item = &'a Player>,
+) -> Result<std::ops::RangeInclusive<u64>, MatchSummaryError> {
+    let mut lower = 0;
+    let mut settled = 0;
+    for player in players {
+        let sample = player.stats.last().ok_or(MatchSummaryError::MissingField {
+            field: "players.stats",
+        })?;
+        lower += u64::from(sample.net_worth.min(player.net_worth));
+        settled += u64::from(player.net_worth);
+    }
+    Ok(lower..=settled)
+}
 
 /// Whether `seconds`, a time we compute, is Valve's whole second `valve_seconds` or at most
 /// one second after it: the summary truncates its times to whole seconds.

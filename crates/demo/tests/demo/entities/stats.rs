@@ -2,7 +2,7 @@ use std::collections::{BTreeMap, HashMap, HashSet};
 
 use soular_demo::DemoInfo;
 use soular_demo::entities::{Entities, EntityView, FieldKey, FieldValue, Schema};
-use soular_demo::ids::{EntityHandle, SteamId, Tick};
+use soular_demo::ids::{ClassId, EntityHandle, EntityIndex, SteamId, Team, Tick};
 use soular_demo::protos::{ProtoSet, decode, with_proto_set};
 use soular_match_summary::{AccountKey, MatchSummary, Player};
 use soular_test_support::valve_names::{PLAYER_CONTROLLER_CLASS_NAME, PLAYER_PAWN_CLASS_NAME};
@@ -10,6 +10,7 @@ use soular_test_support::valve_names::{PLAYER_CONTROLLER_CLASS_NAME, PLAYER_PAWN
 use super::TestResult;
 
 const NORMAL_GAME_MODE: i32 = 1;
+const SIX_GEESE_CLASS: &str = "CCitadel_Item_SixGeeseALaying";
 
 #[derive(Debug, Default)]
 pub(super) struct Report {
@@ -81,6 +82,7 @@ impl Observer {
         let keys = self.keys.as_ref().ok_or("no keys")?;
         let tick = tick.game_tick().ok_or("finalization during signon")?.0;
         let goose_owners = goose_owners(entities, keys);
+        let team_shares = team_egg_souls(entities, keys)?;
         let class = entities
             .schema()
             .class_by_name(PLAYER_CONTROLLER_CLASS_NAME)
@@ -92,12 +94,7 @@ impl Observer {
             else {
                 continue;
             };
-            let Some(pawn) = controller
-                .value(&keys.pawn_handle)
-                .and_then(|value| value.as_unsigned())
-                .and_then(|handle| u32::try_from(handle).ok())
-                .and_then(|handle| entities.entity_by_handle(EntityHandle(handle)))
-            else {
+            let Some(pawn) = resolve_handle(entities, &controller, &keys.pawn_handle) else {
                 continue;
             };
             let values = self
@@ -109,9 +106,11 @@ impl Observer {
             let net_worth = if goose_owners.contains(&pawn.entity_index()) {
                 integer(&controller, &keys.controller_net_worth)
             } else {
+                let team = pawn_team(&pawn, keys)?;
+                let share = team_shares.get(&team).copied().unwrap_or_default();
                 integer(&pawn, &keys.pawn_currency)
                     .zip(integer(&pawn, &keys.spent_currency))
-                    .map(|(current, spent)| current + spent)
+                    .map(|(current, spent)| current + spent + share)
             };
             if let Some(net_worth) = net_worth {
                 values
@@ -265,14 +264,22 @@ struct PlayerValues {
     level: Option<i64>,
 }
 
+struct SixGeeseKeys {
+    class_id: ClassId,
+    owner: FieldKey,
+    souls: FieldKey,
+}
+
 struct Keys {
     steam_id: FieldKey,
     pawn_handle: FieldKey,
+    pawn_team: FieldKey,
     pawn_level: FieldKey,
     pawn_currency: FieldKey,
     spent_currency: FieldKey,
     controller_net_worth: FieldKey,
     goose_owner: Option<FieldKey>,
+    six_geese: Option<SixGeeseKeys>,
     rules: Vec<FieldKey>,
 }
 
@@ -280,6 +287,14 @@ impl Keys {
     fn new(schema: &Schema) -> TestResult<Self> {
         let controller = |name: &str| schema.field_key(PLAYER_CONTROLLER_CLASS_NAME, name);
         let pawn = |name: &str| schema.field_key(PLAYER_PAWN_CLASS_NAME, name);
+        let six_geese = match schema.class_by_name(SIX_GEESE_CLASS) {
+            Some(class) => Some(SixGeeseKeys {
+                class_id: class.class_id,
+                owner: schema.field_key(SIX_GEESE_CLASS, "m_hOwnerEntity")?,
+                souls: schema.field_key(SIX_GEESE_CLASS, "m_nEggSouls")?,
+            }),
+            None => None,
+        };
         let rules = [
             "m_eGameState",
             "m_nMatchClockUpdateTick",
@@ -296,6 +311,7 @@ impl Keys {
         Ok(Self {
             steam_id: controller("m_steamID")?,
             pawn_handle: controller("m_hHeroPawn")?,
+            pawn_team: pawn("m_iTeamNum")?,
             pawn_level: pawn("m_nLevel")?,
             pawn_currency: pawn("m_nCurrencies.0")?,
             spent_currency: pawn("m_nSpentCurrencies.0")?,
@@ -303,6 +319,7 @@ impl Keys {
             goose_owner: schema
                 .field_key("CCitadel_Item_GooseEgg", "m_hOwnerEntity")
                 .ok(),
+            six_geese,
             rules,
         })
     }
@@ -324,7 +341,39 @@ fn float(entity: &EntityView<'_>, key: &FieldKey) -> TestResult<f32> {
         .ok_or_else(|| "missing clock float".into())
 }
 
-fn goose_owners(entities: &Entities, keys: &Keys) -> HashSet<soular_demo::ids::EntityIndex> {
+fn resolve_handle<'a>(
+    entities: &'a Entities,
+    entity: &EntityView<'_>,
+    key: &FieldKey,
+) -> Option<EntityView<'a>> {
+    let handle = entity.value(key)?.as_unsigned()?;
+    entities.entity_by_handle(EntityHandle(u32::try_from(handle).ok()?))
+}
+
+fn pawn_team(pawn: &EntityView<'_>, keys: &Keys) -> TestResult<Team> {
+    let team = integer(pawn, &keys.pawn_team).ok_or("missing pawn team")?;
+    Ok(Team(u32::try_from(team)?))
+}
+
+fn team_egg_souls(entities: &Entities, keys: &Keys) -> TestResult<HashMap<Team, i64>> {
+    let mut shares = HashMap::new();
+    let Some(item) = &keys.six_geese else {
+        return Ok(shares);
+    };
+    for entity in entities
+        .entities_by_class(item.class_id)
+        .filter(EntityView::is_visible)
+    {
+        let owner =
+            resolve_handle(entities, &entity, &item.owner).ok_or("missing Six Geese owner")?;
+        let team = pawn_team(&owner, keys)?;
+        let souls = integer(&entity, &item.souls).ok_or("missing Six Geese balance")?;
+        *shares.entry(team).or_default() += souls;
+    }
+    Ok(shares)
+}
+
+fn goose_owners(entities: &Entities, keys: &Keys) -> HashSet<EntityIndex> {
     let (Some(class), Some(key)) = (
         entities.schema().class_by_name("CCitadel_Item_GooseEgg"),
         &keys.goose_owner,
@@ -333,14 +382,8 @@ fn goose_owners(entities: &Entities, keys: &Keys) -> HashSet<soular_demo::ids::E
     };
     entities
         .entities_by_class(class.class_id)
-        .filter_map(|item| {
-            let handle = item.value(key)?.as_unsigned()?;
-            Some(
-                entities
-                    .entity_by_handle(EntityHandle(u32::try_from(handle).ok()?))?
-                    .entity_index(),
-            )
-        })
+        .filter_map(|item| resolve_handle(entities, &item, key))
+        .map(|owner| owner.entity_index())
         .collect()
 }
 

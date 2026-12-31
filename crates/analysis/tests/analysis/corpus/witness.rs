@@ -11,6 +11,7 @@ use soular_demo::ids::{ClassId, EntityHandle};
 use soular_test_support::TestResult;
 use soular_test_support::valve_names::PLAYER_CONTROLLER_CLASS_NAME;
 
+const SIX_GEESE: &str = "CCitadel_Item_SixGeeseALaying";
 const RULES: &str = "CCitadelGameRulesProxy";
 const TEAM: &str = "CCitadelTeam";
 const PATRON: &str = "CNPC_Boss_Tier3";
@@ -27,11 +28,14 @@ pub(super) struct Witness {
     listed: BTreeMap<Team, BTreeSet<LobbyPlayerSlot>>,
     towers: BTreeSet<(MatchTeam, Team)>,
     names: BTreeMap<Team, String>,
+    base_guardian_clears: [Vec<GameTick>; 2],
     rift: Vec<(GameTick, RiftState)>,
     camp_keys: Vec<FieldKey>,
     camp_readings: [u64; 2],
     rejuvenators: Vec<(GameTick, [i64; 2])>,
     heroes: BTreeMap<u64, Vec<(GameTick, u64)>>,
+    balances: BTreeMap<u64, Vec<(GameTick, u32)>>,
+    egg_souls: Vec<(GameTick, [u32; 2])>,
 }
 
 impl Witness {
@@ -48,16 +52,58 @@ impl Witness {
         let mut team_changed = false;
         let mut rules_changed = false;
         let mut controller_changed = false;
+        let mut geese_changed = false;
         for change in changes {
             team_changed |= change.class_id() == keys.team;
             rules_changed |= change.class_id() == keys.rules;
             controller_changed |= change.class_id() == keys.controller;
+            geese_changed |= keys
+                .geese
+                .as_ref()
+                .is_some_and(|(id, ..)| *id == change.class_id());
+        }
+        if geese_changed && let Some((id, team, souls)) = &keys.geese {
+            let mut amounts = [0; 2];
+            for item in entities
+                .entities_by_class(*id)
+                .filter(EntityView::is_visible)
+            {
+                let Some(owner) = item
+                    .value(team)
+                    .and_then(|v| v.as_unsigned())
+                    .and_then(|value| u32::try_from(value).ok())
+                    .and_then(|number| MatchTeam::from_team(Team(number)))
+                else {
+                    continue;
+                };
+                if let Some(amount) = item.value(souls).and_then(|v| v.as_signed()) {
+                    amounts[owner.index()] += u32::try_from(amount)?;
+                }
+            }
+            if self
+                .egg_souls
+                .last()
+                .is_none_or(|&(_, prior)| prior != amounts)
+            {
+                self.egg_souls.push((tick, amounts));
+            }
         }
         if controller_changed {
             for controller in entities.entities_by_class(keys.controller) {
                 let unsigned =
                     |key: &FieldKey| controller.value(key).and_then(|value| value.as_unsigned());
                 if let (Some(slot), Some(hero)) = (unsigned(&keys.slot), unsigned(&keys.hero)) {
+                    if keys.geese.is_some()
+                        && let Some(value) = controller
+                            .value(&keys.net_worth)
+                            .and_then(|v| v.as_signed())
+                        && let Ok(value) = u32::try_from(value)
+                    {
+                        let history = self.balances.entry(slot).or_default();
+                        if history.last().is_none_or(|&(_, prior)| prior != value) {
+                            history.push((tick, value));
+                        }
+                    }
                     let history = self.heroes.entry(slot).or_default();
                     if history.last().is_none_or(|&(_, previous)| previous != hero) {
                         history.push((tick, hero));
@@ -69,10 +115,25 @@ impl Witness {
             self.observe_rules(&keys, tick, rules, entities)?;
         }
         if team_changed {
-            self.observe_teams(&keys, entities)?;
+            self.observe_teams(&keys, tick, entities)?;
         }
         self.keys = Some(keys);
         Ok(())
+    }
+
+    pub(super) fn seasonal_balance(
+        &self,
+        tick: GameTick,
+        slot: LobbyPlayerSlot,
+        team: MatchTeam,
+        sample: u32,
+    ) -> Option<u32> {
+        let end = self.egg_souls.partition_point(|(at, _)| *at <= tick);
+        let share = self.egg_souls.get(end.checked_sub(1)?)?.1[team.index()];
+        let balances = self.balances.get(&u64::from(slot.0))?;
+        let end = balances.partition_point(|(at, _)| *at <= tick);
+        let balance = balances.get(end.checked_sub(1)?)?.1;
+        (balance > sample && balance - sample <= share).then_some(balance)
     }
 
     fn observe_rules(
@@ -155,7 +216,7 @@ impl Witness {
         Ok(())
     }
 
-    fn observe_teams(&mut self, keys: &Keys, entities: &Entities) -> TestResult {
+    fn observe_teams(&mut self, keys: &Keys, tick: GameTick, entities: &Entities) -> TestResult {
         for team in entities.entities_by_class(keys.team) {
             let number = team
                 .value(&keys.team_number)
@@ -166,6 +227,17 @@ impl Witness {
                 .and_then(|value| value.as_unsigned())
                 .unwrap_or_default();
             let number = Team(u32::try_from(number)?);
+            if let Some(side) = MatchTeam::from_team(number) {
+                let cleared_lanes = team
+                    .value(&keys.base_guardian_lanes_cleared)
+                    .and_then(|value| value.as_unsigned())
+                    .ok_or("a team without a base guardian lane count")?;
+                let ticks = &mut self.base_guardian_clears[side.index()];
+                let cleared_lanes = usize::from(u8::try_from(cleared_lanes)?);
+                if cleared_lanes > ticks.len() {
+                    ticks.resize(cleared_lanes, tick);
+                }
+            }
             if let Some(FieldValue::String(name)) = team.value(&keys.team_name) {
                 self.names
                     .insert(number, String::from_utf8_lossy(name).into_owned());
@@ -192,6 +264,12 @@ impl Witness {
             }
         }
         Ok(())
+    }
+
+    pub(super) fn base_guardian_clears_through(&self, victory: GameTick) -> [Vec<GameTick>; 2] {
+        self.base_guardian_clears
+            .each_ref()
+            .map(|ticks| ticks[..ticks.partition_point(|&tick| tick <= victory)].to_vec())
     }
 
     pub(super) fn compare(&self, analysis: &ReplayAnalysis, name: &str) -> TestResult {
@@ -422,10 +500,13 @@ struct Keys {
     team: ClassId,
     team_number: FieldKey,
     team_name: FieldKey,
+    base_guardian_lanes_cleared: FieldKey,
     player_count: FieldKey,
     controller: ClassId,
     slot: FieldKey,
     hero: FieldKey,
+    net_worth: FieldKey,
+    geese: Option<(ClassId, FieldKey, FieldKey)>,
 }
 
 impl Keys {
@@ -449,17 +530,30 @@ impl Keys {
             team: class(TEAM)?,
             team_number: schema.field_key(TEAM, "m_iTeamNum")?,
             team_name: schema.field_key(TEAM, "m_szTeamname")?,
+            base_guardian_lanes_cleared: schema.field_key(TEAM, "m_nBaseGuardianLanesCleared")?,
             player_count: schema.field_key(TEAM, "m_aPlayers")?,
             controller: class(PLAYER_CONTROLLER_CLASS_NAME)?,
             slot: schema.field_key(PLAYER_CONTROLLER_CLASS_NAME, "m_unLobbyPlayerSlot")?,
             hero: schema.field_key(PLAYER_CONTROLLER_CLASS_NAME, "m_PlayerDataGlobal.m_nHeroID")?,
+            net_worth: schema.field_key(
+                PLAYER_CONTROLLER_CLASS_NAME,
+                "m_PlayerDataGlobal.m_iGoldNetWorth",
+            )?,
+            geese: match schema.class_by_name(SIX_GEESE) {
+                Some(class) => Some((
+                    class.class_id,
+                    schema.field_key(SIX_GEESE, "m_iTeamNum")?,
+                    schema.field_key(SIX_GEESE, "m_nEggSouls")?,
+                )),
+                None => None,
+            },
         })
     }
 }
 
 pub(super) fn options() -> EntityOptions {
     EntityOptions {
-        classes: ClassFilter::only([RULES, TEAM, PLAYER_CONTROLLER_CLASS_NAME, PATRON]),
+        classes: ClassFilter::only([RULES, TEAM, PLAYER_CONTROLLER_CLASS_NAME, PATRON, SIX_GEESE]),
         ..Default::default()
     }
 }

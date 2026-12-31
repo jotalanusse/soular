@@ -462,7 +462,7 @@ fn compare(recording: &CorpusDemo) -> TestResult<summary::Report> {
     );
     super::spectator_timers::compare_recorded_death(&analysis, recording)?;
     compare_credit(&analysis, summary, &METRICS, &name)?;
-    summary::Report::new(&analysis, summary, recording)
+    summary::Report::new(&analysis, summary, recording, &reference.witness)
 }
 
 fn compare_credit(

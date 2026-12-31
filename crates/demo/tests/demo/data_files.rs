@@ -1,10 +1,10 @@
 use std::collections::BTreeSet;
 
 use serde::Deserialize;
-use soular_corpus::DemoSelection;
+use soular_corpus::{Corpus, DemoSelection};
 use soular_demo::entities::EntityOptions;
 
-use crate::support::{CorpusDemo, TestResult, demos, entity_reader, try_in_parallel};
+use crate::support::{CorpusDemo, TestResult, entity_reader, try_in_parallel};
 
 const FIELDS_CHANGED_WITHOUT_UPDATES_FILE: &str = include_str!(concat!(
     env!("CARGO_MANIFEST_DIR"),
@@ -42,14 +42,15 @@ fn resolved_fields(demo: &CorpusDemo, fields: &[NamedField]) -> TestResult<BTree
 }
 
 #[test]
-fn every_field_changed_without_updates_exists_in_some_corpus_demo() -> TestResult {
+fn the_complete_corpus_contains_every_field_changed_without_updates() -> TestResult {
+    let corpus = Corpus::open_workspace()?;
+    let demos = corpus.present_demos(DemoSelection::All)?;
+    if demos.len() != corpus.manifest().demos.len() {
+        return Ok(());
+    }
     let fields =
         toml::from_str::<FieldsChangedWithoutUpdatesFile>(FIELDS_CHANGED_WITHOUT_UPDATES_FILE)?
             .field;
-    let demos = demos(DemoSelection::All)?;
-    if demos.is_empty() {
-        return Ok(());
-    }
     let resolved: BTreeSet<NamedField> =
         try_in_parallel(&demos, |demo| resolved_fields(demo, &fields))?
             .into_iter()

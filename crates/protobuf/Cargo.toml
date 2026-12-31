@@ -1,0 +1,22 @@
+[package]
+name = "soular-protobuf"
+description = "Protobuf wire reading for Deadlock (Source 2) demos: a field reader over encoded messages, with no generated types."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[features]
+serde = ["dep:serde"]
+
+[dependencies]
+serde = { workspace = true, optional = true }
+thiserror.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+prost.workspace = true
+soular-test-support.workspace = true
+
+[lints]
+workspace = true

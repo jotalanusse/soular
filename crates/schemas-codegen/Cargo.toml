@@ -1,0 +1,21 @@
+[package]
+name = "soular-schemas-codegen"
+description = "Generator of the typed entity views of Deadlock (Source 2) demos: the plan of view sets and the Rust code and tables of every view module."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+soular-codegen.workspace = true
+soular-definitions.workspace = true
+soular-entities.workspace = true
+soular-ids.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+insta.workspace = true
+soular-test-support.workspace = true
+
+[lints]
+workspace = true

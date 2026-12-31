@@ -1,0 +1,697 @@
+---
+source: crates/inspect/tests/inspect/snapshots.rs
+description: soular-inspect entities 131557903.dem --limit 1000
+---
+{
+  "data": {
+    "class_count": 892,
+    "dormant_entity_count": 282,
+    "items": [
+      {
+        "class_name": "CCitadel_BreakableProp",
+        "entity_count": 672
+      },
+      {
+        "class_name": "CCitadelZipLineNode",
+        "entity_count": 334
+      },
+      {
+        "class_name": "CNPC_Trooper",
+        "entity_count": 234
+      },
+      {
+        "class_name": "CEnvCombinedLightProbeVolume",
+        "entity_count": 169
+      },
+      {
+        "class_name": "CNPC_TrooperNeutral",
+        "entity_count": 146
+      },
+      {
+        "class_name": "CEnvVolumetricFogVolume",
+        "entity_count": 124
+      },
+      {
+        "class_name": "CCitadelTunnelTrigger",
+        "entity_count": 100
+      },
+      {
+        "class_name": "CDynamicProp",
+        "entity_count": 95
+      },
+      {
+        "class_name": "CCitadel_Item_Empty",
+        "entity_count": 83
+      },
+      {
+        "class_name": "CItemXP",
+        "entity_count": 82
+      },
+      {
+        "class_name": "CCitadelTunnelNode",
+        "entity_count": 77
+      },
+      {
+        "class_name": "CNPC_Neutral_Bug",
+        "entity_count": 65
+      },
+      {
+        "class_name": "CParticleSystem",
+        "entity_count": 65
+      },
+      {
+        "class_name": "CCitadel_Pickup_Gold",
+        "entity_count": 53
+      },
+      {
+        "class_name": "CTriggerInvisVolume",
+        "entity_count": 46
+      },
+      {
+        "class_name": "CFuncBrush",
+        "entity_count": 45
+      },
+      {
+        "class_name": "CCitadel_Pickup_Health",
+        "entity_count": 41
+      },
+      {
+        "class_name": "CCitadel_PickupSpawner",
+        "entity_count": 36
+      },
+      {
+        "class_name": "CCitadelTriggerNoPortals",
+        "entity_count": 31
+      },
+      {
+        "class_name": "CCitadelPassthroughFakeWall",
+        "entity_count": 30
+      },
+      {
+        "class_name": "CTriggerPassthroughFakeWall",
+        "entity_count": 30
+      },
+      {
+        "class_name": "CPhysicsProp",
+        "entity_count": 25
+      },
+      {
+        "class_name": "CCitadel_Pickup_AssignedCurrencies",
+        "entity_count": 23
+      },
+      {
+        "class_name": "CCitadel_NewYears_Fireworks",
+        "entity_count": 22
+      },
+      {
+        "class_name": "CCitadel_DynamicProp",
+        "entity_count": 20
+      },
+      {
+        "class_name": "CPointCamera",
+        "entity_count": 18
+      },
+      {
+        "class_name": "CCitadelCatapultTrigger",
+        "entity_count": 17
+      },
+      {
+        "class_name": "CCitadelClimbRopeTrigger",
+        "entity_count": 17
+      },
+      {
+        "class_name": "CCitadel_Pickup_NecroDeath",
+        "entity_count": 16
+      },
+      {
+        "class_name": "CNPC_Neutral_SinnersSacrifice",
+        "entity_count": 15
+      },
+      {
+        "class_name": "CCitadelPlayerController",
+        "entity_count": 13
+      },
+      {
+        "class_name": "CCitadelPlayerPawn",
+        "entity_count": 12
+      },
+      {
+        "class_name": "CCitadel_Ability_Climb_Rope",
+        "entity_count": 12
+      },
+      {
+        "class_name": "CCitadel_Ability_Dash",
+        "entity_count": 12
+      },
+      {
+        "class_name": "CCitadel_Ability_HoldMelee",
+        "entity_count": 12
+      },
+      {
+        "class_name": "CCitadel_Ability_Jump",
+        "entity_count": 12
+      },
+      {
+        "class_name": "CCitadel_Ability_Mantle",
+        "entity_count": 12
+      },
+      {
+        "class_name": "CCitadel_Ability_MeleeParry",
+        "entity_count": 12
+      },
+      {
+        "class_name": "CCitadel_Ability_Slide",
+        "entity_count": 12
+      },
+      {
+        "class_name": "CCitadel_Ability_Sprint",
+        "entity_count": 12
+      },
+      {
+        "class_name": "CCitadel_Ability_ZipLine",
+        "entity_count": 12
+      },
+      {
+        "class_name": "CCitadel_Ability_ZipLine_Boost",
+        "entity_count": 12
+      },
+      {
+        "class_name": "CCitadel_Pickup_Modifier",
+        "entity_count": 12
+      },
+      {
+        "class_name": "CCitadel_Ability_PrimaryWeapon_Empty",
+        "entity_count": 8
+      },
+      {
+        "class_name": "CCitadel_ArmorUpgrade_AbilityLifeSteal",
+        "entity_count": 8
+      },
+      {
+        "class_name": "CCitadel_ShopProp",
+        "entity_count": 8
+      },
+      {
+        "class_name": "CMiniMapMarker",
+        "entity_count": 8
+      },
+      {
+        "class_name": "CNPC_BaseDefenseSentry",
+        "entity_count": 8
+      },
+      {
+        "class_name": "CAssignedLaneParticle",
+        "entity_count": 6
+      },
+      {
+        "class_name": "CPathParticleRope",
+        "entity_count": 6
+      },
+      {
+        "class_name": "CCitadelTeam",
+        "entity_count": 5
+      },
+      {
+        "class_name": "CCitadel_ArmorUpgrade_AutoCleanse",
+        "entity_count": 5
+      },
+      {
+        "class_name": "CCitadel_ArmorUpgrade_DamageRecycler",
+        "entity_count": 5
+      },
+      {
+        "class_name": "CCitadel_WeaponUpgrade_Ricochet",
+        "entity_count": 5
+      },
+      {
+        "class_name": "CPostProcessingVolume",
+        "entity_count": 5
+      },
+      {
+        "class_name": "CCitadelTeleportTrigger",
+        "entity_count": 4
+      },
+      {
+        "class_name": "CCitadel_Item_Refresher",
+        "entity_count": 4
+      },
+      {
+        "class_name": "CCitadel_Item_SelfBuffModifier",
+        "entity_count": 4
+      },
+      {
+        "class_name": "CNPC_FamiliarHelper",
+        "entity_count": 4
+      },
+      {
+        "class_name": "CCitadelObserverPawn",
+        "entity_count": 3
+      },
+      {
+        "class_name": "CCitadel_TechUpgrade_Infuser",
+        "entity_count": 3
+      },
+      {
+        "class_name": "CCitadel_WeaponUpgrade_SiphonBullets",
+        "entity_count": 3
+      },
+      {
+        "class_name": "CPointEntity",
+        "entity_count": 3
+      },
+      {
+        "class_name": "CTriggerItemShop",
+        "entity_count": 3
+      },
+      {
+        "class_name": "CBaseAnimGraph",
+        "entity_count": 2
+      },
+      {
+        "class_name": "CCitadelBaseMusicOBB",
+        "entity_count": 2
+      },
+      {
+        "class_name": "CCitadelBaseTriggerAbility",
+        "entity_count": 2
+      },
+      {
+        "class_name": "CCitadelIdolReturnTrigger",
+        "entity_count": 2
+      },
+      {
+        "class_name": "CCitadelMinimapBoundary",
+        "entity_count": 2
+      },
+      {
+        "class_name": "CCitadelTriggerCapturePoint",
+        "entity_count": 2
+      },
+      {
+        "class_name": "CCitadel_ArmorUpgrade_BulletArmorReductionAura",
+        "entity_count": 2
+      },
+      {
+        "class_name": "CCitadel_ArmorUpgrade_DebuffReducer",
+        "entity_count": 2
+      },
+      {
+        "class_name": "CCitadel_BaseProp_MidStairs",
+        "entity_count": 2
+      },
+      {
+        "class_name": "CCitadel_HeroTestOrbSpawner",
+        "entity_count": 2
+      },
+      {
+        "class_name": "CCitadel_Item_Aura_Base",
+        "entity_count": 2
+      },
+      {
+        "class_name": "CCitadel_Item_CheatDeath",
+        "entity_count": 2
+      },
+      {
+        "class_name": "CCitadel_Item_TechDamagePulse",
+        "entity_count": 2
+      },
+      {
+        "class_name": "CCitadel_PickupItemSpawner",
+        "entity_count": 2
+      },
+      {
+        "class_name": "CCitadel_WeaponUpgrade_SurgingPower",
+        "entity_count": 2
+      },
+      {
+        "class_name": "CEnvSky",
+        "entity_count": 2
+      },
+      {
+        "class_name": "CFogController",
+        "entity_count": 2
+      },
+      {
+        "class_name": "CFuncTrackTrain",
+        "entity_count": 2
+      },
+      {
+        "class_name": "CItemMysticReverb",
+        "entity_count": 2
+      },
+      {
+        "class_name": "CItem_ResonantHealing",
+        "entity_count": 2
+      },
+      {
+        "class_name": "CNPC_Boss_Tier3",
+        "entity_count": 2
+      },
+      {
+        "class_name": "CNPC_Boss_Tier3Core",
+        "entity_count": 2
+      },
+      {
+        "class_name": "CTriggerTier3Phase2Shield",
+        "entity_count": 2
+      },
+      {
+        "class_name": "CAbility_Fencer_Lunge",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CAbility_Fencer_Ultimate",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CBaseCombatCharacter",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadelAudioProcessingVolumeOBB",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadelEventState",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadelGameRulesProxy",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadelItemPickupIdol",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadelTrooperMinimap",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Afterburn",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Burrow",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Digger_EnterTunnel",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Familiar_Ability01",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Familiar_Ability02",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Familiar_Attach",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Familiar_Attach_Trigger",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Familiar_HelpingHands",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Familiar_PrimaryWeapon",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Fencer_PrimaryWeapon",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Fencer_Riposte",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Fencer_ThrowBlade",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_FireBomb",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_FlameDash",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Frank_PainAura",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Frank_Revive",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Frank_SelfZap",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Frank_ShockTarget2",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_IncendiaryProjectile",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Intimidate",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_LightningBall",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Necro_Fear",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Necro_GraveStone",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Necro_HauntingSkull",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Necro_PrimaryWeapon",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Necro_ZombieWall",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Nurse_AdrenalineRush",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Nurse_Fear",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Nurse_HealingNeedleWeapon",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Nurse_HealingNeedles",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Nurse_LeechTherapy",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_PowerSurge",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Priest_BearTrap",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Priest_CrossbowWeapon",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Priest_Flashbang",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Priest_Knockback",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Priest_WeaponSwap",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_RatArmor",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_RatKing_RatNibble",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Ratking_EnterTunnel",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Ratking_PrimaryWeapon",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Ratking_ScrapGrenade",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Ratking_StandardBearer",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_RiposteTargetSelect",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_StaticCharge",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_StormCloud",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_TangoTether",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_TangoTether_Trigger",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Tengu_AirLift",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Tengu_StoneForm",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_Tengu_Urn",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_ThrowSand",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_UltCombo",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_VampireBat_BatBlink",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_VampireBat_BatSwarm",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_VampireBat_LoveBites",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Ability_VampireBat_StealLife",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_ArmorUpgrade_Colossus",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_BreakableProp_PunchableTroll",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Hideout_Ball",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_Item_AOERoot",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_KothCashIn",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_WeaponUpgrade_BurstFire",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_WeaponUpgrade_ExpressShot",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_WeaponUpgrade_GlassCannon",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_WeaponUpgrade_HeadshotDamage",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CCitadel_WeaponUpgrade_SpellslingerHeadshots",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CEnvCubemapFog",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CEnvVolumetricFogController",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CEnvironmentLight",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CItemCapacitor",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CNPC_MidBoss",
+        "entity_count": 1
+      },
+      {
+        "class_name": "CWorld",
+        "entity_count": 1
+      }
+    ],
+    "last_tick": 291354,
+    "limit": 1000,
+    "offset": 0,
+    "returned": 168,
+    "serializer_count": 937,
+    "total_matching": 168,
+    "undecodable_class_count": 0,
+    "used_class_count": 168,
+    "view": "summary",
+    "visible_entity_count": 2841
+  },
+  "game_version": 6851,
+  "soular_version": "[soular_version]",
+  "subcommand": "entities"
+}

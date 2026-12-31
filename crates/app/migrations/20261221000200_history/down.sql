@@ -1,0 +1,10 @@
+DROP VIEW player_appearances;
+DROP INDEX deleted_players;
+DROP TABLE team_samples;
+DROP TABLE player_samples;
+DROP TABLE player_names;
+DROP TABLE match_players;
+DROP TABLE match_teams;
+DROP TABLE replay_views;
+DROP TABLE profile_matches;
+DROP TABLE matches;

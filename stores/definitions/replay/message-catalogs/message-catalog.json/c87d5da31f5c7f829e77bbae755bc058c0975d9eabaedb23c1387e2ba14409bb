@@ -1,0 +1,2355 @@
+{
+  "entries": {
+    "0": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CNETMsg_NOP"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "1": {
+      "candidates": [],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "3": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CNETMsg_SplitScreenUser"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "4": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CNETMsg_Tick"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "5": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CNETMsg_StringCmd"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "6": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CNETMsg_SetConVar"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "7": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CNETMsg_SignonState"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "8": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CNETMsg_SpawnGroup_Load"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "9": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CNETMsg_SpawnGroup_ManifestUpdate"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "11": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CNETMsg_SpawnGroup_SetCreationTick"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "12": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CNETMsg_SpawnGroup_Unload"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "13": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CNETMsg_SpawnGroup_LoadCompleted"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "15": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CNETMsg_DebugOverlay"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "16": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CBidirMsg_RebroadcastGameEvent"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "17": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CBidirMsg_RebroadcastSource"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "18": {
+      "candidates": [],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "19": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CBidirMsg_PredictionEvent"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "40": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_ServerInfo"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "41": {
+      "candidates": [
+        {
+          "Adapter": {
+            "adapter_type": "CSVCMsg_FlattenedSerializerWrapper",
+            "underlying_type": "CSVCMsg_FlattenedSerializer"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "42": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_ClassInfo"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "43": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_SetPause"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "44": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_CreateStringTable"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "45": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_UpdateStringTable"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "46": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_VoiceInit"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "47": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_VoiceData"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "48": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_Print"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "49": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_Sounds"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "50": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_SetView"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "51": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_ClearAllStringTables"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "52": {
+      "candidates": [
+        {
+          "Adapter": {
+            "adapter_type": "CBaseCmdKeyValues<CSVCMsg_CmdKeyValues>",
+            "underlying_type": "CSVCMsg_CmdKeyValues"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "53": {
+      "candidates": [],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "54": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_SplitScreen"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "55": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_PacketEntities"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "56": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_Prefetch"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "57": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_Menu"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "58": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_GetCvarValue"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "59": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_StopSound"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "60": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_PeerList"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "61": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_PacketReliable"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "62": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_HLTVStatus"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "63": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_ServerSteamID"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "70": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_FullFrameSplit"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "71": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_RconServerDetails"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "72": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_UserMessage"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "74": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_HltvReplay"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "75": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCLCMsg_HltvFixupOperatorTick"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "76": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_UserCommands"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "77": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_NextMsgPredicted"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "78": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_EncryptedData"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "79": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CSVCMsg_UserCommands"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "101": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageAchievementEvent"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "104": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageCurrentTimescale"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "105": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageDesiredTimescale"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "106": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageFade"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "107": {
+      "candidates": [],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "110": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageHudMsg"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "111": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageHudText"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "113": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageColoredText"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "114": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageRequestState"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "115": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageResetHUD"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "116": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageRumble"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "117": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageSayText"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "118": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageSayText2"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "119": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageSayTextChannel"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "120": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageShake"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "121": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageShakeDir"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "122": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageWaterShake"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "124": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageTextMsg"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "125": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageScreenTilt"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "128": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageVoiceMask"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "130": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageSendAudio"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "131": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageItemPickup"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "132": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageAmmoDenied"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "134": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageShowMenu"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "135": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageCreditsMsg"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "136": {
+      "candidates": [],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "137": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CEntityMessageScreenOverlay"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "139": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CEntityMessagePropagateForce"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "140": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CEntityMessageDoSpark"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "141": {
+      "candidates": [],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "142": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageCloseCaptionPlaceholder"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "143": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageCameraTransition"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "144": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageAudioParameter"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "145": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMsg_ParticleManager"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "146": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMsg_HudError"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "148": {
+      "candidates": [
+        {
+          "Adapter": {
+            "adapter_type": "CBaseCmdKeyValues<CUserMsg_CustomGameEvent>",
+            "underlying_type": "CUserMsg_CustomGameEvent"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "149": {
+      "candidates": [],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "150": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageHapticsManagerPulse"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "151": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageHapticsManagerEffect"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "153": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageUpdateCssClasses"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "154": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageServerFrameTime"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "155": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageLagCompensationError"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "156": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageRequestDllStatus"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "157": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageRequestUtilAction"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "158": {
+      "candidates": [],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "159": {
+      "candidates": [],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "160": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageRequestInventory"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "161": {
+      "candidates": [],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "162": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageRequestDiagnostic"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "163": {
+      "candidates": [],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "164": {
+      "candidates": [],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "165": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessage_NotifyResponseFound"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "166": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessage_PlayResponseConditional"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "167": {
+      "candidates": [],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "168": {
+      "candidates": [],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "169": {
+      "candidates": [],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "170": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CUserMessageRemoteServerResponse"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "200": {
+      "candidates": [],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "201": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgPlaceDecalEvent"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "202": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgClearWorldDecalsEvent"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "203": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgClearEntityDecalsEvent"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "204": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgClearDecalsForEntityEvent"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "205": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgSource1LegacyGameEventList"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "206": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgSource1LegacyListenEvents"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "207": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgSource1LegacyGameEvent"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "208": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgSosStartSoundEvent"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "209": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgSosStopSoundEvent"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "210": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgSosSetSoundEventParams"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "211": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgSosSetLibraryStackFields"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "212": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgSosStopSoundEventHash"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "213": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgClothStiffenAnimEvent"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "214": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgClothEffectAnimEvent"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "300": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMessage_Damage"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "303": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_MapPing"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "304": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_TeamRewards"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "306": {
+      "candidates": [],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "308": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_TriggerDamageFlash"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "309": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_AbilitiesChanged"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "310": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_RecentDamageSummary"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "311": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_SpectatorTeamChanged"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "312": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_PingWheel"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "313": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_GoldHistory"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "314": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_ChatMsg"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "315": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_QuickResponse"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "316": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_PostMatchDetails"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "317": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_ChatEvent"
+          }
+        },
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_GetDamageStatsResponse"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "318": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_AbilityInterrupted"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "319": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_HeroKilled"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "320": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_ReturnIdol"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "321": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_SetClientCameraAngles"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "322": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_MapLine"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "323": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMessage_BulletHit"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "324": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMessage_ObjectiveMask"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "325": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMessage_ModifierApplied"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "326": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_CameraController"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "327": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMessage_AuraModifierApplied"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "329": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_ObstructedShotFired"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "330": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_AbilityLateFailure"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "331": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_AbilityPing"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "332": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_PostProcessingAnim"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "333": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_DeathReplayData"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "334": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_PlayerLifetimeStatInfo"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "336": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_ForceShopClosed"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "337": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_StaminaConsumed"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "338": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_AbilityNotify"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "339": {
+      "candidates": [],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "340": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_ParticipantStartSoundEvent"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "341": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_ParticipantStopSoundEvent"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "342": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_ParticipantStopSoundEventHash"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "343": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_ParticipantSetSoundEventParams"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "344": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_ParticipantSetLibraryStackFields"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "345": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_CurrencyChanged"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "346": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMessage_GameOver"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "347": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_BossKilled"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "348": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_BossDamaged"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "349": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_MidBossSpawned"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "350": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_RejuvStatus"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "351": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_KillStreak"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "352": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_TeamMsg"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "353": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_PlayerRespawned"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "354": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_CallCheaterVote"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "355": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMessage_MeleeHit"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "356": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_FlexSlotUnlocked"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "357": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_SeasonalKill"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "358": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_MusicQueue"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "360": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMessage_ItemPurchaseNotification"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "361": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_EntityPortalled"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "362": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_StreetBrawlScoring"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "363": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_HudGameAnnouncement"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "364": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_ItemDraftReaction"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "365": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMessage_ImportantAbilityUsed"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "366": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_BannedHeroes"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "367": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgCitadelCombatLogEntry"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "368": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_CombatLogBulkData"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "369": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_PlayerTyping"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "370": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_ChangeHeroStatus"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "371": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_LocalLobby"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "372": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_SoulBagPickup"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "373": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_HeroReleaseVote"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "374": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_ItemAcquired"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "375": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelUserMsg_MapTargetingCursor"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "400": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgTEEffectDispatch"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "401": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgTEArmorRicochet"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "402": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgTEBeamEntPoint"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "403": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgTEBeamEnts"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "404": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgTEBeamPoints"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "405": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgTEBeamRing"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "408": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgTEBubbles"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "409": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgTEBubbleTrail"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "410": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgTEDecal"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "411": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgTEWorldDecal"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "412": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgTEEnergySplash"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "413": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgTEFizz"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "414": {
+      "candidates": [],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "415": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgTEGlowSprite"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "416": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgTEImpact"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "417": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgTEMuzzleFlash"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "418": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgTEBloodStream"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "419": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgTEExplosion"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "420": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgTEDust"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "421": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgTELargeFunnel"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "422": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgTESparks"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "423": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgTEPhysicsProp"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "426": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgTESmoke"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "450": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgFireBullets"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "451": {
+      "candidates": [],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "458": {
+      "candidates": [],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "459": {
+      "candidates": [],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "461": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgBulletImpact"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "462": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgEnableSatVolumesEvent"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "463": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgPlaceSatVolumeEvent"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "464": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgDisableSatVolumesEvent"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "465": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgRemoveSatVolumeEvent"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "466": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CMsgRemoveBullet"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    },
+    "500": {
+      "candidates": [
+        {
+          "Protobuf": {
+            "type_name": "CCitadelEntityMsg_BreakablePropSpawnDebris"
+          }
+        }
+      ],
+      "has_unresolved_candidates": false,
+      "has_protobuf_transport": true
+    }
+  }
+}

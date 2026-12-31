@@ -1,0 +1,1543 @@
+---
+source: crates/inspect/tests/inspect/snapshots.rs
+description: soular-inspect events 144436635.dem --type-name CCitadelUserMsg_HeroKilled --limit 1000
+---
+{
+  "data": {
+    "items": [
+      {
+        "fields": {
+          "entindex_assisters": [
+            97
+          ],
+          "entindex_attacker": 90,
+          "entindex_inflictor": 90,
+          "entindex_scorer": 90,
+          "entindex_victim": 84,
+          "first_blood": true,
+          "killer_ability_id": 3428732129,
+          "killfeed_gold": 594,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 12601,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            94
+          ],
+          "entindex_attacker": 78,
+          "entindex_inflictor": 78,
+          "entindex_scorer": 78,
+          "entindex_victim": 79,
+          "first_blood": false,
+          "killer_ability_id": 2521902222,
+          "killfeed_gold": 688,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 18895,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            97,
+            90
+          ],
+          "entindex_attacker": 83,
+          "entindex_inflictor": 83,
+          "entindex_scorer": 83,
+          "entindex_victim": 78,
+          "first_blood": false,
+          "killer_ability_id": 2082220949,
+          "killfeed_gold": 639,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 19679,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            79
+          ],
+          "entindex_attacker": 97,
+          "entindex_inflictor": 97,
+          "entindex_scorer": 97,
+          "entindex_victim": 93,
+          "first_blood": false,
+          "killer_ability_id": 3255651252,
+          "killfeed_gold": 747,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 21782,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            86,
+            90
+          ],
+          "entindex_attacker": 76,
+          "entindex_inflictor": 76,
+          "entindex_scorer": 76,
+          "entindex_victim": 85,
+          "first_blood": false,
+          "killer_ability_id": 2840115251,
+          "killfeed_gold": 614,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 24277,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            79
+          ],
+          "entindex_attacker": 2814,
+          "entindex_inflictor": 2814,
+          "entindex_scorer": 97,
+          "entindex_victim": 84,
+          "first_blood": false,
+          "killer_ability_id": null,
+          "killfeed_gold": 605,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 25054,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [],
+          "entindex_attacker": 79,
+          "entindex_inflictor": 79,
+          "entindex_scorer": 79,
+          "entindex_victim": 84,
+          "first_blood": false,
+          "killer_ability_id": 1835738020,
+          "killfeed_gold": 865,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 27039,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            84
+          ],
+          "entindex_attacker": 93,
+          "entindex_inflictor": 93,
+          "entindex_scorer": 93,
+          "entindex_victim": 79,
+          "first_blood": false,
+          "killer_ability_id": 1558668879,
+          "killfeed_gold": 1102,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 27065,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            97
+          ],
+          "entindex_attacker": 83,
+          "entindex_inflictor": 83,
+          "entindex_scorer": 83,
+          "entindex_victim": 94,
+          "first_blood": false,
+          "killer_ability_id": 1235098866,
+          "killfeed_gold": 642,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 27504,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            78
+          ],
+          "entindex_attacker": 81,
+          "entindex_inflictor": 2998,
+          "entindex_scorer": 81,
+          "entindex_victim": 83,
+          "first_blood": false,
+          "killer_ability_id": 3242902780,
+          "killfeed_gold": 1206,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 27835,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [],
+          "entindex_attacker": 90,
+          "entindex_inflictor": 90,
+          "entindex_scorer": 90,
+          "entindex_victim": 93,
+          "first_blood": false,
+          "killer_ability_id": 988091080,
+          "killfeed_gold": 709,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 28205,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            97
+          ],
+          "entindex_attacker": 86,
+          "entindex_inflictor": 86,
+          "entindex_scorer": 86,
+          "entindex_victim": 85,
+          "first_blood": false,
+          "killer_ability_id": 3443575800,
+          "killfeed_gold": 875,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 31341,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [],
+          "entindex_attacker": 83,
+          "entindex_inflictor": 83,
+          "entindex_scorer": 83,
+          "entindex_victim": 78,
+          "first_blood": false,
+          "killer_ability_id": 2082220949,
+          "killfeed_gold": 767,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 31393,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            78,
+            94
+          ],
+          "entindex_attacker": 84,
+          "entindex_inflictor": 84,
+          "entindex_scorer": 84,
+          "entindex_victim": 83,
+          "first_blood": false,
+          "killer_ability_id": 1184405291,
+          "killfeed_gold": 955,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 31710,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            81,
+            78,
+            85
+          ],
+          "entindex_attacker": 94,
+          "entindex_inflictor": 94,
+          "entindex_scorer": 94,
+          "entindex_victim": 76,
+          "first_blood": false,
+          "killer_ability_id": 147493976,
+          "killfeed_gold": 753,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 33886,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            81,
+            78
+          ],
+          "entindex_attacker": 85,
+          "entindex_inflictor": 85,
+          "entindex_scorer": 85,
+          "entindex_victim": 79,
+          "first_blood": false,
+          "killer_ability_id": 3415298717,
+          "killfeed_gold": 779,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 34403,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            84
+          ],
+          "entindex_attacker": 94,
+          "entindex_inflictor": 94,
+          "entindex_scorer": 94,
+          "entindex_victim": 83,
+          "first_blood": false,
+          "killer_ability_id": 725153709,
+          "killfeed_gold": 862,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 35749,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [],
+          "entindex_attacker": 90,
+          "entindex_inflictor": 90,
+          "entindex_scorer": 90,
+          "entindex_victim": 84,
+          "first_blood": false,
+          "killer_ability_id": 3428732129,
+          "killfeed_gold": 844,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 36428,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [],
+          "entindex_attacker": 79,
+          "entindex_inflictor": 79,
+          "entindex_scorer": 79,
+          "entindex_victim": 85,
+          "first_blood": false,
+          "killer_ability_id": 1835738020,
+          "killfeed_gold": 845,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 36562,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            84,
+            94
+          ],
+          "entindex_attacker": 81,
+          "entindex_inflictor": 81,
+          "entindex_scorer": 81,
+          "entindex_victim": 83,
+          "first_blood": false,
+          "killer_ability_id": 2402901451,
+          "killfeed_gold": 709,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 39508,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            84,
+            93,
+            94,
+            85
+          ],
+          "entindex_attacker": 78,
+          "entindex_inflictor": 78,
+          "entindex_scorer": 78,
+          "entindex_victim": 86,
+          "first_blood": false,
+          "killer_ability_id": 98582110,
+          "killfeed_gold": 404,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 41080,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            93,
+            78,
+            85
+          ],
+          "entindex_attacker": 84,
+          "entindex_inflictor": 84,
+          "entindex_scorer": 84,
+          "entindex_victim": 76,
+          "first_blood": false,
+          "killer_ability_id": 160782216,
+          "killfeed_gold": 516,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 41246,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            83,
+            86
+          ],
+          "entindex_attacker": 97,
+          "entindex_inflictor": 97,
+          "entindex_scorer": 97,
+          "entindex_victim": 78,
+          "first_blood": false,
+          "killer_ability_id": 3255651252,
+          "killfeed_gold": 628,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 41464,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            93
+          ],
+          "entindex_attacker": 78,
+          "entindex_inflictor": 78,
+          "entindex_scorer": 78,
+          "entindex_victim": 90,
+          "first_blood": false,
+          "killer_ability_id": 3764085067,
+          "killfeed_gold": 1095,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 45133,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            76,
+            79
+          ],
+          "entindex_attacker": 97,
+          "entindex_inflictor": 97,
+          "entindex_scorer": 97,
+          "entindex_victim": 81,
+          "first_blood": false,
+          "killer_ability_id": 3255651252,
+          "killfeed_gold": 678,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 45949,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            94
+          ],
+          "entindex_attacker": 84,
+          "entindex_inflictor": 84,
+          "entindex_scorer": 84,
+          "entindex_victim": 97,
+          "first_blood": false,
+          "killer_ability_id": 98582110,
+          "killfeed_gold": 1077,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 46580,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            83,
+            97
+          ],
+          "entindex_attacker": 79,
+          "entindex_inflictor": 79,
+          "entindex_scorer": 79,
+          "entindex_victim": 84,
+          "first_blood": false,
+          "killer_ability_id": 225271804,
+          "killfeed_gold": 686,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 46671,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            76,
+            83
+          ],
+          "entindex_attacker": 79,
+          "entindex_inflictor": 79,
+          "entindex_scorer": 79,
+          "entindex_victim": 85,
+          "first_blood": false,
+          "killer_ability_id": 2460791803,
+          "killfeed_gold": 694,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 47463,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            76,
+            83
+          ],
+          "entindex_attacker": 79,
+          "entindex_inflictor": 79,
+          "entindex_scorer": 79,
+          "entindex_victim": 94,
+          "first_blood": false,
+          "killer_ability_id": 1458044103,
+          "killfeed_gold": 702,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 48154,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            86
+          ],
+          "entindex_attacker": 97,
+          "entindex_inflictor": 97,
+          "entindex_scorer": 97,
+          "entindex_victim": 78,
+          "first_blood": false,
+          "killer_ability_id": 3255651252,
+          "killfeed_gold": 969,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 49326,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            78
+          ],
+          "entindex_attacker": 93,
+          "entindex_inflictor": 93,
+          "entindex_scorer": 93,
+          "entindex_victim": 97,
+          "first_blood": false,
+          "killer_ability_id": 715325746,
+          "killfeed_gold": 1295,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 49531,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            97,
+            90
+          ],
+          "entindex_attacker": 86,
+          "entindex_inflictor": 86,
+          "entindex_scorer": 86,
+          "entindex_victim": 93,
+          "first_blood": false,
+          "killer_ability_id": 395944548,
+          "killfeed_gold": 737,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 49921,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            84,
+            85
+          ],
+          "entindex_attacker": 94,
+          "entindex_inflictor": 94,
+          "entindex_scorer": 94,
+          "entindex_victim": 83,
+          "first_blood": false,
+          "killer_ability_id": 147493976,
+          "killfeed_gold": 920,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 50867,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            76,
+            86,
+            79
+          ],
+          "entindex_attacker": 97,
+          "entindex_inflictor": 97,
+          "entindex_scorer": 97,
+          "entindex_victim": 84,
+          "first_blood": false,
+          "killer_ability_id": 3334760137,
+          "killfeed_gold": 636,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 54430,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            78,
+            85
+          ],
+          "entindex_attacker": 81,
+          "entindex_inflictor": 3689,
+          "entindex_scorer": 81,
+          "entindex_victim": 86,
+          "first_blood": false,
+          "killer_ability_id": 3242902780,
+          "killfeed_gold": 963,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 55315,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            84
+          ],
+          "entindex_attacker": 78,
+          "entindex_inflictor": 78,
+          "entindex_scorer": 78,
+          "entindex_victim": 83,
+          "first_blood": false,
+          "killer_ability_id": 2521902222,
+          "killfeed_gold": 1249,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 58576,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            83,
+            97
+          ],
+          "entindex_attacker": 86,
+          "entindex_inflictor": 86,
+          "entindex_scorer": 86,
+          "entindex_victim": 84,
+          "first_blood": false,
+          "killer_ability_id": 3021389868,
+          "killfeed_gold": 820,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 58817,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            81,
+            78,
+            94,
+            85
+          ],
+          "entindex_attacker": 93,
+          "entindex_inflictor": 93,
+          "entindex_scorer": 93,
+          "entindex_victim": 86,
+          "first_blood": false,
+          "killer_ability_id": 218284420,
+          "killfeed_gold": 619,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 59834,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            93,
+            78,
+            94,
+            85
+          ],
+          "entindex_attacker": 81,
+          "entindex_inflictor": 3783,
+          "entindex_scorer": 81,
+          "entindex_victim": 97,
+          "first_blood": false,
+          "killer_ability_id": 3242902780,
+          "killfeed_gold": 645,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 59936,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [],
+          "entindex_attacker": 83,
+          "entindex_inflictor": 83,
+          "entindex_scorer": 83,
+          "entindex_victim": 81,
+          "first_blood": false,
+          "killer_ability_id": 519260576,
+          "killfeed_gold": 1273,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 62825,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            84,
+            81
+          ],
+          "entindex_attacker": 94,
+          "entindex_inflictor": 94,
+          "entindex_scorer": 94,
+          "entindex_victim": 83,
+          "first_blood": false,
+          "killer_ability_id": 725153709,
+          "killfeed_gold": 980,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 62911,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            76,
+            79
+          ],
+          "entindex_attacker": 97,
+          "entindex_inflictor": 97,
+          "entindex_scorer": 97,
+          "entindex_victim": 78,
+          "first_blood": false,
+          "killer_ability_id": 3190916303,
+          "killfeed_gold": 866,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 62925,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            76,
+            97
+          ],
+          "entindex_attacker": 79,
+          "entindex_inflictor": 79,
+          "entindex_scorer": 79,
+          "entindex_victim": 85,
+          "first_blood": false,
+          "killer_ability_id": 2460791803,
+          "killfeed_gold": 877,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 63959,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            94,
+            85
+          ],
+          "entindex_attacker": 84,
+          "entindex_inflictor": 84,
+          "entindex_scorer": 84,
+          "entindex_victim": 76,
+          "first_blood": false,
+          "killer_ability_id": 3190916303,
+          "killfeed_gold": 1099,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 64538,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            79,
+            97
+          ],
+          "entindex_attacker": 90,
+          "entindex_inflictor": 90,
+          "entindex_scorer": 90,
+          "entindex_victim": 94,
+          "first_blood": false,
+          "killer_ability_id": 3428732129,
+          "killfeed_gold": 883,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 64574,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            76,
+            86,
+            97,
+            90
+          ],
+          "entindex_attacker": 79,
+          "entindex_inflictor": 79,
+          "entindex_scorer": 79,
+          "entindex_victim": 84,
+          "first_blood": false,
+          "killer_ability_id": 225271804,
+          "killfeed_gold": 578,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 65309,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            93,
+            78,
+            85
+          ],
+          "entindex_attacker": 81,
+          "entindex_inflictor": 81,
+          "entindex_scorer": 81,
+          "entindex_victim": 97,
+          "first_blood": false,
+          "killer_ability_id": 3242902780,
+          "killfeed_gold": 909,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 66691,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            93,
+            78,
+            85
+          ],
+          "entindex_attacker": 81,
+          "entindex_inflictor": 81,
+          "entindex_scorer": 81,
+          "entindex_victim": 83,
+          "first_blood": false,
+          "killer_ability_id": 3242902780,
+          "killfeed_gold": 905,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 66691,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            83,
+            79,
+            97,
+            90
+          ],
+          "entindex_attacker": 86,
+          "entindex_inflictor": 86,
+          "entindex_scorer": 86,
+          "entindex_victim": 78,
+          "first_blood": false,
+          "killer_ability_id": 2590796390,
+          "killfeed_gold": 588,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 66778,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            86,
+            79,
+            90
+          ],
+          "entindex_attacker": 76,
+          "entindex_inflictor": 76,
+          "entindex_scorer": 76,
+          "entindex_victim": 85,
+          "first_blood": false,
+          "killer_ability_id": 811521119,
+          "killfeed_gold": 759,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 67938,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            81,
+            93,
+            94
+          ],
+          "entindex_attacker": 84,
+          "entindex_inflictor": 84,
+          "entindex_scorer": 84,
+          "entindex_victim": 79,
+          "first_blood": false,
+          "killer_ability_id": 160782216,
+          "killfeed_gold": 1084,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 68905,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            86
+          ],
+          "entindex_attacker": 76,
+          "entindex_inflictor": 76,
+          "entindex_scorer": 76,
+          "entindex_victim": 81,
+          "first_blood": false,
+          "killer_ability_id": 811521119,
+          "killfeed_gold": 1263,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 68974,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            76,
+            86,
+            97
+          ],
+          "entindex_attacker": 83,
+          "entindex_inflictor": 83,
+          "entindex_scorer": 83,
+          "entindex_victim": 94,
+          "first_blood": false,
+          "killer_ability_id": 2082220949,
+          "killfeed_gold": 780,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 70219,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            94
+          ],
+          "entindex_attacker": 84,
+          "entindex_inflictor": 84,
+          "entindex_scorer": 84,
+          "entindex_victim": 86,
+          "first_blood": false,
+          "killer_ability_id": 98582110,
+          "killfeed_gold": 1530,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 70402,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            84,
+            93,
+            85
+          ],
+          "entindex_attacker": 78,
+          "entindex_inflictor": 78,
+          "entindex_scorer": 78,
+          "entindex_victim": 97,
+          "first_blood": false,
+          "killer_ability_id": 4053935515,
+          "killfeed_gold": 947,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 70898,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            76,
+            97
+          ],
+          "entindex_attacker": 83,
+          "entindex_inflictor": 83,
+          "entindex_scorer": 83,
+          "entindex_victim": 78,
+          "first_blood": false,
+          "killer_ability_id": 1235098866,
+          "killfeed_gold": 955,
+          "respawn_reason": 0,
+          "victim_team_number": 2
+        },
+        "message_id": 319,
+        "tick": 70969,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            84,
+            85
+          ],
+          "entindex_attacker": 93,
+          "entindex_inflictor": 4075,
+          "entindex_scorer": 93,
+          "entindex_victim": 76,
+          "first_blood": false,
+          "killer_ability_id": 715325746,
+          "killfeed_gold": 1263,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 71537,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            84,
+            78,
+            85
+          ],
+          "entindex_attacker": 81,
+          "entindex_inflictor": 81,
+          "entindex_scorer": 81,
+          "entindex_victim": 97,
+          "first_blood": false,
+          "killer_ability_id": 2402901451,
+          "killfeed_gold": 963,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 78092,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            78,
+            85
+          ],
+          "entindex_attacker": 81,
+          "entindex_inflictor": 81,
+          "entindex_scorer": 81,
+          "entindex_victim": 76,
+          "first_blood": false,
+          "killer_ability_id": 3242902780,
+          "killfeed_gold": 1210,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 78579,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            84,
+            78,
+            94
+          ],
+          "entindex_attacker": 81,
+          "entindex_inflictor": 81,
+          "entindex_scorer": 81,
+          "entindex_victim": 79,
+          "first_blood": false,
+          "killer_ability_id": 3242902780,
+          "killfeed_gold": 1138,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 85046,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            84,
+            81,
+            94
+          ],
+          "entindex_attacker": 78,
+          "entindex_inflictor": 78,
+          "entindex_scorer": 78,
+          "entindex_victim": 86,
+          "first_blood": false,
+          "killer_ability_id": 2521902222,
+          "killfeed_gold": 997,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 87124,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            93,
+            78,
+            94
+          ],
+          "entindex_attacker": 85,
+          "entindex_inflictor": 85,
+          "entindex_scorer": 85,
+          "entindex_victim": 83,
+          "first_blood": false,
+          "killer_ability_id": 26002154,
+          "killfeed_gold": 992,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 92864,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            81,
+            93,
+            78,
+            85
+          ],
+          "entindex_attacker": 94,
+          "entindex_inflictor": 94,
+          "entindex_scorer": 94,
+          "entindex_victim": 97,
+          "first_blood": false,
+          "killer_ability_id": 725153709,
+          "killfeed_gold": 775,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 92910,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            84,
+            81,
+            78,
+            94,
+            85
+          ],
+          "entindex_attacker": 93,
+          "entindex_inflictor": 3950,
+          "entindex_scorer": 93,
+          "entindex_victim": 90,
+          "first_blood": false,
+          "killer_ability_id": 715325746,
+          "killfeed_gold": 793,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 93405,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            84,
+            81,
+            94,
+            85
+          ],
+          "entindex_attacker": 93,
+          "entindex_inflictor": 93,
+          "entindex_scorer": 93,
+          "entindex_victim": 86,
+          "first_blood": false,
+          "killer_ability_id": 1558668879,
+          "killfeed_gold": 783,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 93956,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            84,
+            81,
+            85
+          ],
+          "entindex_attacker": 94,
+          "entindex_inflictor": 94,
+          "entindex_scorer": 94,
+          "entindex_victim": 76,
+          "first_blood": false,
+          "killer_ability_id": 147493976,
+          "killfeed_gold": 1000,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 94352,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            81,
+            94,
+            85
+          ],
+          "entindex_attacker": 84,
+          "entindex_inflictor": 84,
+          "entindex_scorer": 84,
+          "entindex_victim": 79,
+          "first_blood": false,
+          "killer_ability_id": 3190916303,
+          "killfeed_gold": 1005,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 94866,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            85
+          ],
+          "entindex_attacker": 78,
+          "entindex_inflictor": 78,
+          "entindex_scorer": 78,
+          "entindex_victim": 90,
+          "first_blood": false,
+          "killer_ability_id": 3764085067,
+          "killfeed_gold": 1886,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 104850,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            93
+          ],
+          "entindex_attacker": 81,
+          "entindex_inflictor": 81,
+          "entindex_scorer": 81,
+          "entindex_victim": 76,
+          "first_blood": false,
+          "killer_ability_id": 3242902780,
+          "killfeed_gold": 1780,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 105793,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            78,
+            94
+          ],
+          "entindex_attacker": 84,
+          "entindex_inflictor": 84,
+          "entindex_scorer": 84,
+          "entindex_victim": 97,
+          "first_blood": false,
+          "killer_ability_id": 26002154,
+          "killfeed_gold": 1317,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 106131,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            84,
+            81,
+            85
+          ],
+          "entindex_attacker": 78,
+          "entindex_inflictor": 78,
+          "entindex_scorer": 78,
+          "entindex_victim": 79,
+          "first_blood": false,
+          "killer_ability_id": 3764085067,
+          "killfeed_gold": 1093,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 106875,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            84
+          ],
+          "entindex_attacker": 85,
+          "entindex_inflictor": 85,
+          "entindex_scorer": 85,
+          "entindex_victim": 90,
+          "first_blood": false,
+          "killer_ability_id": 3415298717,
+          "killfeed_gold": 1840,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 109848,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            94
+          ],
+          "entindex_attacker": 93,
+          "entindex_inflictor": 93,
+          "entindex_scorer": 93,
+          "entindex_victim": 86,
+          "first_blood": false,
+          "killer_ability_id": 218284420,
+          "killfeed_gold": 1852,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 110665,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            84,
+            93,
+            78,
+            94,
+            85
+          ],
+          "entindex_attacker": 81,
+          "entindex_inflictor": 81,
+          "entindex_scorer": 81,
+          "entindex_victim": 97,
+          "first_blood": false,
+          "killer_ability_id": 548943648,
+          "killfeed_gold": 806,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 111255,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            84,
+            81,
+            78,
+            94
+          ],
+          "entindex_attacker": 93,
+          "entindex_inflictor": 93,
+          "entindex_scorer": 93,
+          "entindex_victim": 76,
+          "first_blood": false,
+          "killer_ability_id": 343572757,
+          "killfeed_gold": 892,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 111496,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      },
+      {
+        "fields": {
+          "entindex_assisters": [
+            84,
+            93,
+            78,
+            94,
+            85
+          ],
+          "entindex_attacker": 81,
+          "entindex_inflictor": 81,
+          "entindex_scorer": 81,
+          "entindex_victim": 79,
+          "first_blood": false,
+          "killer_ability_id": 2402901451,
+          "killfeed_gold": 814,
+          "respawn_reason": 0,
+          "victim_team_number": 3
+        },
+        "message_id": 319,
+        "tick": 112494,
+        "type_name": "CCitadelUserMsg_HeroKilled"
+      }
+    ],
+    "limit": 1000,
+    "offset": 0,
+    "returned": 76,
+    "total_matching": 76,
+    "type_names": [
+      "CCitadelUserMsg_HeroKilled"
+    ]
+  },
+  "game_version": 6875,
+  "soular_version": "[soular_version]",
+  "subcommand": "events"
+}

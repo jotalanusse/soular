@@ -1,0 +1,13 @@
+[package]
+name = "soular-jobs"
+description = "Resource limits for tools of Deadlock (Source 2) demos: the job count, the memory limit, the available-memory reading and the worker pool they bound."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+thiserror.workspace = true
+
+[lints]
+workspace = true

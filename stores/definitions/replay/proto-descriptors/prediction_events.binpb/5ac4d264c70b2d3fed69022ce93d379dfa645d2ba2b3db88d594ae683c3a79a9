@@ -1,0 +1,19 @@
+
+prediction_events.protonetworkbasetypes.proto"’
+CPredictionEvent_Teleport
+origin (2.CMsgVector
+angles (2.CMsgQAngle
+drop_to_ground_range (
+velocity (2.CMsgVector"1
+CPredictionEvent_StringCommand
+command (	"y
+CPredictionEvent_Diagnostic
+
+id (
+requested_sync (
+requested_player_index (
+execution_sync (*X
+EBasePredictionEvents
+BPE_StringCommand€
+BPE_Teleport‚
+BPE_Diagnostic€€B’basetypes.h’entityhandle.h

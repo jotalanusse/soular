@@ -1,0 +1,320 @@
+---
+source: crates/inspect/tests/inspect/snapshots.rs
+description: soular-inspect commands 127999033.dem
+---
+{
+  "data": {
+    "command_kinds": [
+      {
+        "command_id": 0,
+        "compressed_frame_count": 0,
+        "frame_count": 1,
+        "kind": "stop",
+        "total_encoded_size_bytes": 0
+      },
+      {
+        "command_id": 1,
+        "compressed_frame_count": 0,
+        "frame_count": 1,
+        "kind": "file_header",
+        "total_encoded_size_bytes": 206
+      },
+      {
+        "command_id": 2,
+        "compressed_frame_count": 0,
+        "frame_count": 1,
+        "kind": "file_info",
+        "total_encoded_size_bytes": 15
+      },
+      {
+        "command_id": 3,
+        "compressed_frame_count": 0,
+        "frame_count": 1,
+        "kind": "sync_tick",
+        "total_encoded_size_bytes": 0
+      },
+      {
+        "command_id": 4,
+        "compressed_frame_count": 1,
+        "frame_count": 1,
+        "kind": "send_tables",
+        "total_encoded_size_bytes": 69463
+      },
+      {
+        "command_id": 5,
+        "compressed_frame_count": 1,
+        "frame_count": 1,
+        "kind": "class_info",
+        "total_encoded_size_bytes": 14695
+      },
+      {
+        "command_id": 6,
+        "compressed_frame_count": 1,
+        "frame_count": 1,
+        "kind": "string_tables",
+        "total_encoded_size_bytes": 69929
+      },
+      {
+        "command_id": 7,
+        "compressed_frame_count": 113939,
+        "frame_count": 206421,
+        "kind": "packet",
+        "total_encoded_size_bytes": 538765847
+      },
+      {
+        "command_id": 8,
+        "compressed_frame_count": 3,
+        "frame_count": 10,
+        "kind": "signon_packet",
+        "total_encoded_size_bytes": 108324
+      },
+      {
+        "command_id": 13,
+        "compressed_frame_count": 54,
+        "frame_count": 54,
+        "kind": "full_packet",
+        "total_encoded_size_bytes": 13632740
+      },
+      {
+        "command_id": 15,
+        "compressed_frame_count": 0,
+        "frame_count": 1,
+        "kind": "spawn_groups",
+        "total_encoded_size_bytes": 0
+      }
+    ],
+    "distinct_tick_count": 206421,
+    "end": "stopped",
+    "first_tick": 1,
+    "frame_count": 206493,
+    "full_packets": {
+      "distinct_tick_intervals": [
+        3840
+      ],
+      "full_packet_count": 54,
+      "positions": [
+        {
+          "offset_bytes": 407579,
+          "tick": 1
+        },
+        {
+          "offset_bytes": 8642312,
+          "tick": 3841
+        },
+        {
+          "offset_bytes": 17488405,
+          "tick": 7681
+        },
+        {
+          "offset_bytes": 26933265,
+          "tick": 11521
+        },
+        {
+          "offset_bytes": 36972512,
+          "tick": 15361
+        },
+        {
+          "offset_bytes": 46917421,
+          "tick": 19201
+        },
+        {
+          "offset_bytes": 57086213,
+          "tick": 23041
+        },
+        {
+          "offset_bytes": 66919557,
+          "tick": 26881
+        },
+        {
+          "offset_bytes": 76356053,
+          "tick": 30721
+        },
+        {
+          "offset_bytes": 86596516,
+          "tick": 34561
+        },
+        {
+          "offset_bytes": 96761308,
+          "tick": 38401
+        },
+        {
+          "offset_bytes": 106724502,
+          "tick": 42241
+        },
+        {
+          "offset_bytes": 116479399,
+          "tick": 46081
+        },
+        {
+          "offset_bytes": 126582806,
+          "tick": 49921
+        },
+        {
+          "offset_bytes": 136996027,
+          "tick": 53761
+        },
+        {
+          "offset_bytes": 147254920,
+          "tick": 57601
+        },
+        {
+          "offset_bytes": 157118265,
+          "tick": 61441
+        },
+        {
+          "offset_bytes": 167017777,
+          "tick": 65281
+        },
+        {
+          "offset_bytes": 176816748,
+          "tick": 69121
+        },
+        {
+          "offset_bytes": 187064579,
+          "tick": 72961
+        },
+        {
+          "offset_bytes": 197069222,
+          "tick": 76801
+        },
+        {
+          "offset_bytes": 206881157,
+          "tick": 80641
+        },
+        {
+          "offset_bytes": 217595146,
+          "tick": 84481
+        },
+        {
+          "offset_bytes": 228199243,
+          "tick": 88321
+        },
+        {
+          "offset_bytes": 238642217,
+          "tick": 92161
+        },
+        {
+          "offset_bytes": 249286180,
+          "tick": 96001
+        },
+        {
+          "offset_bytes": 260360651,
+          "tick": 99841
+        },
+        {
+          "offset_bytes": 270992627,
+          "tick": 103681
+        },
+        {
+          "offset_bytes": 281195046,
+          "tick": 107521
+        },
+        {
+          "offset_bytes": 291166479,
+          "tick": 111361
+        },
+        {
+          "offset_bytes": 301417772,
+          "tick": 115201
+        },
+        {
+          "offset_bytes": 311151923,
+          "tick": 119041
+        },
+        {
+          "offset_bytes": 321269858,
+          "tick": 122881
+        },
+        {
+          "offset_bytes": 331042458,
+          "tick": 126721
+        },
+        {
+          "offset_bytes": 341168876,
+          "tick": 130561
+        },
+        {
+          "offset_bytes": 350799365,
+          "tick": 134401
+        },
+        {
+          "offset_bytes": 362288347,
+          "tick": 138241
+        },
+        {
+          "offset_bytes": 373558896,
+          "tick": 142081
+        },
+        {
+          "offset_bytes": 384479543,
+          "tick": 145921
+        },
+        {
+          "offset_bytes": 395382326,
+          "tick": 149761
+        },
+        {
+          "offset_bytes": 406641103,
+          "tick": 153601
+        },
+        {
+          "offset_bytes": 417752340,
+          "tick": 157441
+        },
+        {
+          "offset_bytes": 428516457,
+          "tick": 161281
+        },
+        {
+          "offset_bytes": 439386268,
+          "tick": 165121
+        },
+        {
+          "offset_bytes": 449104891,
+          "tick": 168961
+        },
+        {
+          "offset_bytes": 460241183,
+          "tick": 172801
+        },
+        {
+          "offset_bytes": 470947727,
+          "tick": 176641
+        },
+        {
+          "offset_bytes": 481945579,
+          "tick": 180481
+        },
+        {
+          "offset_bytes": 493948067,
+          "tick": 184321
+        },
+        {
+          "offset_bytes": 504267476,
+          "tick": 188161
+        },
+        {
+          "offset_bytes": 514714656,
+          "tick": 192001
+        },
+        {
+          "offset_bytes": 527464497,
+          "tick": 195841
+        },
+        {
+          "offset_bytes": 537727126,
+          "tick": 199681
+        },
+        {
+          "offset_bytes": 549743764,
+          "tick": 203521
+        }
+      ]
+    },
+    "last_tick": 206421,
+    "signon_frame_count": 15
+  },
+  "game_version": 6828,
+  "soular_version": "[soular_version]",
+  "subcommand": "commands"
+}

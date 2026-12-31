@@ -1,0 +1,64 @@
+{
+  "coordinate_settings": {"coordinate_integer_bits":14,"coordinate_fractional_bits":5,"multiplayer_integer_bits":11,"multiplayer_fractional_bits":3,"normal_fractional_bits":11,"angle_bits":20},
+  "classes": [
+    "CCitadelTeam",
+    "CFish",
+    "CRagdollManager",
+    "CTeam"
+  ],
+  "serializers": [
+    {"name": "CCitadelTeam", "version": 0, "fields": [
+      {"name":"m_vecFOWEntities","var_type":"CUtlVectorEmbeddedNetworkVar< STeamFOWEntity >","serializer":{"name":"STeamFOWEntity","version":0}},
+      {"name":"m_iTeamNum","var_type":"uint8","encoder":"fixed8"},
+      {"name":"m_aPlayers","var_type":"CNetworkUtlVectorBase< CHandle< CBasePlayerController > >","value_serializer":"ehandle"},
+      {"name":"m_aPawns","var_type":"CNetworkUtlVectorBase< CHandle< CBasePlayerPawn > >","value_serializer":"ehandle"},
+      {"name":"m_iScore","var_type":"int32"},
+      {"name":"m_iRoundsWon","var_type":"int32"},
+      {"name":"m_szTeamname","var_type":"char[129]"},
+      {"name":"m_flBaseObjectiveHealth","var_type":"float32","bit_count":32},
+      {"name":"m_vecBaseLocationX","var_type":"int32"},
+      {"name":"m_vecBaseLocationY","var_type":"int32"},
+      {"name":"m_bHasValidBaseLocation","var_type":"bool"},
+      {"name":"m_nBossesAlive","var_type":"int32"},
+      {"name":"m_nBossesMax","var_type":"int32"},
+      {"name":"m_nFlexSlotsUnlocked","var_type":"EFlexSlotTypes_t"},
+      {"name":"m_nBaseGuardianLanesCleared","var_type":"int32"},
+      {"name":"m_nStreetBrawlScore","var_type":"int32"},
+      {"name":"m_nStreetBrawlScoreLastRound","var_type":"int32"}
+    ]},
+    {"name": "CFish", "version": 0, "fields": [
+      {"name":"m_lifeState","var_type":"uint8","encoder":"fixed8"},
+      {"name":"m_x","var_type":"float32","bit_count":32,"value_serializer":"fish_pos_x"},
+      {"name":"m_y","var_type":"float32","bit_count":32,"value_serializer":"fish_pos_y"},
+      {"name":"m_z","var_type":"float32","bit_count":32,"value_serializer":"fish_pos_z"},
+      {"name":"m_angle","var_type":"float32","bit_count":7,"high":360.0,"encode_flags":1,"value_serializer":"angle_normalize_positive"},
+      {"name":"m_poolOrigin","var_type":"VectorWS","encoder":"coord"},
+      {"name":"m_waterLevel","var_type":"float32","bit_count":32}
+    ]},
+    {"name": "CRagdollManager", "version": 0, "fields": [
+      {"name":"m_iCurrentMaxRagdollCount","var_type":"int8","encoder":"fixed8"}
+    ]},
+    {"name": "CTeam", "version": 0, "fields": [
+      {"name":"m_iTeamNum","var_type":"uint8","encoder":"fixed8"},
+      {"name":"m_aPlayers","var_type":"CNetworkUtlVectorBase< CHandle< CBasePlayerController > >","value_serializer":"ehandle"},
+      {"name":"m_aPawns","var_type":"CNetworkUtlVectorBase< CHandle< CBasePlayerPawn > >","value_serializer":"ehandle"},
+      {"name":"m_iScore","var_type":"int32"},
+      {"name":"m_iRoundsWon","var_type":"int32"},
+      {"name":"m_szTeamname","var_type":"char[129]"}
+    ]},
+    {"name": "STeamFOWEntity", "version": 0, "fields": [
+      {"name":"m_nPositionX","var_type":"uint8","encoder":"fixed8"},
+      {"name":"m_nPositionY","var_type":"uint8","encoder":"fixed8"},
+      {"name":"m_nEntIndex","var_type":"CEntityIndex"},
+      {"name":"m_nTeam","var_type":"int32"},
+      {"name":"m_eClass","var_type":"Class_T"},
+      {"name":"m_iLane","var_type":"int32"},
+      {"name":"m_eHeight","var_type":"EMinimapHeight","encoder":"fixed8"},
+      {"name":"m_bVisibleOnMap","var_type":"bool"},
+      {"name":"m_bBackdoorProtectionActive","var_type":"bool"},
+      {"name":"m_nTickHidden","var_type":"GameTick_t"},
+      {"name":"m_strCSSClass","var_type":"CUtlString"},
+      {"name":"m_nHealthPercent","var_type":"uint8","encoder":"fixed8"}
+    ]}
+  ]
+}

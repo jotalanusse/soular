@@ -1,0 +1,377 @@
+
+gcsdk_gcmessages.protovalveextensions.protosteammessages.proto,steammessages_steamlearn.steamworkssdk.proto"b
+CExtraMsgBlock
+msg_type (
+contents (Bøäd
+msg_key (
+is_compressed ("°
+CMsgSteamLearnServerInfo2
+access_tokens (2.CMsgSteamLearnAccessTokens<
+project_infos (2%.CMsgSteamLearnServerInfo.ProjectInfo¡
+ProjectInfo
+
+project_id ("
+snapshot_published_version (#
+inference_published_version (
+snapshot_percentage (
+snapshot_enabled ("A
+CMsgGCAssertJobData
+message_type (	
+message_data ("#
+CMsgGCConCommand
+command (	"{
+CMsgSDOAssert
+sdo_type ((
+requests (2.CMsgSDOAssert.Request.
+Request
+key (
+requesting_job (	")
+CMsgSOIDOwner
+type (
+
+id ("ƒ
+CMsgSOSingleObject
+type_id (
+object_data (
+version ("
+
+owner_soid (2.CMsgSOIDOwner
+
+service_id ("Û
+CMsgSOMultipleObjects=
+objects_modified (2#.CMsgSOMultipleObjects.SingleObject
+version (:
+objects_added (2#.CMsgSOMultipleObjects.SingleObject<
+objects_removed (2#.CMsgSOMultipleObjects.SingleObject"
+
+owner_soid (2.CMsgSOIDOwner
+
+service_id (@
+SingleObject
+type_id (
+object_data (:
+€¦€ˆ¦€"ü
+CMsgSOCacheSubscribed6
+objects (2%.CMsgSOCacheSubscribed.SubscribedType
+version ("
+
+owner_soid (2.CMsgSOIDOwner
+
+service_id (
+service_list (
+sync_version (6
+SubscribedType
+type_id (
+object_data ("”
+CMsgSOCacheSubscribedUpToDate
+version ("
+
+owner_soid (2.CMsgSOIDOwner
+
+service_id (
+service_list (
+sync_version ("=
+CMsgSOCacheUnsubscribed"
+
+owner_soid (2.CMsgSOIDOwner"“
+CMsgSOCacheSubscriptionCheck
+version ("
+
+owner_soid (2.CMsgSOIDOwner
+
+service_id (
+service_list (
+sync_version ("D
+CMsgSOCacheSubscriptionRefresh"
+
+owner_soid (2.CMsgSOIDOwner"%
+CMsgSOCacheVersion
+version ("L
+CMsgGCMultiplexMessage
+msgtype (
+payload (
+steamids ("M
+CMsgGCToGCSubGCStarting2
+	dir_index (:-1B¢GCSDK::GCDirIndex_tª-1"Š
+CGCToGCMsgMasterAck2
+	dir_index (:-1B¢GCSDK::GCDirIndex_tª-1
+machine_name (	
+process_name (	/
+	directory (2.CGCToGCMsgMasterAck.Processb
+Process2
+	dir_index (:-1B¢GCSDK::GCDirIndex_tª-1#
+type_instances (B¢GCType_t"2
+CGCToGCMsgMasterAck_Response
+eresult (:2"7
+CMsgGCToGCUniverseStartup
+is_initial_startup ("4
+!CMsgGCToGCUniverseStartupResponse
+eresult ("¯
+CGCToGCMsgMasterStartupComplete8
+gc_info (2'.CGCToGCMsgMasterStartupComplete.GCInfoR
+GCInfo2
+	dir_index (:-1B¢GCSDK::GCDirIndex_tª-1
+machine_name (	"L
+CGCToGCMsgRouted
+msg_type (
+	sender_id (
+net_message (">
+CGCToGCMsgRoutedReply
+msg_type (
+net_message ("•
+CMsgGCUpdateSubGCSessionInfo9
+updates (2(.CMsgGCUpdateSubGCSessionInfo.CMsgUpdate:
+
+CMsgUpdate
+steamid (
+
+ip (
+trusted ("0
+CMsgGCRequestSubGCSessionInfo
+steamid ("c
+%CMsgGCRequestSubGCSessionInfoResponse
+
+ip (
+trusted (
+port (
+success ("x
+CMsgSOCacheHaveVersion
+soid (2.CMsgSOIDOwner
+version (
+
+service_id (
+cached_file_version ("Ý
+CMsgClientHello
+version (6
+socache_have_versions (2.CMsgSOCacheHaveVersion
+client_session_need (,
+client_launcher (2.PartnerAccountType
+client_language (-
+engine (2.ESourceEngine:k_ESE_Source1
+steamdatagram_login (
+platform_id	 (
+game_msg
+ (
+os_type (
+render_system (
+render_system_req (
+screen_width (
+screen_height (
+screen_refresh (
+render_width (
+render_height (
+
+swap_width (
+swap_height (
+is_steam_china (
+is_steam_china_client (
+platform_name (	"‚
+CMsgClientWelcome
+version (
+	game_data (;
+outofdate_subscribed_caches (2.CMsgSOCacheSubscribedA
+uptodate_subscribed_caches (2.CMsgSOCacheSubscriptionCheck-
+location (2.CMsgClientWelcome.Location
+gc_socache_file_version	 (
+txn_country_code
+ (	
+
+game_data2 ($
+rtime32_gc_welcome_timestamp (
+currency (
+balance (
+balance_url (	
+has_accepted_china_ssa (
+is_banned_steam_china (0
+additional_welcome_msgs (2.CExtraMsgBlock:
+steam_learn_server_info (2.CMsgSteamLearnServerInfo@
+Location
+latitude (
+	longitude (
+country (	"Ä
+CMsgConnectionStatus#
+status (2.GCConnectionStatus
+client_session_need (
+queue_position (
+
+queue_size (
+wait_seconds ((
+ estimated_wait_seconds_remaining ("ø
+CMsgGCToGCSOCacheSubscribe
+
+subscriber (
+subscribe_to_id (
+sync_version (C
+have_versions (2,.CMsgGCToGCSOCacheSubscribe.CMsgHaveVersions
+subscribe_to_type (7
+CMsgHaveVersions
+
+service_id (
+version ("n
+CMsgGCToGCSOCacheUnsubscribe
+
+subscriber (
+unsubscribe_from_id (
+unsubscribe_from_type ("
+CMsgGCClientPing"Š
+CMsgGCToGCForwardAccountDetails
+steamid (A
+account_details (2(.CGCSystemMsg_GetAccountDetails_Response
+age_seconds ("u
+CMsgGCToGCLoadSessionSOCache
+
+account_id (A
+forward_account_details (2 .CMsgGCToGCForwardAccountDetails"&
+$CMsgGCToGCLoadSessionSOCacheResponse"f
+CMsgGCToGCUpdateSessionStats
+user_sessions (
+server_sessions (
+in_logon_surge ("
+CMsgGCToClientRequestDropped"í
+*CWorkshop_PopulateItemDescriptions_Request
+appid (\
+	languages (2I.CWorkshop_PopulateItemDescriptions_Request.ItemDescriptionsLanguageBlockE
+SingleItemDescription
+
+gameitemid (
+item_description (	Š
+ItemDescriptionsLanguageBlock
+language (	W
+descriptions (2A.CWorkshop_PopulateItemDescriptions_Request.SingleItemDescription"F
+!CWorkshop_GetContributors_Request
+appid (
+
+gameitemid (":
+"CWorkshop_GetContributors_Response
+contributors ("õ
+%CWorkshop_SetItemPaymentRules_Request
+appid (
+
+gameitemid (a
+associated_workshop_files (2>.CWorkshop_SetItemPaymentRules_Request.WorkshopItemPaymentRuleW
+partner_accounts (2=.CWorkshop_SetItemPaymentRules_Request.PartnerItemPaymentRule
+validate_only ((
+ make_workshop_files_subscribable (v
+,associated_workshop_file_for_direct_payments (2@.CWorkshop_SetItemPaymentRules_Request.WorkshopDirectPaymentRule
+WorkshopItemPaymentRule
+workshop_file_id (
+revenue_percentage (
+rule_description (	
+	rule_type (:1O
+WorkshopDirectPaymentRule
+workshop_file_id (
+rule_description (	b
+PartnerItemPaymentRule
+
+account_id (
+revenue_percentage (
+rule_description (	"C
+&CWorkshop_SetItemPaymentRules_Response
+validation_errors (	"ô
+CCommunity_ClanAnnouncementInfo
+gid (
+clanid (
+posterid (
+headline (	
+posttime (
+
+updatetime (
+body (	
+commentcount (
+tags	 (	
+language
+ (
+hidden (
+forum_topic_id ("Æ
+'CCommunity_GetClanAnnouncements_Request
+steamid (
+offset (
+count (
+maxchars (
+
+strip_html (
+required_tags (	
+require_no_tags (
+language_preference (
+hidden_only	 (
+only_gid
+ (
+rtime_oldest_date (
+include_hidden (
+include_partner_events ("‰
+(CCommunity_GetClanAnnouncements_Response
+maxchars (
+
+strip_html (7
+announcements (2 .CCommunity_ClanAnnouncementInfo"p
+$CBroadcast_PostGameDataFrame_Request
+appid (
+steamid (
+broadcast_id (
+
+frame_data ("ü
+CMsgSerializedSOCache
+file_version (,
+caches (2.CMsgSerializedSOCache.Cache
+gc_socache_file_version (>
+	TypeCache
+type (
+objects (
+
+service_id (½
+Cache
+type (
+
+id (6
+versions (2$.CMsgSerializedSOCache.Cache.Version5
+type_caches (2 .CMsgSerializedSOCache.TypeCache+
+Version
+service (
+version ("G
+CMsgGCToClientPollConvarRequest
+convar_name (	
+poll_id ("I
+ CMsgGCToClientPollConvarResponse
+poll_id (
+convar_value (	"E
+CGCMsgCompressedMsgToClient
+msg_id (
+compressed_msg ("¬
+ CMsgGCToGCMasterBroadcastMessage
+users_per_second (
+send_to_users (
+send_to_servers (
+msg_id (
+msg_data (
+trusted_servers_only ("n
+ CMsgGCToGCMasterSubscribeToCache
+	soid_type (
+soid_id (
+account_ids (
+	steam_ids ("*
+(CMsgGCToGCMasterSubscribeToCacheResponse"a
+%CMsgGCToGCMasterSubscribeToCacheAsync8
+subscribe_msg (2!.CMsgGCToGCMasterSubscribeToCache"r
+$CMsgGCToGCMasterUnsubscribeFromCache
+	soid_type (
+soid_id (
+account_ids (
+	steam_ids ("B
+CMsgGCToGCMasterDestroyCache
+	soid_type (
+soid_id (*5
+ESourceEngine
+k_ESE_Source1 
+k_ESE_Source2*V
+PartnerAccountType
+PARTNER_NONE 
+PARTNER_PERFECT_WORLD
+PARTNER_INVALID* 
+GCConnectionStatus#
+GCConnectionStatus_HAVE_SESSION $
+ GCConnectionStatus_GC_GOING_DOWN!
+GCConnectionStatus_NO_SESSION0
+,GCConnectionStatus_NO_SESSION_IN_LOGON_QUEUE
+GCConnectionStatus_NO_STEAM 
+GCConnectionStatus_SUSPENDED'
+#GCConnectionStatus_STEAM_GOING_DOWN

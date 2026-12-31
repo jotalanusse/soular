@@ -1,0 +1,47 @@
+
+citadel_gamemessages.protocitadel_gcmessages_common.proto"†
+CMsgClientServerHeader
+game_instance_id (
+local_player_index (
+payload (%
+msg_id (2.ECitadelGameMessages"%
+#CMsgGameServerToClientGameCompleted"
+CMsgGameServerToClientGoodbye"ø
+&CMsgGameServerToClientConnectionStatus?
+players (2..CMsgGameServerToClientConnectionStatus.PlayerÚ
+Player,
+player_slot (:-1B¢CPlayerSlotª-1?
+status (2/.CMsgGameServerToClientConnectionStatus.EStatus
+inactivity_ticking (
+inactivity_ms_remaining ($
+inactivity_anim_ms_remaining ("0
+EStatus
+k_EConnected
+k_EDisconnected"½
+CClientReconnectInfo
+server_steam_id (%
+lobby_id (B¢CitadelLobbyID_t
+time_updated (
+udp_connect_ip (
+udp_connect_port (
+compatibility_version ("P
+ CMsgClientAccountSyncStorageFile
+version (
+ids (
+values (*Â
+ECitadelGameMessages,
+(k_EMsgGameServerToClientConnectionStatus
+,
+(k_EMsgGameServerToClientInitialGameState)
+%k_EMsgGameServerToClientGameCompleted#
+k_EMsgGameServerToClientGoodbye*Ë
+ECitadelDisconnectReason.
+)k_ECitadelDisconnectReason_UserLeaveMatché+
+&k_ECitadelDisconnectReason_UserQuitAppê*
+%k_ECitadelDisconnectReason_UserCancelë'
+"k_ECitadelDisconnectReason_Goodbyeì*
+%k_ECitadelDisconnectReason_BadMessageÑ9
+4k_ECitadelDisconnectReason_GameDestroyedUnexpectedlyÒ.
+)k_ECitadelDisconnectReason_ChangingServerÓ-
+(k_ECitadelDisconnectReason_OldConnectionÔ7
+2k_ECitadelDisconnectReason_GoodbyeUnrecognizedGameÕ

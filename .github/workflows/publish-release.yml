@@ -1,0 +1,59 @@
+name: Publish Release
+
+on:
+  workflow_call:
+    inputs:
+      version:
+        type: string
+        required: true
+    secrets:
+      SOULAR_UPDATE_PRIVATE_KEY:
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: desktop-publication
+  queue: max
+
+jobs:
+  publish:
+    name: Sign and publish the GitHub release
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      CARGO_INCREMENTAL: "0"
+      CARGO_PROFILE_DEV_DEBUG: "0"
+      CARGO_PROFILE_DEV_OPT_LEVEL: "0"
+      SOULAR_VERSION: ${{ inputs.version }}
+      SOULAR_UPDATE_PUBLIC_KEY: ${{ vars.SOULAR_UPDATE_PUBLIC_KEY }}
+    steps:
+      - name: Check out full version history
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Download native packages
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          pattern: soular-*-${{ inputs.version }}
+          merge-multiple: true
+          path: dist
+
+      - name: Build the release tools
+        run: cargo build --locked -p soular-xtask
+
+      - name: Sign the update manifest
+        env:
+          SOULAR_UPDATE_PRIVATE_KEY: ${{ secrets.SOULAR_UPDATE_PRIVATE_KEY }}
+        run: target/debug/soular-xtask release manifest --directory dist
+
+      - name: Verify the signed release
+        run: cargo xtask release verify --directory dist
+
+      - name: Publish the verified packages and update manifest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash packaging/publish.sh

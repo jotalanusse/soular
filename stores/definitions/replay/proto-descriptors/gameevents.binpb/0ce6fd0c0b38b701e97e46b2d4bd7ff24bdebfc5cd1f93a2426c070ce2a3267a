@@ -1,0 +1,110 @@
+
+gameevents.protonetworkbasetypes.proto"G
+CMsgVDebugGameSessionIDEvent
+clientid (
+gamesessionid (	"Á
+CMsgPlaceDecalEvent
+position (2.CMsgVector
+normal (2.CMsgVector
+saxis (2.CMsgVector
+	boneindex (
+triangleindex (
+flags (
+color (
+random_seed (
+decal_group_name (
+size_override	 (D
+entityhandle
+ (:16777215B$¢CEHandleNetworkableIntª16777215
+material_id (
+sequence_name ()
+position_objectspace (2.CMsgVector'
+normal_objectspace (2.CMsgVector"1
+CMsgClearWorldDecalsEvent
+flagstoclear ("2
+CMsgClearEntityDecalsEvent
+flagstoclear ("{
+CMsgClearDecalsForEntityEvent
+flagstoclear (D
+entityhandle (:16777215B$¢CEHandleNetworkableIntª16777215"ô
+CMsgSource1LegacyGameEventListA
+descriptors (2,.CMsgSource1LegacyGameEventList.descriptor_t#
+key_t
+type (
+name (	b
+descriptor_t
+eventid (
+name (	3
+keys (2%.CMsgSource1LegacyGameEventList.key_t:€µ€€"K
+CMsgSource1LegacyListenEvents
+
+playerslot (
+eventarraybits ("¸
+CMsgSource1LegacyGameEvent
+
+event_name (	
+eventid (/
+keys (2!.CMsgSource1LegacyGameEvent.key_t
+server_tick (
+passthrough (™
+key_t
+type (
+
+val_string (	
+	val_float (
+val_long (
+	val_short (
+val_byte (
+val_bool (
+
+val_uint64 ("º
+CMsgSosStartSoundEvent
+soundevent_guid (
+soundevent_hash (5
+source_entity_index (:-1B¢CEntityIndexª-1
+seed (
+packed_params (
+
+start_time ("0
+CMsgSosStopSoundEvent
+soundevent_guid ("k
+CMsgSosStopSoundEventHash
+soundevent_hash (5
+source_entity_index (:-1B¢CEntityIndexª-1"L
+CMsgSosSetSoundEventParams
+soundevent_guid (
+packed_params ("I
+CMsgSosSetLibraryStackFields
+
+stack_hash (
+packed_fields ("³
+CMsgClothStiffenAnimEvent5
+source_entity_index (:-1B¢CEntityIndexª-1
+vertex_set_hash (
+	intensity (
+length (
+speed_in (
+	speed_out ("µ
+CMsgClothEffectAnimEvent5
+source_entity_index (:-1B¢CEntityIndexª-1
+effect_name_hash (
+	operation (
+flags (
+tags (	
+pte (2.CMsgVector*ê
+EBaseGameEvents 
+GE_VDebugGameSessionIDEventÈ
+GE_PlaceDecalEventÉ
+GE_ClearWorldDecalsEventÊ
+GE_ClearEntityDecalsEventË!
+GE_ClearDecalsForEntityEventÌ"
+GE_Source1LegacyGameEventListÍ!
+GE_Source1LegacyListenEventsÎ
+GE_Source1LegacyGameEventÏ
+GE_SosStartSoundEventÐ
+GE_SosStopSoundEventÑ
+GE_SosSetSoundEventParamsÒ 
+GE_SosSetLibraryStackFieldsÓ
+GE_SosStopSoundEventHashÔ
+GE_ClothStiffenAnimEventÕ
+GE_ClothEffectAnimEventÖ

@@ -1,0 +1,98 @@
+---
+source: crates/codegen/tests/codegen/snapshots.rs
+expression: rendered.sets_source
+---
+
+pub mod v99901 {
+    pub use crate::generated::v99901::{ELaneColor, HeroID_t, Team_t};
+}
+
+pub mod v99902 {
+    pub use crate::generated::v99901::{ELaneColor, HeroID_t};
+    pub use crate::generated::v99902::{Team_t};
+}
+
+/// A type set: Valve's enums and wrapper types of one or more game versions. Each
+/// set has a module (such as [`v99901`]) with the types exactly as those versions
+/// declare them; types identical in several sets are the same Rust type.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, PartialOrd, Ord)]
+pub enum TypeSet {
+    V99901,
+    V99902,
+}
+
+const GAME_VERSIONS: &[(u32, TypeSet)] = &[
+    (99901, TypeSet::V99901),
+    (99902, TypeSet::V99902),
+];
+
+impl TypeSet {
+    /// Every type set, oldest first.
+    pub const ALL: [Self; 2] = [
+        Self::V99901,
+        Self::V99902,
+    ];
+
+    pub const LATEST: Self = Self::V99902;
+
+    /// The set of a game version; `None` when the version was not imported.
+    pub fn from_game_version(game_version: soular_ids::GameVersion) -> Option<Self> {
+        GAME_VERSIONS
+            .binary_search_by_key(&game_version.0, |(version, _)| *version)
+            .ok()
+            .map(|position| GAME_VERSIONS[position].1)
+    }
+
+    /// The position of the set in [`TypeSet::ALL`].
+    #[inline]
+    pub fn as_usize(self) -> usize {
+        match self {
+            Self::V99901 => 0,
+            Self::V99902 => 1,
+        }
+    }
+
+    /// The module name, such as `v6711`.
+    pub fn name(self) -> &'static str {
+        match self {
+            Self::V99901 => "v99901",
+            Self::V99902 => "v99902",
+        }
+    }
+
+    /// The SHA-256 of the set: its name in the game data store.
+    pub fn sha256(self) -> soular_ids::Sha256 {
+        match self {
+            Self::V99901 => soular_ids::Sha256::from_bytes([1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]),
+            Self::V99902 => soular_ids::Sha256::from_bytes([2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]),
+        }
+    }
+
+    /// The imported game versions that use this set, ascending.
+    pub fn game_versions(self) -> &'static [soular_ids::GameVersion] {
+        match self {
+            Self::V99901 => &[soular_ids::GameVersion(99901)],
+            Self::V99902 => &[soular_ids::GameVersion(99902)],
+        }
+    }
+}
+
+/// Runs code with the module of a type set: `with_type_set!(set, module => …)`
+/// expands to a `match` with one arm per set, where `module` names that set's
+/// module. The code is compiled once per set, so it only compiles if every set
+/// has what it uses, with the same types.
+#[macro_export]
+macro_rules! with_type_set {
+    ($set:expr, $module:ident => $body:expr) => {
+        match $set {
+            $crate::TypeSet::V99901 => {
+                use $crate::v99901 as $module;
+                $body
+            }
+            $crate::TypeSet::V99902 => {
+                use $crate::v99902 as $module;
+                $body
+            }
+        }
+    };
+}

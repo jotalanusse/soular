@@ -1,0 +1,6 @@
+allow-unwrap-in-tests = true
+allow-expect-in-tests = true
+avoid-breaking-exported-api = false
+disallowed-names = ["tmp", "temp", "idx", "buf", "ctx", "cfg", "msg", "val", "res", "ret", "num", "cnt", "count", "length", "coord", "folder", ".."]
+too-many-arguments-threshold = 6
+max-fn-params-bools = 0

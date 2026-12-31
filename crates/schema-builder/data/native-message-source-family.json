@@ -1,0 +1,82 @@
+{
+  "source_sha256": "86eefc584d5fd7fb17e8ee59d35061b47efc7cbe8c8ecee6b27490625fe241ed",
+  "functions": [
+    {
+      "role": "TypeName",
+      "sha256": "c9c73f1feb1f31e55372e0716c9361742515a9224f76efa3f198b0f4a927191d",
+      "instruction_count": 15,
+      "callees": {}
+    },
+    {
+      "role": "MetadataGetter",
+      "sha256": "97030879a928b8e4d051ca492169120de3a1a916154e4a8031dcbdce68cd696a",
+      "instruction_count": 14,
+      "callees": {
+        "7": "MetadataHelper"
+      }
+    },
+    {
+      "role": "MetadataHelper",
+      "sha256": "5dfc9f062be8b2420d6c72e3d628c2a0fff4e5c7d99d10b2e643f87531c0bb45",
+      "instruction_count": 42,
+      "callees": {
+        "23": "MetadataConsumer"
+      }
+    },
+    {
+      "role": "MetadataConsumer",
+      "sha256": "33875fe6a9ea033665f5ead2816e0dfad9b9190d82cc64b4530c7bdf996c2590",
+      "instruction_count": 413,
+      "callees": {
+        "187": "Postorder"
+      }
+    },
+    {
+      "role": "Postorder",
+      "sha256": "c9fc170f7a3bda9a7b4d7f22797d8fc0271238136db980db08f90bd072d4b81e",
+      "instruction_count": 123,
+      "callees": {}
+    },
+    {
+      "role": "TransportReader",
+      "sha256": "9fcfe7022a09cf26df9f4960d0fed2767b029121a899d43b67a0d7c97b5c76b7",
+      "instruction_count": 274,
+      "callees": {
+        "145": "ProtoParser",
+        "187": "ProtoParser"
+      },
+      "source_sha256": "3c98f68d10fed0bd519ee03cf9ac0a15783e5eb25fcd7b86c8d4a541a8d891b9"
+    },
+    {
+      "role": "TransportReader",
+      "sha256": "ea37e120d56e98465a0afab95e53586b18a7067a7943bb71307d2eed9e816309",
+      "instruction_count": 252,
+      "callees": {
+        "123": "ProtoParser",
+        "165": "ProtoParser"
+      },
+      "source_sha256": "b0993588313e61a693b91dc72f125f555cd9a8ff62712e990358ab983915e2ed"
+    },
+    {
+      "role": "TransportWriter",
+      "sha256": "e7d560ec374ae3881a51b5058826031bb864ff3984d4bf360d9dbd0a7a5c7698",
+      "instruction_count": 143,
+      "callees": {
+        "89": "ProtoSerializer",
+        "111": "ProtoSerializer"
+      }
+    },
+    {
+      "role": "ProtoParser",
+      "sha256": "b55714885964b79cc735bde829e6c166313953dc240f5e225de33e1edabc826d",
+      "instruction_count": 81,
+      "callees": {}
+    },
+    {
+      "role": "ProtoSerializer",
+      "sha256": "b027dad3774d2f5b992b229b9cb5fca989219fdfc3679044b96fa3d7f7bb7ecf",
+      "instruction_count": 33,
+      "callees": {}
+    }
+  ]
+}

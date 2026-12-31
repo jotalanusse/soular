@@ -1,0 +1,40 @@
+---
+source: crates/codegen/tests/codegen/snapshots.rs
+expression: rendered.shared_source
+---
+pub(crate) mod v99901 {
+    /// The definition with SHA-256 `161a72d12a6072893b374fc5762295c82a42a763fd27231df1f0f662dd2fb909`, shared by every type set that has it.
+    #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, PartialOrd, Ord, serde::Serialize)]
+    #[serde(transparent)]
+    pub struct ELaneColor(pub u32);
+
+    impl ELaneColor {
+        pub const k_ELaneColor_Invalid: Self = Self(0);
+        pub const k_ELaneColor_Yellow: Self = Self(1);
+    }
+    /// The definition with SHA-256 `78c1baa1271135c17f252d085c853c388216a6e4cfc03dc4fbea04db4ea7a9c7`, shared by every type set that has it.
+    #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, PartialOrd, Ord, serde::Serialize)]
+    #[serde(transparent)]
+    pub struct Team_t(pub u8);
+
+    impl Team_t {
+        pub const TEAM_UNASSIGNED: Self = Self(0);
+        pub const TEAM_SPECTATOR: Self = Self(1);
+    }
+    /// The definition with SHA-256 `0951622a982b5de33c20ef1c4a42618c9a159c94d9234b261bcc80c6eb405985`, shared by every type set that has it.
+    #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, PartialOrd, Ord, serde::Serialize)]
+    #[serde(transparent)]
+    pub struct HeroID_t(pub u32);
+}
+pub(crate) mod v99902 {
+    /// The definition with SHA-256 `4a9957b874081634fc8aeb9ab7954aeea133c4a7e6157a486d5619778610bf78`, shared by every type set that has it.
+    #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, PartialOrd, Ord, serde::Serialize)]
+    #[serde(transparent)]
+    pub struct Team_t(pub u8);
+
+    impl Team_t {
+        pub const TEAM_UNASSIGNED: Self = Self(0);
+        pub const TEAM_SPECTATOR: Self = Self(1);
+        pub const TEAM_AMBER: Self = Self(2);
+    }
+}

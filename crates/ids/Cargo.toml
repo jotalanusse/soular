@@ -1,0 +1,18 @@
+[package]
+name = "soular-ids"
+description = "Identifier types for Deadlock (Source 2) demos: ticks, entities, classes, players, Steam ids, user ids, teams, heroes, matches, game versions, Steam apps, depots and depot manifests, messages, legacy events, string tables, string-table rows, string tokens and SHA-256s."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+serde.workspace = true
+sha2.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
+soular-test-support.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,160 @@
+
+citadel_clientmessages.protonetworkbasetypes.protocitadel_gcmessages_common.proto"
+CCitadelClientMsg_Pause"´
+CCitadelClientMsg_MapPing"
+ping_location (2.CMsgVector
+
+event_type (.
+entity_index (:-1B¢CEntityIndex™-1
+is_aggressive_ping (
+is_minimap_ping (
+is_blind_ping (
+zipline_toward_own_base (
+nearby_visible_enemies (
+consecutive_pings	 ("¸
+CCitadelClientMsg_PingWheel4
+ping_wheel_option_id (B¢PingWheelOptionID_t-
+subnav_message_id (B¢PingMessageID_t"
+ping_location (2.CMsgVector.
+entity_index (:-1B¢CEntityIndex™-1
+ping_anim_type (
+pinged_enemy_entity (
+is_blind_ping (
+pinged_ability_id (
+nearby_visible_enemies	 (
+pinged_item_corrupted
+ ("ü
+CCitadelClientMsg_AbilityPing.
+entity_index (:-1B¢CEntityIndex™-1
+pinged_ability_id (3
+pinged_player_slot (:-1B¢CPlayerSlot™-1":
+CCitadelClientMsg_MapLine
+mapline (2.CMsgMapLine"L
+$CCitadelClientMsg_MapTargetingCursor	
+x (	
+y (
+active ("œ
+CCitadelClientMsg_QuickResponse5
+ping_wheel_message_id (B¢PingWheelOptionID_t9
+responding_to_ping_message_id (B¢PingMessageID_t:
+responding_to_player_slot (:-1B¢CPlayerSlot™-1"d
+CCitadelClientMsg_ChatMsg
+	chat_text (	
+all_chat ("
+
+lane_color (2.CMsgLaneColor"û
+CCitadelClientMsg_PerfReport
+average_frame_time (
+max_frame_time (
+average_compute_time (
+max_compute_time ( 
+average_client_tick_time (
+max_client_tick_time ($
+average_client_simulate_time ( 
+max_client_simulate_time (
+average_output_time	 (
+max_output_time
+ (3
++average_wait_for_rendering_to_complete_time (/
+'max_wait_for_rendering_to_complete_time (
+average_swap_time (
+max_swap_time (!
+average_frame_update_time (
+max_frame_update_time (
+average_idle_time (
+max_idle_time (%
+average_input_processing_time (!
+max_input_processing_time ("S
+ CCitadelClientMsg_GetDamageStats
+lobby_player_slot (
+ability_name (	"“
+CCitadelClientCachedPlayerStats
+version (4
+stats (2%.CCitadelClientCachedPlayerStats.Stath
+Stat
+	stat_name (	
+all_time_total (
+all_time_match_max (
+all_time_life_max ("d
+'CCitadelClientMsg_ExecuteMapUnitAbility
+ability_entity_index (
+target_entity_index ("=
+CCitadelClientMsg_CheaterVote
+end_game_immediately ("E
+CCitadelClientMsg_MutePlayers
+player_slots (
+unmute ("ï
+CCitadelClientMsg_HitMismatch9
+client_hit_entity_index (:-1B¢CEntityIndex™-19
+server_hit_entity_index (:-1B¢CEntityIndex™-1"J
+CCitadelClientMsg_HideoutStart(
+intro_lineup_origin (2.CMsgVector"b
+CCitadelClientMsg_HeroBuild"
+
+hero_build (2.CMsgHeroBuild
+allow_autoqueue (:ÄµÄÄ"R
+CCitadelClientMsg_HideoutSpawn
+hero_id (B¢HeroID_t
+
+show_intro ("ë
+)CCitadelClientMsg_HideoutMatchmakingState
+is_matchmaking (&
+
+match_mode (2.ECitadelMatchMode$
+	game_mode (2.ECitadelGameMode"&
+$CCitadelClientMsg_PlayerStatsUpdated"Ú
+3CCitadelClientMsg_HideoutUpdateHeroReleaseVoteTallyg
+vote_round_to_tally (2J.CCitadelClientMsg_HideoutUpdateHeroReleaseVoteTally.VoteRoundToTallyEntryR
+VoteRoundToTallyEntry
+key ((
+value (2.CMsgHeroReleaseVoteTally:8"x
++CCitadelClientMsg_ExecuteMapPositionAbility
+ability_entity_index (
+pos_x (
+pos_y (
+pos_z ("A
+!CCitadelClientMsg_HeroEconChanged
+hero_id (B¢HeroID_t"ß
+&CCitadelClientMsg_RequestBulkCombatLog 
+	game_time (B¢
+GameTime_t
+duration (
+recent_player_death (,
+player_slot (:-1B¢CPlayerSlot™-1"d
+CCitadelClientMsg_PlayerTyping 
+	game_time (B¢
+GameTime_t
+all_chat (
+typing ("p
+!CCitadelClientMsg_HideoutInteractK
+interactable_entity (:16777215B$¢CEHandleNetworkableInt™16777215"G
+!CCitadelClientMsg_HeroReleaseVote"
+voted_hero_id (B¢HeroID_t*˙
+ECitadelClientMessages
+CITADEL_CM_MapPingÍ
+CITADEL_CM_PingWheelÏ
+CITADEL_CM_ChatMsgÌ
+CITADEL_CM_PerfReportÓ
+CITADEL_CM_QuickResponseÔ
+CITADEL_CM_Pause
+CITADEL_CM_MapLineÒ
+CITADEL_CM_AbilityPingÚ%
+ CITADEL_CM_ExecuteMapUnitAbilityÛ
+CITADEL_CM_GetDamageStatsÙ
+CITADEL_CM_CheaterVoteı
+CITADEL_CM_MutePlayersˆ
+CITADEL_CM_HitMismatch˜
+CITADEL_CM_HideoutStart¯
+CITADEL_CM_HeroBuild˘ 
+CITADEL_CM_HideoutMenuState˙
+CITADEL_CM_HideoutSpawn˚'
+"CITADEL_CM_HideoutMatchmakingState¸"
+CITADEL_CM_PlayerStatsUpdated˝1
+,CITADEL_CM_HideoutUpdateHeroReleaseVoteTally˛)
+$CITADEL_CM_ExecuteMapPositionAbilityˇ
+CITADEL_CM_HeroEconChangedÄ$
+CITADEL_CM_RequestBulkCombatLogÅ
+CITADEL_CM_PlayerTypingÇ
+CITADEL_CM_HideoutInteractÉ
+CITADEL_CM_HeroReleaseVoteÑ"
+CITADEL_CM_MapTargetingCursorÖ

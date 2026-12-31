@@ -1,0 +1,327 @@
+{
+  "name": "ability_baba_ultimate_2",
+  "kind": "EAbilityType_Ultimate",
+  "item_tier": null,
+  "properties": {
+    "AbilityCastDelay": {
+      "base": {
+        "number": 0.15
+      },
+      "disabled": {
+        "number": 0.0
+      }
+    },
+    "AbilityCastRange": {
+      "base": {
+        "meters": 20.0
+      },
+      "scaling": {
+        "single_stat": {
+          "stat": "ETechRange",
+          "coefficients": {
+            "normal": null,
+            "street_brawl": null
+          }
+        }
+      }
+    },
+    "AbilityChannelTime": {
+      "base": {
+        "number": 6.5
+      },
+      "disabled": {
+        "number": 0.0
+      },
+      "scaling": {
+        "other": {
+          "class": "scale_function_multi_stats",
+          "source": {
+            "type": "tagged",
+            "value": {
+              "flag": 5,
+              "value": {
+                "type": "object",
+                "value": {
+                  "_class": {
+                    "type": "string",
+                    "value": "scale_function_multi_stats"
+                  },
+                  "_my_subclass_name": {
+                    "type": "string",
+                    "value": "scale_duration"
+                  },
+                  "m_vecScalingStats": {
+                    "type": "array",
+                    "value": [
+                      {
+                        "type": "string",
+                        "value": "EChannelDuration"
+                      },
+                      {
+                        "type": "string",
+                        "value": "ETechDuration"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "AbilityCharges": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": -1.0
+      },
+      "scaling": {
+        "other": {
+          "class": "scale_function_ability_charges",
+          "source": {
+            "type": "tagged",
+            "value": {
+              "flag": 5,
+              "value": {
+                "type": "object",
+                "value": {
+                  "_class": {
+                    "type": "string",
+                    "value": "scale_function_ability_charges"
+                  },
+                  "_my_subclass_name": {
+                    "type": "string",
+                    "value": "AbilityCharges_scale_function"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "AbilityCooldown": {
+      "base": {
+        "number": 150.0
+      },
+      "disabled": {
+        "number": 0.0
+      },
+      "scaling": {
+        "single_stat": {
+          "stat": "ETechCooldown",
+          "coefficients": {
+            "normal": null,
+            "street_brawl": null
+          }
+        }
+      }
+    },
+    "AbilityCooldownBetweenCharge": {
+      "base": {
+        "number": -1.0
+      },
+      "disabled": {
+        "number": -2.0
+      },
+      "scaling": {
+        "other": {
+          "class": "scale_function_ability_recharge_time",
+          "source": {
+            "type": "tagged",
+            "value": {
+              "flag": 5,
+              "value": {
+                "type": "object",
+                "value": {
+                  "_class": {
+                    "type": "string",
+                    "value": "scale_function_ability_recharge_time"
+                  },
+                  "_my_subclass_name": {
+                    "type": "string",
+                    "value": "scale_function_ability_recharge_time"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "AbilityDuration": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": 0.0
+      },
+      "scaling": {
+        "single_stat": {
+          "stat": "ETechDuration",
+          "coefficients": {
+            "normal": null,
+            "street_brawl": null
+          }
+        }
+      }
+    },
+    "AbilityPostCastDuration": {
+      "base": {
+        "number": 0.6
+      },
+      "disabled": {
+        "number": 0.0
+      }
+    },
+    "AbilityResourceCost": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": 0.0
+      }
+    },
+    "AbilityUnitTargetLimit": {
+      "base": {
+        "number": 9999.0
+      }
+    },
+    "BarrageMaxDamage": {
+      "base": {
+        "number": 650.0
+      },
+      "scaling": {
+        "single_stat": {
+          "stat": "ETechPower",
+          "coefficients": {
+            "normal": 1.6,
+            "street_brawl": null
+          }
+        }
+      }
+    },
+    "BarrageStartDelayMax": {
+      "base": {
+        "number": 1.8
+      }
+    },
+    "BarrageStartDelayMin": {
+      "base": {
+        "number": 1.2
+      }
+    },
+    "ChannelMoveSpeed": {
+      "base": {
+        "meters": 99.0
+      }
+    },
+    "FinalTickDelay": {
+      "base": {
+        "number": 1.2
+      }
+    },
+    "HexDuration": {
+      "base": {
+        "number": 2.75
+      },
+      "scaling": {
+        "other": {
+          "class": "scale_function_tech_duration",
+          "source": {
+            "type": "tagged",
+            "value": {
+              "flag": 5,
+              "value": {
+                "type": "object",
+                "value": {
+                  "_class": {
+                    "type": "string",
+                    "value": "scale_function_tech_duration"
+                  },
+                  "_my_subclass_name": {
+                    "type": "string",
+                    "value": "hexduration_scale_function"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "LockonConeAngle": {
+      "base": {
+        "number": 40.0
+      }
+    },
+    "LosingLockGraceTime": {
+      "base": {
+        "number": 1.0
+      }
+    },
+    "MaxLockonStacks": {
+      "base": {
+        "number": 1.0
+      }
+    },
+    "MaxSlow": {
+      "base": {
+        "number": 32.0
+      }
+    },
+    "NotInConeLosesLock": {
+      "base": {
+        "number": 0.0
+      }
+    },
+    "StacksCanDecay": {
+      "base": {
+        "number": 0.0
+      }
+    },
+    "TechPower": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": 0.0
+      }
+    },
+    "TickDamageIncreasePerHit": {
+      "base": {
+        "number": 30.0
+      }
+    },
+    "TickInterval": {
+      "base": {
+        "number": 0.15
+      }
+    },
+    "TimeToGainLockonStack": {
+      "base": {
+        "number": 0.7
+      }
+    },
+    "TimeToLoseLockonStack": {
+      "base": {
+        "number": 2.0
+      }
+    },
+    "TimeToMaxStacks": {
+      "base": {
+        "number": 4.0
+      }
+    },
+    "WeaponPower": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": 0.0
+      }
+    }
+  }
+}

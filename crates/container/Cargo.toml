@@ -1,0 +1,22 @@
+[package]
+name = "soular-container"
+description = "Frame reader for Deadlock (Source 2) demos: the preamble, command frames, Snappy bodies, the full-packet index and frame statistics."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+snap.workspace = true
+soular-ids.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+soular-corpus.workspace = true
+soular-protos.workspace = true
+soular-replay-file.workspace = true
+soular-test-support.workspace = true
+
+[lints]
+workspace = true

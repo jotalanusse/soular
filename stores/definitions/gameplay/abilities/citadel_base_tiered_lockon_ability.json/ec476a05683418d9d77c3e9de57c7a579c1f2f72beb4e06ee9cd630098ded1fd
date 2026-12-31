@@ -1,0 +1,42 @@
+{
+  "name": "citadel_base_tiered_lockon_ability",
+  "kind": "EAbilityType_Signature",
+  "item_tier": null,
+  "properties": {
+    "LockonConeAngle": {
+      "base": {
+        "number": 40.0
+      }
+    },
+    "LosingLockGraceTime": {
+      "base": {
+        "number": 0.5
+      }
+    },
+    "MaxLockonStacks": {
+      "base": {
+        "number": 1.0
+      }
+    },
+    "StacksCanDecay": {
+      "base": {
+        "number": 0.0
+      }
+    },
+    "TimeToGainLockonStack": {
+      "base": {
+        "number": 0.7
+      }
+    },
+    "TimeToLoseLockonStack": {
+      "base": {
+        "number": 2.0
+      }
+    },
+    "TimeToMaxStacks": {
+      "base": {
+        "number": 0.0
+      }
+    }
+  }
+}

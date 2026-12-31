@@ -1,0 +1,48 @@
+[package]
+name = "soular-xtask"
+description = "Maintenance tasks for Deadlock (Source 2) demo data: replay downloads and imports, the test runner and its suites, the docs and conventions checks, and the game-data subcommands that download game libraries and assets, import, export, check and read stores/."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+base64.workspace = true
+clap.workspace = true
+ctrlc.workspace = true
+fs4.workspace = true
+markdown.workspace = true
+md-5.workspace = true
+proc-macro2.workspace = true
+prost.workspace = true
+prost-types.workspace = true
+roxmltree.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha1.workspace = true
+soular-codegen.workspace = true
+soular-container.workspace = true
+soular-corpus.workspace = true
+soular-definitions.workspace = true
+soular-game-data = { workspace = true, features = ["extract"] }
+soular-ids.workspace = true
+soular-jobs.workspace = true
+soular-release.workspace = true
+soular-replay-file.workspace = true
+soular-schema-builder.workspace = true
+soular-store.workspace = true
+soular-test-support.workspace = true
+syn.workspace = true
+tempfile.workspace = true
+thiserror.workspace = true
+toml.workspace = true
+
+[dev-dependencies]
+iced-x86.workspace = true
+soular-demo.workspace = true
+soular-game-data = { workspace = true, features = ["generated"] }
+soular-protos.workspace = true
+zstd.workspace = true
+
+[lints]
+workspace = true

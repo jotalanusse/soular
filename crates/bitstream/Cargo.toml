@@ -1,0 +1,17 @@
+[package]
+name = "soular-bitstream"
+description = "Bit reader for Deadlock (Source 2) demos: bits, varints, strings, byte runs, ubitvars, coordinates, normals and angles."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+thiserror.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+soular-test-support.workspace = true
+
+[lints]
+workspace = true

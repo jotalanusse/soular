@@ -1,0 +1,34 @@
+---
+source: crates/inspect/tests/inspect/snapshots.rs
+description: soular-inspect header 111736611.dem
+---
+{
+  "data": {
+    "client_name": "SourceTV Demo",
+    "demo_version_guid": "8e9d71ab-04a1-4c01-bb61-acfede27c046",
+    "demo_version_name": "valve_demo_2",
+    "engine_build_number": 10932,
+    "estimated_ticks_per_second": 64.0,
+    "file_info_offset_bytes": 339946590,
+    "full_packets_version": 2,
+    "game_directory": "/opt/srcds/deadlock/citadel_v6753/citadel",
+    "game_name": null,
+    "game_version": 6753,
+    "map_name": "start",
+    "patch_version": 48,
+    "playback_duration_seconds": 2025.7188,
+    "playback_frame_count": 129646,
+    "playback_tick_count": 129646,
+    "proto_set": "v6731",
+    "proto_set_sha256": "26ccc9a6ab1aff30e13342352d2b604acce7916ea392dfa7506c320b848ae1ea",
+    "server_info_game_version": 6753,
+    "server_name": "Valve Deadlock argentina Server (srcds1033-eze1.346.77)",
+    "server_start_tick": 6304,
+    "spawn_groups_offset_bytes": 339946585,
+    "tick_interval_seconds": 0.015625,
+    "ticks_per_second": 64.0
+  },
+  "game_version": 6753,
+  "soular_version": "[soular_version]",
+  "subcommand": "header"
+}

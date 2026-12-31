@@ -1,0 +1,18 @@
+[package]
+name = "soular-store"
+description = "Versioned storage for Deadlock (Source 2) demo inputs: the layout of stores/, named SHA-256 object paths, manifest discovery, durable write-once and replacing writes through partial files, verified reads, working copies and store locking."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+soular-ids.workspace = true
+tempfile.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+soular-test-support.workspace = true
+
+[lints]
+workspace = true

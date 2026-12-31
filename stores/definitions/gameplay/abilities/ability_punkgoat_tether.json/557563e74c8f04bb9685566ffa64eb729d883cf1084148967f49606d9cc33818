@@ -1,0 +1,364 @@
+{
+  "name": "ability_punkgoat_tether",
+  "kind": "EAbilityType_Ultimate",
+  "item_tier": null,
+  "properties": {
+    "AbilityCastDelay": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": 0.0
+      }
+    },
+    "AbilityCastRange": {
+      "base": {
+        "meters": 12.0
+      },
+      "scaling": {
+        "other": {
+          "class": "scale_function_tech_range",
+          "source": {
+            "type": "tagged",
+            "value": {
+              "flag": 5,
+              "value": {
+                "type": "object",
+                "value": {
+                  "_class": {
+                    "type": "string",
+                    "value": "scale_function_tech_range"
+                  },
+                  "_my_subclass_name": {
+                    "type": "string",
+                    "value": "CastRange_scale_function"
+                  },
+                  "m_eSpecificStatScaleType": {
+                    "type": "string",
+                    "value": "ETechRange"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "AbilityChannelTime": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": 0.0
+      },
+      "scaling": {
+        "other": {
+          "class": "scale_function_multi_stats",
+          "source": {
+            "type": "tagged",
+            "value": {
+              "flag": 5,
+              "value": {
+                "type": "object",
+                "value": {
+                  "_class": {
+                    "type": "string",
+                    "value": "scale_function_multi_stats"
+                  },
+                  "_my_subclass_name": {
+                    "type": "string",
+                    "value": "scale_duration"
+                  },
+                  "m_vecScalingStats": {
+                    "type": "array",
+                    "value": [
+                      {
+                        "type": "string",
+                        "value": "EChannelDuration"
+                      },
+                      {
+                        "type": "string",
+                        "value": "ETechDuration"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "AbilityCharges": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": -1.0
+      },
+      "scaling": {
+        "other": {
+          "class": "scale_function_ability_charges",
+          "source": {
+            "type": "tagged",
+            "value": {
+              "flag": 5,
+              "value": {
+                "type": "object",
+                "value": {
+                  "_class": {
+                    "type": "string",
+                    "value": "scale_function_ability_charges"
+                  },
+                  "_my_subclass_name": {
+                    "type": "string",
+                    "value": "AbilityCharges_scale_function"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "AbilityCooldown": {
+      "base": {
+        "number": 175.0
+      },
+      "disabled": {
+        "number": 0.0
+      },
+      "scaling": {
+        "single_stat": {
+          "stat": "ETechCooldown",
+          "coefficients": {
+            "normal": null,
+            "street_brawl": null
+          }
+        }
+      }
+    },
+    "AbilityCooldownBetweenCharge": {
+      "base": {
+        "number": -1.0
+      },
+      "disabled": {
+        "number": -2.0
+      },
+      "scaling": {
+        "other": {
+          "class": "scale_function_ability_recharge_time",
+          "source": {
+            "type": "tagged",
+            "value": {
+              "flag": 5,
+              "value": {
+                "type": "object",
+                "value": {
+                  "_class": {
+                    "type": "string",
+                    "value": "scale_function_ability_recharge_time"
+                  },
+                  "_my_subclass_name": {
+                    "type": "string",
+                    "value": "scale_function_ability_recharge_time"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "AbilityDuration": {
+      "base": {
+        "number": 2.8
+      },
+      "disabled": {
+        "number": 0.0
+      },
+      "scaling": {
+        "single_stat": {
+          "stat": "ETechDuration",
+          "coefficients": {
+            "normal": null,
+            "street_brawl": null
+          }
+        }
+      }
+    },
+    "AbilityPostCastDuration": {
+      "base": {
+        "number": 0.2
+      },
+      "disabled": {
+        "number": 0.0
+      }
+    },
+    "AbilityResourceCost": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": 0.0
+      }
+    },
+    "AbilityUnitTargetLimit": {
+      "base": {
+        "number": 1.0
+      }
+    },
+    "BulletResist": {
+      "base": {
+        "number": 0.0
+      }
+    },
+    "ChannelMoveSpeed": {
+      "base": {
+        "number": -1.0
+      }
+    },
+    "DPS": {
+      "base": {
+        "number": 45.0
+      },
+      "scaling": {
+        "single_stat": {
+          "stat": "ETechPower",
+          "coefficients": {
+            "normal": 0.9,
+            "street_brawl": null
+          }
+        }
+      }
+    },
+    "Damage": {
+      "base": {
+        "number": 120.0
+      },
+      "scaling": {
+        "single_stat": {
+          "stat": "ETechPower",
+          "coefficients": {
+            "normal": 0.7,
+            "street_brawl": null
+          }
+        }
+      }
+    },
+    "DamageIncreasePct": {
+      "base": {
+        "number": 0.0
+      }
+    },
+    "FireRateSlow": {
+      "base": {
+        "number": 0.0
+      }
+    },
+    "FireRateSlowDuration": {
+      "base": {
+        "number": 0.0
+      },
+      "scaling": {
+        "single_stat": {
+          "stat": "ETechDuration",
+          "coefficients": {
+            "normal": null,
+            "street_brawl": null
+          }
+        }
+      }
+    },
+    "MoveSpeedSlowMaxPct": {
+      "base": {
+        "number": 35.0
+      }
+    },
+    "MoveSpeedSlowMinPct": {
+      "base": {
+        "number": 25.0
+      }
+    },
+    "PullDistance": {
+      "base": {
+        "meters": 4.0
+      }
+    },
+    "PullDuration": {
+      "base": {
+        "number": 0.8
+      }
+    },
+    "PullForceMax": {
+      "base": {
+        "number": 2000.0
+      }
+    },
+    "PullTrackCasterDuration": {
+      "base": {
+        "number": 0.5
+      }
+    },
+    "RopeLength": {
+      "base": {
+        "meters": 2.0
+      }
+    },
+    "RopeSnapDistance": {
+      "base": {
+        "meters": 45.0
+      }
+    },
+    "RopeSnapNoLOSDuration": {
+      "base": {
+        "number": 0.5
+      }
+    },
+    "RopeSoftEdgeLength": {
+      "base": {
+        "meters": 4.5
+      }
+    },
+    "TechPower": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": 0.0
+      }
+    },
+    "TechResist": {
+      "base": {
+        "number": 0.0
+      }
+    },
+    "TickRate": {
+      "base": {
+        "number": 0.25
+      }
+    },
+    "UnstoppablePerHero": {
+      "base": {
+        "number": 0.0
+      },
+      "scaling": {
+        "single_stat": {
+          "stat": "ETechDuration",
+          "coefficients": {
+            "normal": null,
+            "street_brawl": null
+          }
+        }
+      }
+    },
+    "WeaponPower": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": 0.0
+      }
+    }
+  }
+}

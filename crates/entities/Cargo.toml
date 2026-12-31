@@ -1,0 +1,25 @@
+[package]
+name = "soular-entities"
+description = "Entities of Deadlock (Source 2) demos: the schema, field types, field paths, decoders, quantized floats, entity state, changes, differences and data files."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+serde.workspace = true
+soular-bitstream.workspace = true
+soular-ids.workspace = true
+soular-protobuf.workspace = true
+thiserror.workspace = true
+toml.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+prost.workspace = true
+soular-definitions.workspace = true
+soular-protos.workspace = true
+soular-test-support.workspace = true
+
+[lints]
+workspace = true

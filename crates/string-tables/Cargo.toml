@@ -1,0 +1,24 @@
+[package]
+name = "soular-string-tables"
+description = "String tables of Deadlock (Source 2) demos: decoding, state, row changes, snapshots and typed views."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+soular-bitstream.workspace = true
+soular-container.workspace = true
+soular-ids.workspace = true
+soular-protobuf.workspace = true
+soular-protos.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+prost.workspace = true
+snap.workspace = true
+soular-test-support.workspace = true
+
+[lints]
+workspace = true

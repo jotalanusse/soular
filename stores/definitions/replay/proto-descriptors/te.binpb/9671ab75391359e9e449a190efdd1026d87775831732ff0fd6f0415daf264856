@@ -1,0 +1,204 @@
+
+te.protonetworkbasetypes.proto"I
+CMsgTEArmorRicochet
+pos (2.CMsgVector
+dir (2.CMsgVector"·
+CMsgTEBaseBeam
+
+modelindex (
+	haloindex (
+
+startframe (
+	framerate (
+life (
+width (
+endwidth (
+
+fadelength (
+	amplitude	 (
+color
+ (
+speed (
+flags ("ë
+CMsgTEBeamEntPoint
+base (2.CMsgTEBaseBeam
+startentity (
+	endentity (
+start (2.CMsgVector
+end (2.CMsgVector"W
+CMsgTEBeamEnts
+base (2.CMsgTEBaseBeam
+startentity (
+	endentity ("g
+CMsgTEBeamPoints
+base (2.CMsgTEBaseBeam
+start (2.CMsgVector
+end (2.CMsgVector"W
+CMsgTEBeamRing
+base (2.CMsgTEBaseBeam
+startentity (
+	endentity ("s
+CMsgTEBubbles
+mins (2.CMsgVector
+maxs (2.CMsgVector
+height (
+count (
+speed ("w
+CMsgTEBubbleTrail
+mins (2.CMsgVector
+maxs (2.CMsgVector
+waterz (
+count (
+speed ("è
+CMsgTEDecal
+origin (2.CMsgVector
+start (2.CMsgVector(
+entity (:-1B¢CEntityIndex™-1
+hitbox (
+index ("ò
+CMsgEffectData
+origin (2.CMsgVector
+start (2.CMsgVector
+normal (2.CMsgVector
+angles (2.CMsgQAngle>
+entity (:16777215B$¢CEHandleNetworkableInt™16777215C
+otherentity (:16777215B$¢CEHandleNetworkableInt™16777215
+scale (
+	magnitude (
+radius	 (
+surfaceprop
+ (
+effectindex (
+
+damagetype (
+material (
+hitbox (
+color (
+flags (
+attachmentindex (
+
+effectname (1
+attachmentname (:0B¢CUtlStringToken™0";
+CMsgTEEffectDispatch#
+
+effectdata (2.CMsgEffectData"[
+CMsgTEEnergySplash
+pos (2.CMsgVector
+dir (2.CMsgVector
+	explosive ("X
+
+CMsgTEFizz(
+entity (:-1B¢CEntityIndex™-1
+density (
+current ("˘
+CMsgTEShatterSurface
+origin (2.CMsgVector
+angles (2.CMsgQAngle
+force (2.CMsgVector
+forcepos (2.CMsgVector
+width (
+height (
+	shardsize (
+surfacetype (
+
+frontcolor	 (
+	backcolor
+ ("`
+CMsgTEGlowSprite
+origin (2.CMsgVector
+scale (
+life (
+
+brightness ("V
+CMsgTEImpact
+origin (2.CMsgVector
+normal (2.CMsgVector
+type ("j
+CMsgTEMuzzleFlash
+origin (2.CMsgVector
+angles (2.CMsgQAngle
+scale (
+type ("o
+CMsgTEBloodStream
+origin (2.CMsgVector
+	direction (2.CMsgVector
+color (
+amount ("—
+CMsgTEExplosion
+origin (2.CMsgVector
+flags (
+normal (2.CMsgVector
+radius (
+	magnitude (
+affect_ragdolls	 (
+
+sound_name
+ (	
+explosion_type (6
+explosion_type_name (:0B¢CUtlStringToken™0
+create_debris ("
+debris_origin (2.CMsgVector
+debris_surfaceprop ("f
+
+CMsgTEDust
+origin (2.CMsgVector
+size (
+speed (
+	direction (2.CMsgVector"B
+CMsgTELargeFunnel
+origin (2.CMsgVector
+reversed ("n
+CMsgTESparks
+origin (2.CMsgVector
+	magnitude (
+length (
+	direction (2.CMsgVector"◊
+CMsgTEPhysicsProp
+origin (2.CMsgVector
+velocity (2.CMsgVector
+angles (2.CMsgQAngle'
+skin (:0B¢CUtlStringToken™0
+flags (
+effects (
+color (
+
+modelindex (#
+unused_breakmodelsnottomake	 (
+scale
+ (
+dmgpos (2.CMsgVector
+dmgdir (2.CMsgVector
+dmgtype ("9
+CMsgTESmoke
+origin (2.CMsgVector
+scale ("[
+CMsgTEWorldDecal
+origin (2.CMsgVector
+normal (2.CMsgVector
+index (*¯
+ETEProtobufIds
+TE_EffectDispatchIdê
+TE_ArmorRicochetIdë
+TE_BeamEntPointIdí
+TE_BeamEntsIdì
+TE_BeamPointsIdî
+TE_BeamRingIdï
+TE_BubblesIdò
+TE_BubbleTrailIdô
+
+TE_DecalIdö
+TE_WorldDecalIdõ
+TE_EnergySplashIdú
+	TE_FizzIdù
+TE_ShatterSurfaceIdû
+TE_GlowSpriteIdü
+TE_ImpactId†
+TE_MuzzleFlashId°
+TE_BloodStreamId¢
+TE_ExplosionId£
+	TE_DustId§
+TE_LargeFunnelId•
+TE_SparksId¶
+TE_PhysicsPropIdß
+
+TE_SmokeId™

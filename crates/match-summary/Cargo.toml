@@ -1,0 +1,18 @@
+[package]
+name = "soular-match-summary"
+description = "Test reader of Valve's post-match summary for Deadlock (Source 2) demos: the victory, the match, its players, their deaths, buffs and periodic statistics."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+soular-demo.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+soular-corpus.workspace = true
+soular-test-support.workspace = true
+
+[lints]
+workspace = true

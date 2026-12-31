@@ -1,0 +1,71 @@
+syntax = "proto2";
+
+enum Bidirectional_Messages {
+	bi_GameEvent_DEPRECATED = 16;
+}
+
+enum EBaseUserMessages {
+	UM_Fade = 106;
+}
+
+enum EBaseEntityMessages {
+	EM_RemoveAllDecals = 143;
+}
+
+enum EBaseGameEvents {
+	GE_Source1LegacyGameEventList = 204;
+	GE_Source1LegacyGameEvent = 205;
+}
+
+enum ETEProtobufIds {
+	TE_EffectDispatchId = 400;
+}
+
+enum CitadelUserMessageIds {
+	k_EUserMsg_Damage = 300;
+	k_EUserMsg_PostMatchDetails = 316;
+}
+
+enum CitadelEntityMessageIds {
+	k_EEntityMsg_BreakablePropSpawnDebris = 500;
+}
+
+enum ECitadelGameEvents {
+	GE_FireBullets = 450;
+}
+
+message CUserMessageFade {
+	optional uint32 duration = 1;
+}
+
+message CEntityMessageRemoveAllDecals {
+	optional bool remove_decals = 1;
+}
+
+message CMsgSource1LegacyGameEvent {
+	optional string event_name = 1;
+}
+
+message CMsgTEEffectDispatch {
+	optional uint32 effect_index = 1;
+}
+
+message CCitadelUserMessage_Damage {
+	optional int32 damage = 1;
+}
+
+message CCitadelUserMsg_PostMatchDetails {
+	optional bytes match_details = 1;
+}
+
+message CMsgMatchMetaDataContents {
+	optional uint64 match_id = 1;
+}
+
+message CCitadelEntityMsg_BreakablePropSpawnDebris {
+	optional uint32 entity_index = 1;
+}
+
+message CMsgFireBullets {
+	optional uint32 shooter = 1;
+}

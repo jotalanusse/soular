@@ -1,0 +1,28 @@
+[package]
+name = "soular-schema-builder"
+description = "Entity schemas of Deadlock (Source 2) demos built from the game libraries: finding Valve's builder in the libraries, running it next to soular's Steam stub, and its output files."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+iced-x86.workspace = true
+prost.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+soular-definitions.workspace = true
+soular-entities.workspace = true
+soular-ids.workspace = true
+thiserror.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+clap.workspace = true
+
+[dev-dependencies]
+soular-corpus.workspace = true
+soular-store.workspace = true
+soular-test-support.workspace = true
+
+[lints]
+workspace = true

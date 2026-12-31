@@ -1,0 +1,56 @@
+# Compiled output
+target/
+/dist/
+
+# Local development tools
+/.agents/
+/.claude/
+/.codex/
+/AGENTS.override.md
+/CLAUDE.local.md
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Scratch space
+/temp.txt
+/.work/
+/research-output/
+
+# Replay files
+/demos/
+*.dem
+*.dem.zst
+*.dem.bz2
+
+# Local databases and lock files
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+soular.lock
+
+# Game installations and extracted resources
+/game/
+/game-libraries/
+/game-assets/
+
+# Local data stores and build manifests
+/stores/.lock
+/stores/artwork/
+/stores/assets/
+/stores/libraries/
+/stores/presentation/
+/stores/versions/*/assets.json*
+/stores/versions/*/libraries.json*
+
+# Game tool build output and download state
+/tools/depot-fetcher/bin/
+/tools/depot-fetcher/obj/
+/tools/depot-fetcher/state/
+/tools/gameplay-oracle/bin/
+/tools/gameplay-oracle/obj/

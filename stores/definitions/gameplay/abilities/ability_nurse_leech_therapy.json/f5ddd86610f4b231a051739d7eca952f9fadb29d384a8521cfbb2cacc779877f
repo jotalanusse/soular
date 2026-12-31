@@ -1,0 +1,488 @@
+{
+  "name": "ability_nurse_leech_therapy",
+  "kind": "EAbilityType_Signature",
+  "item_tier": null,
+  "properties": {
+    "AbilityCastDelay": {
+      "base": {
+        "number": 0.1
+      },
+      "disabled": {
+        "number": 0.0
+      }
+    },
+    "AbilityCastRange": {
+      "base": {
+        "number": 0.0
+      },
+      "scaling": {
+        "single_stat": {
+          "stat": "ETechRange",
+          "coefficients": {
+            "normal": null,
+            "street_brawl": null
+          }
+        }
+      }
+    },
+    "AbilityChannelTime": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": 0.0
+      },
+      "scaling": {
+        "other": {
+          "class": "scale_function_multi_stats",
+          "source": {
+            "type": "tagged",
+            "value": {
+              "flag": 5,
+              "value": {
+                "type": "object",
+                "value": {
+                  "_class": {
+                    "type": "string",
+                    "value": "scale_function_multi_stats"
+                  },
+                  "_my_subclass_name": {
+                    "type": "string",
+                    "value": "scale_duration"
+                  },
+                  "m_vecScalingStats": {
+                    "type": "array",
+                    "value": [
+                      {
+                        "type": "string",
+                        "value": "EChannelDuration"
+                      },
+                      {
+                        "type": "string",
+                        "value": "ETechDuration"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "AbilityCharges": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": -1.0
+      },
+      "scaling": {
+        "other": {
+          "class": "scale_function_ability_charges",
+          "source": {
+            "type": "tagged",
+            "value": {
+              "flag": 5,
+              "value": {
+                "type": "object",
+                "value": {
+                  "_class": {
+                    "type": "string",
+                    "value": "scale_function_ability_charges"
+                  },
+                  "_my_subclass_name": {
+                    "type": "string",
+                    "value": "AbilityCharges_scale_function"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "AbilityCooldown": {
+      "base": {
+        "number": 30.0
+      },
+      "disabled": {
+        "number": 0.0
+      },
+      "scaling": {
+        "single_stat": {
+          "stat": "ETechCooldown",
+          "coefficients": {
+            "normal": null,
+            "street_brawl": null
+          }
+        }
+      }
+    },
+    "AbilityCooldownBetweenCharge": {
+      "base": {
+        "number": -1.0
+      },
+      "disabled": {
+        "number": -1.0
+      },
+      "scaling": {
+        "other": {
+          "class": "scale_function_ability_recharge_time",
+          "source": {
+            "type": "tagged",
+            "value": {
+              "flag": 5,
+              "value": {
+                "type": "object",
+                "value": {
+                  "_class": {
+                    "type": "string",
+                    "value": "scale_function_ability_recharge_time"
+                  },
+                  "_my_subclass_name": {
+                    "type": "string",
+                    "value": "scale_function_ability_recharge_time"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "AbilityDuration": {
+      "base": {
+        "number": 5.0
+      },
+      "disabled": {
+        "number": 0.0
+      },
+      "scaling": {
+        "single_stat": {
+          "stat": "ETechDuration",
+          "coefficients": {
+            "normal": null,
+            "street_brawl": null
+          }
+        }
+      }
+    },
+    "AbilityPostCastDuration": {
+      "base": {
+        "number": 0.2
+      },
+      "disabled": {
+        "number": 0.0
+      }
+    },
+    "AbilityResourceCost": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": 0.0
+      }
+    },
+    "AbilityUnitTargetLimit": {
+      "base": {
+        "number": 1.0
+      }
+    },
+    "BurstDamage": {
+      "base": {
+        "number": 0.0
+      }
+    },
+    "ChannelMoveSpeed": {
+      "base": {
+        "meters": 5.0
+      }
+    },
+    "DPS": {
+      "base": {
+        "number": 23.0
+      },
+      "scaling": {
+        "other": {
+          "class": "scale_function_tech_damage",
+          "source": {
+            "type": "tagged",
+            "value": {
+              "flag": 5,
+              "value": {
+                "type": "object",
+                "value": {
+                  "_class": {
+                    "type": "string",
+                    "value": "scale_function_tech_damage"
+                  },
+                  "_my_subclass_name": {
+                    "type": "string",
+                    "value": "DPS_scale_function"
+                  },
+                  "m_flStatScale": {
+                    "type": "float64",
+                    "value": 4596013491724138578
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "FireRatePerLeechPickup": {
+      "base": {
+        "number": 5.0
+      }
+    },
+    "HealPercentOfLeechDamage": {
+      "base": {
+        "number": 100.0
+      }
+    },
+    "LeechCount": {
+      "base": {
+        "number": 4.0
+      }
+    },
+    "LeechCrawlRadius": {
+      "base": {
+        "meters": 8.0
+      },
+      "scaling": {
+        "other": {
+          "class": "scale_function_multi_stats",
+          "source": {
+            "type": "tagged",
+            "value": {
+              "flag": 5,
+              "value": {
+                "type": "object",
+                "value": {
+                  "_class": {
+                    "type": "string",
+                    "value": "scale_function_multi_stats"
+                  },
+                  "_my_subclass_name": {
+                    "type": "string",
+                    "value": "LeechCrawlRadius_scale_function"
+                  },
+                  "m_eSpecificStatScaleType": {
+                    "type": "string",
+                    "value": "ELevelUpBoons"
+                  },
+                  "m_flStatScale": {
+                    "type": "float64",
+                    "value": 4608533498688228557
+                  },
+                  "m_vecScalingStats": {
+                    "type": "array",
+                    "value": [
+                      {
+                        "type": "string",
+                        "value": "ELevelUpBoons"
+                      },
+                      {
+                        "type": "string",
+                        "value": "ETechRange"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "LeechCrawlRadiusExitGap": {
+      "base": {
+        "meters": 5.0
+      }
+    },
+    "LeechEatDurationPerSecond": {
+      "base": {
+        "number": 0.65
+      }
+    },
+    "LeechEatTickRate": {
+      "base": {
+        "number": 0.38
+      }
+    },
+    "LeechGroundLifetime": {
+      "base": {
+        "number": 120.0
+      }
+    },
+    "LeechGroundLifetimePerMinute": {
+      "base": {
+        "number": 3.0
+      }
+    },
+    "LeechHuntCrawlSpeed": {
+      "base": {
+        "meters": 3.0
+      }
+    },
+    "LeechHuntLifetime": {
+      "base": {
+        "number": 9.0
+      },
+      "scaling": {
+        "single_stat": {
+          "stat": "ETechDuration",
+          "coefficients": {
+            "normal": null,
+            "street_brawl": null
+          }
+        }
+      }
+    },
+    "LeechHuntLifetimeVariance": {
+      "base": {
+        "number": 0.55
+      }
+    },
+    "LeechHuntMaxDrop": {
+      "base": {
+        "meters": 3.0
+      }
+    },
+    "LeechHuntSearchInterval": {
+      "base": {
+        "number": 0.2
+      }
+    },
+    "LeechHuntSearchRadiusPercent": {
+      "base": {
+        "number": 150.0
+      }
+    },
+    "LeechLeapArcHeight": {
+      "base": {
+        "meters": 0.5
+      }
+    },
+    "LeechLeapDuration": {
+      "base": {
+        "number": 0.4
+      }
+    },
+    "LeechLungeSpeed": {
+      "base": {
+        "meters": 15.0
+      }
+    },
+    "LeechMoveSpeed": {
+      "base": {
+        "meters": 2.0
+      },
+      "scaling": {
+        "single_stat": {
+          "stat": "ELevelUpBoons",
+          "coefficients": {
+            "normal": 0.05,
+            "street_brawl": null
+          }
+        }
+      }
+    },
+    "LeechPurgeBuffs": {
+      "base": {
+        "number": 0.0
+      }
+    },
+    "LeechSpawnAngleJitter": {
+      "base": {
+        "number": 0.32
+      }
+    },
+    "LeechSpawnSpreadMinPercent": {
+      "base": {
+        "number": 73.0
+      }
+    },
+    "LeechSpawnSpreadPercent": {
+      "base": {
+        "number": 58.0
+      }
+    },
+    "LeechStacksKeptOnDeathPercent": {
+      "base": {
+        "number": 50.0
+      }
+    },
+    "LeechStaminaDrain": {
+      "base": {
+        "number": 0.0
+      }
+    },
+    "MaxLeechBonusStacks": {
+      "base": {
+        "number": 10.0
+      }
+    },
+    "Radius": {
+      "base": {
+        "meters": 6.5
+      },
+      "scaling": {
+        "single_stat": {
+          "stat": "ETechRadius",
+          "coefficients": {
+            "normal": null,
+            "street_brawl": null
+          }
+        }
+      }
+    },
+    "RegenPerLeechPickup": {
+      "base": {
+        "number": 0.6
+      },
+      "scaling": {
+        "single_stat": {
+          "stat": "ELevelUpBoons",
+          "coefficients": {
+            "normal": 0.13,
+            "street_brawl": null
+          }
+        }
+      }
+    },
+    "SpiritPowerPerLeechStack": {
+      "base": {
+        "number": 0.0
+      }
+    },
+    "StacksLostOnDeathPercent": {
+      "base": {
+        "number": 25.0
+      }
+    },
+    "TechPower": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": 0.0
+      }
+    },
+    "TickRate": {
+      "base": {
+        "number": 0.38
+      }
+    },
+    "WeaponPower": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+[package]
+name = "soular-protos"
+description = "Protobuf messages of Deadlock (Source 2) demos: Valve's generated types per proto set, the message id tables, and behind features the field observations and a serde Serialize derive."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[features]
+fixture = ["dep:protox", "dep:serde_json", "dep:soular-ids"]
+observe = []
+serde = ["dep:serde"]
+
+[dependencies]
+prost.workspace = true
+serde = { workspace = true, optional = true }
+soular-ids.workspace = true
+soular-protobuf.workspace = true
+thiserror.workspace = true
+
+[build-dependencies]
+prost-build.workspace = true
+protox = { workspace = true, optional = true }
+serde_json = { workspace = true, optional = true }
+soular-codegen.workspace = true
+soular-definitions.workspace = true
+soular-ids = { workspace = true, optional = true }
+
+[dev-dependencies]
+prost-types.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+soular-bitstream.workspace = true
+soular-container.workspace = true
+soular-corpus.workspace = true
+soular-definitions.workspace = true
+soular-protos = { workspace = true, features = ["fixture", "observe"] }
+soular-replay-file.workspace = true
+soular-test-support.workspace = true
+
+[lints]
+workspace = true
+
+[package.metadata.cargo-shear]
+ignored = ["serde"]

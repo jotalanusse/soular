@@ -1,0 +1,42 @@
+{
+  "name": "invis_base",
+  "kind": null,
+  "item_tier": null,
+  "properties": {
+    "InvisAlertWhenFading": {
+      "base": {
+        "number": 1.0
+      }
+    },
+    "InvisCancelOnDamage": {
+      "base": {
+        "number": 0.0
+      }
+    },
+    "InvisFadeToDuration": {
+      "base": {
+        "number": 0.0
+      }
+    },
+    "InvisMoveSpeedMod": {
+      "base": {
+        "number": 0.0
+      }
+    },
+    "RevealOnDamageDuration": {
+      "base": {
+        "number": 0.25
+      }
+    },
+    "RevealOnSpottedDuration": {
+      "base": {
+        "number": 0.25
+      }
+    },
+    "SpottedRadius": {
+      "base": {
+        "meters": 20.0
+      }
+    }
+  }
+}

@@ -1,0 +1,898 @@
+
+citadel_gcmessages_server.protosteammessages.protogcsdk_gcmessages.protobase_gcmessages.protocitadel_gcmessages_common.proto"ò
+CMsgServerCrashSentinelFile
+version (
+server_steam_id (
+server_public_ip_addr (
+server_port (
+server_cluster_id (
+pid (
+
+saved_time (
+server_version (8
+	game_info	 (2%.CMsgServerCrashSentinelFile.GameInfo
+server_private_ip_addr
+ (
+instance_id (
+server_region_id (:
+Player
+
+account_id (
+hero_id (B¢HeroID_tÅ
+GameInfo
+match_id (B¢	MatchID_t%
+lobby_id (B¢CitadelLobbyID_t
+server_state (4
+players (2#.CMsgServerCrashSentinelFile.Player&
+
+match_mode (2.ECitadelMatchMode$
+	game_mode (2.ECitadelGameMode
+was_server_shutdown (4
+hideout_lobby_id	 (B¢CitadelHideoutLobbyID_t
+was_lost_lobby ()
+server_modes (2.ECitadelServerMode"∂
+CMsgAccountChallengesActive:
+
+challenges (2&.CMsgAccountChallengesActive.Challenge[
+	Challenge&
+challenge_id (B¢ChallengeID_t
+progress (
+max_progress ("Ï
+CServerLobbyData_PlayerMMR3
+players (2".CServerLobbyData_PlayerMMR.Playerò
+Player#
+
+player_mmr (B¢CitadelMMR_t3
+player_uncertainty (B¢CitadelUncertainty_t!
+hero_mmr (B¢CitadelMMR_t3
+hero_mmr_with_uncertainty (B¢CitadelMMRu_t0
+player_slot (B¢CitadelLobbyPlayerSlot_t*
+hero_mmru_skill (B¢CitadelSkill_t"È
+CServerLobbyData_PlayerInfo
+
+account_id (,
+account_stats (2.CMsgAccountHeroStats(
+	book_info (2.CMsgAccountBookStats0
+
+challenges (2.CMsgAccountChallengesActive,
+global_equips (2.CMsgEquippedItemList"ú
+ CServerLobbyData_PostMatchSurvey?
+surveys (2..CServerLobbyData_PostMatchSurvey.PlayerSurvey7
+PlayerSurvey
+
+account_id (
+question_id ("3
+CServerLobbyData_AutoTest
+max_duration_s ("à
+!CServerLobbyData_PlayerStatValuesH
+	accolades (25.CServerLobbyData_PlayerStatValues.AccoladeThresholdsO
+stat_distributions (23.CServerLobbyData_PlayerStatValues.StatDistributionN
+AccoladeThresholds$
+accolade_id (B¢AccoladeID_t
+
+thresholds (x
+StatDistribution+
+tracked_stat_id (B¢TrackedStatID_t
+tracked_stat_mean (
+tracked_stat_std_dev ("J
+ CServerLobbyData_HeroReleaseVote&
+daily_win_eligible_account_ids ("ñ
+CSOCitadelServerDynamicLobby%
+lobby_id (B¢CitadelLobbyID_t
+left_account_ids (B
+broadcast_active (
+spectator_count ("ô
+CSOCitadelServerStaticLobby'
+extra_messages (2.CExtraMsgBlock
+server_steam_id (%
+lobby_id (B¢CitadelLobbyID_t
+replay_salt (
+
+level_name (	4
+members (2#.CSOCitadelServerStaticLobby.Member>
+dev_settings (2(.CSOCitadelServerStaticLobby.DevSettings
+gc_provided_heroes (.
+bot_difficulty	 (2.ECitadelBotDifficulty
+metadata_salt
+ (
+match_start_time ((
+region_mode (2.ECitadelRegionMode
+broadcast_url (	
+new_player_pool (
+low_pri_pool (
+is_restricted_access (
+cheats_enabled ( 
+duplicate_heroes_enabled (#
+is_high_skill_range_parties (-
+average_badge_team_0 (B¢PackedRank_t-
+average_badge_team_1 (B¢PackedRank_t
+gameplay_experiment (	
+rewards_eligible ("
+banned_heroes (B¢HeroID_t&
+	rank_type (2.ECitadelRankedType(
+rank_interval (B¢RankInterval_t+
+cabal_mm_tier  (2.ECitadelCabalMMTier,
+server_cabal_info! (2.CServerCabalInfo)
+!corrupted_item_shop_spawn_minutes" (!
+christmas_broker_disabled# (¸
+Member
+
+account_id (
+persona_name (	 
+team (2.ECitadelLobbyTeam0
+player_slot (B¢CitadelLobbyPlayerSlot_t
+hero_id (B¢HeroID_t
+party_index (
+platform (2.EGCPlatform9
+	award_ids (2&.CSOCitadelServerStaticLobby.EAwardIDs
+is_comms_restricted	 (
+lane_id
+ (+
+gc_account_data (2.CMsgGCAccountData%
+party_desires_laning_together (.
+bot_difficulty (2.ECitadelBotDifficulty"
+requires_skill_calibration (&
+	hero_data (2.CMsgPlayerHeroData
+match_number (
+randomed_hero (
+prior_comms_abuse (
+is_new_player (&
+unlocked_hero_ids (B¢HeroID_t"
+ranked_calibration_matches ((
+ ranked_demote_protection_matches (*
+ranked_progress (B¢RankProgress_t
+ranked_delta_win (
+ranked_delta_loss (
+ranked_delta_abandon  (,
+rank_progress_badge! (B¢PackedRank_t+
+rank_display_badge" (B¢PackedRank_t
+ranked_win_streak# (
+cabal_id$ (B¢	CabalID_t%
+DevSettings
+console_string (	".
+	EAwardIDs!
+k_eAward_KingPanda_DEPRECATED"T
+CSOCitadelServerHideoutLobby4
+hideout_lobby_id (B¢CitadelHideoutLobbyID_t"2
+CServerCabalInfo
+cabal_id (B¢	CabalID_t"„
+%CMsgServerSignoutData_ServerPerfStats
+peak_memory_bytes (
+end_memory_bytes (
+frame_time_max_micro_s (
+frame_time_95_micro_s (
+frame_time_avg_micro_s ("
+frame_idle_time_95_micro_s (#
+frame_idle_time_avg_micro_s (
+frame_time_80_micro_s (
+frame_time_99_micro_s	 (M
+perf_samples
+ (27.CMsgServerSignoutData_ServerPerfStats.MatchPerfSamplesH
+FrameCounts
+
+num_frames (
+longest_run (
+num_runs (Ú
+
+PerfSample
+game_time_s (
+	avg_frame (
+avg_idle (
+total_frames (M
+performant_frames (22.CMsgServerSignoutData_ServerPerfStats.FrameCountsG
+long_frames (22.CMsgServerSignoutData_ServerPerfStats.FrameCountsK
+low_idle_frames (22.CMsgServerSignoutData_ServerPerfStats.FrameCounts
+memory_bytes (
+peak_memory_bytes	 (ê
+MatchPerfSamples
+long_frame_threshold (
+low_idle_threshold (B
+samples (21.CMsgServerSignoutData_ServerPerfStats.PerfSample"∞
+CMsgServerToGCUpdateMatchInfo%
+lobby_id (B¢CitadelLobbyID_t
+kills_team_0 (
+kills_team_1 (
+net_worth_team_0 (
+net_worth_team_1 (
+
+spectators (
+open_spectator_slots (
+objectives_mask_team0	 (
+objectives_mask_team1
+ (
+brawl_score_team0 (
+brawl_score_team1 (9
+changed_hero_slots (B¢CitadelLobbyPlayerSlot_t'
+changed_hero_ids (B¢HeroID_t"°
+$CMsgServerToGCMatchSignoutPermission
+signout_start (
+permission_request (
+match_id (B¢	MatchID_t&
+
+match_mode (2.ECitadelMatchMode"r
+,CMsgServerToGCMatchSignoutPermissionResponse
+can_sign_out (
+retry_time_s (
+requested_data (" 
+$CMsgServerSignoutData_DisconnectionsT
+disconnections (2<.CMsgServerSignoutData_Disconnections.CMsgMatchDisconnectionÀ
+CMsgMatchDisconnection
+
+account_id (
+disconnect_time (
+connection_state (
+reason_code (
+reconnect_delay (
+match_disconnect_time (
+match_reconnect_delay ("ß
+#CMsgServerSignoutData_MatchDevStats@
+players (2/.CMsgServerSignoutData_MatchDevStats.PlayerSlot>
+
+PlayerSlot0
+player_slot (B¢CitadelLobbyPlayerSlot_t"á
+#CMsgServerSignoutData_DetailedStatsA
+player_stats (2+.CMsgServerSignoutData_DetailedStats.PlayerB
+
+objectives (2..CMsgServerSignoutData_DetailedStats.Objective>
+mid_boss (2,.CMsgServerSignoutData_DetailedStats.MidBossG
+koth_captures (20.CMsgServerSignoutData_DetailedStats.KothCapture+
+Position	
+x (	
+y (	
+z (€
+
+
+TimeSample
+match_time_s (D
+stats (25.CMsgServerSignoutData_DetailedStats.TimeSample.StatsM
+
+gold_stats (29.CMsgServerSignoutData_DetailedStats.TimeSample.GoldStatsÈ
+Stats
+	net_worth (
+kills (
+deaths (
+assists (
+possible_creeps (
+creep_kills (
+neutral_kills (
+creep_damage (
+neutral_damage	 (
+boss_damage
+ (
+player_damage (
+denies (
+player_healing (
+ability_points (
+self_healing (
+player_damage_taken (
+
+max_health (
+weapon_power (
+
+tech_power (
+	shots_hit (
+shots_missed (
+damage_absorbed (
+absorption_provided (
+heal_prevented (
+	heal_lost (
+player_barriering (
+teammate_healing- (
+teammate_barriering. (
+self_damage/ (
+damage_per_hero_ability0 (
+player_bullet_damage1 (
+player_ability_damage2 (µ
+	GoldStats
+player (
+
+player_orb (
+lane_creep_orb (
+neutral_creep_orb (
+boss (
+boss_orb (
+treasure (
+denied (
+
+death_loss	 (
+
+lane_creep
+ (
+neutral_creep (
+
+team_bonus (
+ability_assassinate (
+item_trophy_collector (
+item_cultist_sacrifice (
+comeback_kills (
+comeback_treasure (
+comeback_misc (
+item_goose_egg (Ÿ
+	Objective
+destroyed_time_s (
+creep_damage (
+creep_damage_mitigated (
+player_damage (
+first_damage_time_s (1
+team_objective_id	 (2.ECitadelTeamObjective 
+team
+ (2.ECitadelLobbyTeam
+players_damaged (
+players_destroyed (!
+enemy_count_dmg_mitigated (
+player_spirit_damage (v
+MidBoss'
+team_killed (2.ECitadelLobbyTeam(
+team_claimed (2.ECitadelLobbyTeam
+destroyed_time_s (Ï
+KothCapture(
+winning_team (2.ECitadelLobbyTeam(
+deposit_team (2.ECitadelLobbyTeam
+overtime (
+match_time_s (
+winning_players (
+losing_players (
+
+duration_s (
+was_comeback_victory (Å
+Player0
+player_slot (B¢CitadelLobbyPlayerSlot_tE
+time_samples (2/.CMsgServerSignoutData_DetailedStats.TimeSample"‚
+CMsgServerSignoutData_PerfData
+average_frame_time (
+max_frame_time (!
+server_average_frame_time (
+server_max_frame_time (
+average_compute_time (
+max_compute_time ( 
+average_client_tick_time (
+max_client_tick_time ($
+average_client_simulate_time	 ( 
+max_client_simulate_time
+ (
+average_output_time (
+max_output_time (3
++average_wait_for_rendering_to_complete_time (/
+'max_wait_for_rendering_to_complete_time (
+average_swap_time (
+max_swap_time (!
+average_frame_update_time (
+max_frame_update_time (
+average_idle_time (
+max_idle_time (%
+average_input_processing_time (!
+max_input_processing_time ("ò
+!CMsgServerSignoutData_BookRewardsJ
+account_rewards (21.CMsgServerSignoutData_BookRewards.AccountRewards=
+
+BookReward
+book_id (B¢BookID_t
+	xp_reward (h
+AccountRewards
+
+account_id (B
+book_reward (2-.CMsgServerSignoutData_BookRewards.BookReward"…
+'CMsgServerSignoutData_ChallengeProgressV
+account_challenges (2:.CMsgServerSignoutData_ChallengeProgress.AccountChallengesM
+ChallengeProgress&
+challenge_id (B¢ChallengeID_t
+progress (w
+AccountChallenges
+
+account_id (N
+
+challenges (2:.CMsgServerSignoutData_ChallengeProgress.ChallengeProgress"¥
+!CMsgServerSignoutData_HeroXPGrantE
+
+account_xp (21.CMsgServerSignoutData_HeroXPGrant.AccountXPGrantH
+AccountXPGrant
+
+account_id ("
+xp_grant (2.CMsgHeroXPGrant"Á
+ CMsgServerSignoutData_MatchKills5
+kills (2&.CMsgServerSignoutData_MatchKills.Killã
+Kill+
+killer (B¢CitadelLobbyPlayerSlot_t+
+victim (B¢CitadelLobbyPlayerSlot_t
+
+match_time (
+killer_streak ("Ã
+(CMsgServerSignoutData_AccountStatChangesM
+account_stats (26.CMsgServerSignoutData_AccountStatChanges.AccountStatsn
+Stat
+hero_id (B¢HeroID_t
+stat_id (
+value ((
+medal (2.ECitadelAccountStatMedala
+AccountStats
+
+account_id (=
+stats (2..CMsgServerSignoutData_AccountStatChanges.Stat"Ù
+ CMsgServerSignoutData_PlayerChat>
+
+chat_lines (2*.CMsgServerSignoutData_PlayerChat.ChatLineè
+ChatLine0
+player_slot (B¢CitadelLobbyPlayerSlot_t
+	game_time (
+	team_only (
+	chat_line (	
+comms_restricted ("∫
+$CMsgServerSignoutData_PlayerBehavior=
+players (2,.CMsgServerSignoutData_PlayerBehavior.Player“
+Player
+
+account_id (
+team_chat_messages (
+all_chat_messages (
+pings (
+voice_chat_seconds (
+pauses (
+total_pause_time (
+disconnects (
+first_all_chat_gametime	 (!
+first_voice_chat_gametime
+ (
+total_idle_time (
+total_inactive_time (
+total_disconnect_time ( 
+first_team_chat_gametime (
+first_all_chat_time (
+first_voice_chat_time (
+first_team_chat_time ("ô
+%CMsgServerSignoutData_StreetBrawlData<
+rounds (2,.CMsgServerSignoutData_StreetBrawlData.Roundy
+	DraftItem
+
+ability_id (
+flags (I
+outcome (28.CMsgServerSignoutData_StreetBrawlData.EDraftItemOutcomeO
+DraftItemSet?
+items (20.CMsgServerSignoutData_StreetBrawlData.DraftItemß
+RoundPlayer0
+player_slot (B¢CitadelLobbyPlayerSlot_t
+player_damage (
+kills (
+player_healing (
+deaths (
+assists (
+objective_damage (
+objective_spirit_damage (L
+draft_item_sets	 (23.CMsgServerSignoutData_StreetBrawlData.DraftItemSet†
+Round
+round_number (
+
+round_time ((
+winning_team (2.ECitadelLobbyTeamC
+players (22.CMsgServerSignoutData_StreetBrawlData.RoundPlayer"E
+EDraftItemOutcome
+k_eNotChosen 
+	k_eChosen
+k_eRerolled"R
+EDraftItemFlags
+k_eHasUpgradeBit
+k_eHasAdditionalItem
+k_eRareItem"ı
+#CMsgServerSignoutData_HeroDraftDataR
+hero_draft_attempts (25.CMsgServerSignoutData_HeroDraftData.HeroDraftAttemptµ
+HeroDraftAttempt0
+player_slot (B¢CitadelLobbyPlayerSlot_t
+hero_id (B¢HeroID_tC
+outcome (22.CMsgServerSignoutData_HeroDraftData.EDraftOutcome
+time ("B
+EDraftOutcome
+k_eError 
+k_eAlreadyTaken
+
+k_eSuccess"¨
+&CMsgServerSignoutData_PenalizedPlayersJ
+penalized_players (2/.CMsgServerSignoutData_PenalizedPlayers.Penaltyè
+Penalty
+
+account_id (F
+reason (26.CMsgServerSignoutData_PenalizedPlayers.EPenaltyReason
+match_time_s (
+
+time_stamp ("£
+EPenaltyReason
+k_EPenaltyReason_Abandon (
+$k_EPenaltyReason_DisconnectedTooLong
+k_EPenaltyReason_AFK/
++k_EPenaltyReason_DisconnectedTooLongPregame"∏
+&CMsgServerSignoutData_HeroReleaseVotesH
+player_votes (22.CMsgServerSignoutData_HeroReleaseVotes.PlayerVoteD
+
+PlayerVote
+
+account_id ("
+voted_hero_id (B¢HeroID_t"˘
+CMsgMatchData
+match_duration_s (-
+
+end_reason (2.CMsgMatchData.EEndReason(
+winning_team (2.ECitadelLobbyTeam*
+players (2.CMsgMatchData.PlayerInfo
+objectives_mask_legacy (
+server_version ($
+	game_mode (2.ECitadelGameMode&
+
+match_mode (2.ECitadelMatchMode
+objectives_mask_team0	 (
+objectives_mask_team1
+ (
+match_end_time (
+stomp_score (
+safe_to_abandon (
+team_abandon (
+new_player_pool (
+low_pri_pool (
+
+not_scored (
+
+team_score (&
+teams (2.CMsgMatchData.TeamInfo-
+match_tracked_stats (2.CMsgTrackedStat 
+winner_pct_time_in_enemy (!
+forgive_existing_abandons (
+brawl_avg_round_time_s (
+first_blood_time (&
+	rank_type (2.ECitadelRankedType(
+rank_interval (B¢RankInterval_t+
+cabal_mm_tier (2.ECitadelCabalMMTier
+corrupted_penalty_seed (⁄
+
+PlayerItem
+item_id (
+game_time_s (
+
+upgrade_id (
+sold_time_s (
+flags (
+imbued_ability_id (:
+upgrade_info (B$¢!CitadelAbilityUpgradeInfoPacked_t
+purchase_source (E
+AuxStat&
+stat_id (2.ECitadelMatchAuxStat
+
+stat_value (ì
+
+PlayerInfo
+
+account_id ( 
+team (2.ECitadelLobbyTeam0
+player_slot (B¢CitadelLobbyPlayerSlot_t3
+hero_mmr_with_uncertainty (B¢CitadelMMRu_t#
+
+player_mmr (B¢CitadelMMR_t3
+player_uncertainty (B¢CitadelUncertainty_t
+hero_id (B¢HeroID_t
+kills (
+deaths	 (
+	net_worth
+ (
+assists (!
+hero_mmr (B¢CitadelMMR_t(
+items (2.CMsgMatchData.PlayerItem
+	gpm_10min (
+	gpm_15min (
+	gpm_20min (
+	gpm_25min (
+	gpm_30min (
+	gpm_35min (
+gpm_end (
+	last_hits (
+denies (
+ability_points (
+level (
+assigned_lane (
+party_index (
+platform (2.EGCPlatform
+ability_damage (
+bullet_damage (
+hero_bullets_hit (
+hero_bullets_hit_crit (
+player_healing  (
+hero_bullets_fired! (#
+hero_incoming_bullets_fired" (!
+hero_incoming_bullets_hit# ("
+hero_incoming_bullets_crit$ (
+time_dead_s% (
+player_bullet_damage& (
+player_ability_damage' (
+player_melee_damage( (
+abandon_match_time_s) (
+abandon_time_stamp* (
+trooper_kill_excluded+ ( 
+hero_bullets_lucky_shots, ('
+hero_build_id- (B¢HeroBuildID_t
+objective_damage. (
+avg_time_to_kill_s/ ("
+requires_skill_calibration0 (
+player_barriering1 (
+teammate_healing2 (
+teammate_barriering3 (
+self_damage4 (
+match_number5 (
+damage_per_hero_ability6 ()
+	aux_stats7 (2.CMsgMatchData.AuxStat.
+player_tracked_stats8 (2.CMsgTrackedStat
+new_player_score9 (*
+hero_mmru_skill: (B¢CitadelSkill_t2
+player_match_outcome= (2.EPlayerMatchOutcome
+rank_change_delta> ($
+initial_hero_id? (B¢HeroID_t
+cabal_id@ (B¢	CabalID_tZ
+TeamInfo 
+team (2.ECitadelLobbyTeam,
+team_tracked_stats (2.CMsgTrackedStat"∆
+
+EEndReason
+k_EEndReason_TeamWin 
+k_EEndReason_MatchDraw
+k_EEndReason_AllAbandoned
+k_EEndReason_NetworkIssues
+k_EEndReason_MatchLength%
+!k_EEndReason_PlayerNeverConnected"ﬁ
+CMsgServerToGCMatchSignout(
+additional_data (2.CExtraMsgBlock
+signout_attempt (%
+lobby_id (B¢CitadelLobbyID_t
+match_id (B¢	MatchID_t
+
+cluster_id	 ("
+
+match_data
+ (2.CMsgMatchData"ò
+"CMsgServerToGCMatchSignoutResponseB
+result (22.CMsgServerToGCMatchSignoutResponse.ESignoutResult"≠
+ESignoutResult
+k_ESignout_Failed_Retry
+k_ESignout_Failed_NoRetry
+k_ESignout_Failed_InFlight
+k_ESignout_Success'
+#k_ESignout_Success_AlreadySignedOut"
+CMsgServerWelcomeCitadel"0
+CMsgServerToGCIdlePing
+server_version ("
+CMsgGCToServerRequestPing"@
+CMsgGCToServerAllocateForMatch
+match_id (B¢	MatchID_t"9
+&CMsgGCToServerAllocateForMatchResponse
+success ("X
+ CMsgGCToServerAllocateForHideout4
+hideout_lobby_id (B¢CitadelHideoutLobbyID_t"q
+(CMsgGCToServerAllocateForHideoutResponse4
+hideout_lobby_id (B¢CitadelHideoutLobbyID_t
+success ("™
+CMsgServerToGCEnterMatchmaking
+server_version (
+
+search_key (	
+	region_id (
+
+cluster_id (
+server_public_ip (
+server_private_ip (
+server_port (
+sdr_address	 (
+replay_group_id
+ (
+
+process_id ()
+server_modes (2.ECitadelServerMode"|
+$CMsgGCToServerCancelAllocateForMatch
+match_id (B¢	MatchID_t4
+hideout_lobby_id (B¢CitadelHideoutLobbyID_t"ê
+$CMsgServerToGCUpdateLobbyServerState%
+lobby_id (B¢CitadelLobbyID_t(
+server_state (2.ELobbyServerState
+safe_to_abandon ("ø
+CMsgServerToGCAbandonMatch
+server_steam_id (%
+lobby_id (B¢CitadelLobbyID_t
+
+cluster_id (8
+reason_code (2#.CMsgServerToGCAbandonMatch.EReason
+additional_data (
+match_id (B¢	MatchID_t3
+players (2".CMsgServerToGCAbandonMatch.Player
+public_ip_address	 (
+port
+ (
+server_version (
+pid (
+instance_id (
+private_ip_address (&
+
+match_mode (2.ECitadelMatchMode$
+	game_mode (2.ECitadelGameMode
+was_server_shutdown (
+	region_id (4
+hideout_lobby_id (B¢CitadelHideoutLobbyID_t
+
+routing_id (
+was_lost_lobby ()
+server_modes (2.ECitadelServerModeS
+Player
+
+account_id (
+additional_data (
+hero_id (B¢HeroID_t"F
+EReason
+eReason_ServerCrash"
+eReason_ClientsFailedToConnect"$
+"CMsgServerToGCAbandonMatchResponse"
+CMsgServerToGCTestConnection"&
+$CMsgServerToGCTestConnectionResponse"J
+CMsgGCToServerSetServerConVar
+convar_name (	
+convar_value (	"8
+%CMsgGCToServerSetServerConVarResponse
+success ("t
+CMsgGCToServerAddSpectator%
+lobby_id (B¢CitadelLobbyID_t
+
+account_id (
+account_to_spectate ("»
+"CMsgGCToServerAddSpectatorResponse=
+result (2-.CMsgGCToServerAddSpectatorResponse.EResponse
+requesting_account_id ("D
+	EResponse
+k_eInternalError 
+
+k_eSuccess
+k_eServerFull"W
+#CMsgServerToGCRequestPlayerHeroData
+
+account_id (
+hero_id (B¢HeroID_t"ó
++CMsgServerToGCRequestPlayerHeroDataResponseD
+result (24.CMsgServerToGCRequestPlayerHeroDataResponse.EResult&
+	hero_data (2.CMsgPlayerHeroData"z
+EResult
+k_eInternalError 
+
+k_eSuccess
+
+k_eTooBusy
+k_eDisabled
+
+k_eTimeout
+k_eInvalidPermission" 
+,CMsgServerSteamLearnCitadelSignOutPlayerInfo
+
+account_id (
+hero_id (
+mmr (
+total_games_played (&
+
+match_mode
+ (2.ECitadelMatchMode$
+	game_mode (2.ECitadelGameMode"∏
+3CMsgServerSteamLearnCitadelPlayerMechanicalBehavior
+	net_worth (
+deaths (
+team_net_worth (
+enemy_team_net_worth (
+
+team_kills (
+enemy_team_kills (
+	game_time (
+velocity_ratio_veryfast (
+velocity_ratio_fast	 (
+velocity_ratio_normal
+ (
+velocity_ratio_slow (
+slide_ratio (
+item_cooldown_ratio (
+parries (
+time_in_shop_ratio (
+denies (
+mmr (
+total_games_played (
+build_effectiveness (
+net_worth_team_ratio (
+net_worth_game_ratio (8
+0time_spent_not_contributing_to_game_events_ratio (
+dash_jumps_per_minute (
+wall_jumps_per_minute (J"™
+ CMsgServerToGCInternalMatchStats
+match_id (B¢	MatchID_t
+round (
+duration (
+	timestamp (
+account_ids (
+hero_ids (B¢HeroID_t"ü
+CMsgToxicChatEvaluationContext
+target_account_id (
+reporter_account_id (
+match_id (B¢	MatchID_t
+dry_run (
+enemy_report ("G
+CMsgToxicChatLine
+	timestamp (
+line (	
+	team_only ("V
+"CMsgGCToServerRequestPlayerChatLog0
+context (2.CMsgToxicChatEvaluationContext"l
+*CMsgGCToServerRequestPlayerChatLogResponse
+reporter_account_id (!
+lines (2.CMsgToxicChatLine"í
+'CMsgGCToServerToxicChatEvaluationResult0
+context (2.CMsgToxicChatEvaluationContext
+	convicted (
+ban_duration_seconds (
+
+sent_lines (
+evaluated_lines (
+toxic_lines (
+toxicity_score (
+api_failure	 (
+announce_mute ("º
+CMsgServerToGCTestToxicChatEval
+match_id (B¢	MatchID_t8
+players (2'.CMsgServerToGCTestToxicChatEval.Player?
+Player
+
+account_id (!
+lines (2.CMsgToxicChatLine*„	
+EGCCitadelServerMessages+
+&k_EMsgServerToGCMatchSignoutPermissionúN3
+.k_EMsgServerToGCMatchSignoutPermissionResponseùN!
+k_EMsgServerToGCMatchSignoutûN)
+$k_EMsgServerToGCMatchSignoutResponseüN!
+k_EMsgGCToServerAddSpectator†N)
+$k_EMsgGCToServerAddSpectatorResponse°N
+k_EMsgServerToGCIdlePing¢N 
+k_EMsgGCToServerRequestPing£N%
+ k_EMsgGCToServerAllocateForMatch•N-
+(k_EMsgGCToServerAllocateForMatchResponse¶N%
+ k_EMsgServerToGCEnterMatchmakingßN+
+&k_EMsgGCToServerCancelAllocateForMatch®N+
+&k_EMsgServerToGCUpdateLobbyServerState©N!
+k_EMsgServerToGCAbandonMatch™N)
+$k_EMsgServerToGCAbandonMatchResponse´N#
+k_EMsgServerToGCTestConnection¨N+
+&k_EMsgServerToGCTestConnectionResponse≠N$
+k_EMsgGCToServerSetServerConVar∑N,
+'k_EMsgGCToServerSetServerConVarResponse∏N$
+k_EMsgServerToGCUpdateMatchInfoπN*
+%k_EMsgServerToGCRequestPlayerHeroDataºN2
+-k_EMsgServerToGCRequestPlayerHeroDataResponseΩN'
+"k_EMsgGCToServerAllocateForHideoutæN/
+*k_EMsgGCToServerAllocateForHideoutResponseøN'
+"k_EMsgServerToGCInternalMatchStats¿N)
+$k_EMsgGCToServerRequestPlayerChatLog¡N1
+,k_EMsgGCToServerRequestPlayerChatLogResponse¬N.
+)k_EMsgGCToServerToxicChatEvaluationResult√N&
+!k_EMsgServerToGCTestToxicChatEvalƒN*1
+ECitadelMatchAuxStat
+k_eMatchAuxStat_Dummy*õ
+ECitadelServerMode
+k_eCitadelServerMode_Match  
+k_eCitadelServerMode_Hideout 
+k_eCitadelServerMode_CoopBot!
+k_eCitadelServerMode_Internal*Û
+EGCServerLobbyData 
+k_EServerLobbyData_PlayerMMR!
+k_EServerLobbyData_PlayerInfo&
+"k_EServerLobbyData_PostMatchSurvey
+k_EServerLobbyData_AutoTest'
+#k_EServerLobbyData_PlayerStatValues&
+"k_EServerLobbyData_HeroReleaseVote*ú
+EGCServerSignoutData'
+#k_EServerSignoutData_Disconnections+
+'k_EServerSignoutData_AccountStatChanges&
+"k_EServerSignoutData_DetailedStats(
+$k_EServerSignoutData_ServerPerfStats!
+k_EServerSignoutData_PerfData#
+k_EServerSignoutData_PlayerChat$
+ k_EServerSignoutData_BookRewards)
+%k_EServerSignoutData_PenalizedPlayers	&
+"k_EServerSignoutData_MatchDevStats*
+&k_EServerSignoutData_ChallengeProgress$
+ k_EServerSignoutData_HeroXPGrant#
+k_EServerSignoutData_MatchKills'
+#k_EServerSignoutData_PlayerBehavior(
+$k_EServerSignoutData_StreetBrawlData&
+"k_EServerSignoutData_HeroDraftData)
+%k_EServerSignoutData_HeroReleaseVotesBícitadel_constants.h

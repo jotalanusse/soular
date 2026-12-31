@@ -1,0 +1,31 @@
+{
+  "classes": ["CContract"],
+  "serializers": [
+    {"name":"CContractInner","version":0,"fields":[
+      {"name":"m_value","var_type":"int32"},
+      {"name":"m_name","var_type":"CUtlString"}
+    ]},
+    {"name":"CContract","version":0,"fields":[
+      {"name":"m_iSigned","var_type":"int8"},
+      {"name":"m_iUnsigned","var_type":"uint16"},
+      {"name":"m_flValue","var_type":"float32","bit_count":32},
+      {"name":"m_bFlag","var_type":"bool"},
+      {"name":"m_vecPosition","var_type":"Vector","bit_count":32},
+      {"name":"m_sText","var_type":"CUtlString"},
+      {"name":"m_nValues","var_type":"int32[2]"},
+      {"name":"m_vecValues","var_type":"CNetworkUtlVectorBase< int32 >"},
+      {"name":"m_pNested","var_type":"CContractInner*","serializer":{"name":"CContractInner","version":0}},
+      {"name":"m_vecNested","var_type":"CUtlVectorEmbeddedNetworkVar< CContractInner >","serializer":{"name":"CContractInner","version":0}},
+      {"name":"m_hTarget","var_type":"CHandle< CContract >"},
+      {"name":"m_color","var_type":"Color"},
+      {"name":"m_token","var_type":"CUtlStringToken"},
+      {"name":"m_mode","var_type":"CMsgLaneColor"},
+      {"name":"m_tick","var_type":"GameTick_t"},
+      {"name":"m_time","var_type":"GameTime_t","bit_count":32},
+      {"name":"m_resource","var_type":"CStrongHandle< CContractResource >"},
+      {"name":"m_vecTargets","var_type":"CNetworkUtlVectorBase< CHandle< CContract > >"},
+      {"name":"m_index","var_type":"CEntityIndex"},
+      {"name":"m_iRevision","var_type":"int32"}
+    ]}
+  ]
+}

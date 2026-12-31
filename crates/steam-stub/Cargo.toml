@@ -1,0 +1,13 @@
+[package]
+name = "soular-steam-stub"
+description = "Stand-in Steam libraries for Deadlock (Source 2) demo schema builds: every function the game libraries import from Steam, doing nothing, and a marker the schema builder checks."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[lints]
+workspace = true

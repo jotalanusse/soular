@@ -1,0 +1,9 @@
+pub(crate) const MUTED: f32 = 0.48;
+pub(crate) const DIMMED_ARTWORK: f32 = 0.38;
+pub(crate) const MARKER_FILL: f32 = 0.18;
+pub(crate) const EMERGING: f32 = 0.65;
+pub(crate) const TRAIL: f32 = 0.75;
+pub(crate) const PRESENCE_MAX: f32 = 0.62;
+pub(crate) const QUIET_ICON: f32 = 0.6;
+pub(crate) const ARTWORK_BAND: f32 = 0.5;
+pub(crate) const SELECTION_LAYER: f32 = 0.07;

@@ -1,0 +1,387 @@
+{
+  "source_sha256": "08e5044388683b638d58253b8ace848608a5ee1f5562dcb703298439658a905e",
+  "family_sha256": "f34fae8b2a72b6ee1bcf7c5e9d0b5e50455e5831ef9ae9ee23c4473f8956a658",
+  "family_source_sha256": "3c98f68d10fed0bd519ee03cf9ac0a15783e5eb25fcd7b86c8d4a541a8d891b9",
+  "name_table_rva": 2561456,
+  "handler_table_rva": 2562112,
+  "weight_initializer_rva": 1928032,
+  "max_depth": 10,
+  "functions": {
+    "weights": 1928032,
+    "tree": 1928704,
+    "codewords": 1930752,
+    "heap_insert": 1931104,
+    "heap_reheap": 1931872,
+    "decode_index": 1927072,
+    "decode_index_recursive": 1927664,
+    "reader": 1108224,
+    "writer": 475616,
+    "classifier": 1929200,
+    "names": 1931696,
+    "ubitvar": 1831392,
+    "uvarint32": 1831824,
+    "read_error": 1832352
+  },
+  "operations": [
+    {
+      "id": 0,
+      "name": "PlusOne",
+      "raw_weight": 36271,
+      "code_bits": 0,
+      "code_size_bits": 1,
+      "encoder_rva": 1855136,
+      "decoder_rva": 1855136
+    },
+    {
+      "id": 1,
+      "name": "PlusTwo",
+      "raw_weight": 10334,
+      "code_bits": 7,
+      "code_size_bits": 4,
+      "encoder_rva": 1855184,
+      "decoder_rva": 1855184
+    },
+    {
+      "id": 2,
+      "name": "PlusThree",
+      "raw_weight": 1375,
+      "code_bits": 19,
+      "code_size_bits": 6,
+      "encoder_rva": 1855232,
+      "decoder_rva": 1855232
+    },
+    {
+      "id": 3,
+      "name": "PlusFour",
+      "raw_weight": 646,
+      "code_bits": 251,
+      "code_size_bits": 8,
+      "encoder_rva": 1855280,
+      "decoder_rva": 1855280
+    },
+    {
+      "id": 4,
+      "name": "PlusN",
+      "raw_weight": 4128,
+      "code_bits": 11,
+      "code_size_bits": 5,
+      "encoder_rva": 1855328,
+      "decoder_rva": 1886528
+    },
+    {
+      "id": 5,
+      "name": "PushOneLeftDeltaZeroRightZero",
+      "raw_weight": 35,
+      "code_bits": 2843,
+      "code_size_bits": 12,
+      "encoder_rva": 1856464,
+      "decoder_rva": 1856464
+    },
+    {
+      "id": 6,
+      "name": "PushOneLeftDeltaZeroRightNonZero",
+      "raw_weight": 3,
+      "code_bits": 21275,
+      "code_size_bits": 15,
+      "encoder_rva": 1856544,
+      "decoder_rva": 1888176
+    },
+    {
+      "id": 7,
+      "name": "PushOneLeftDeltaOneRightZero",
+      "raw_weight": 521,
+      "code_bits": 91,
+      "code_size_bits": 8,
+      "encoder_rva": 1857680,
+      "decoder_rva": 1857680
+    },
+    {
+      "id": 8,
+      "name": "PushOneLeftDeltaOneRightNonZero",
+      "raw_weight": 2942,
+      "code_bits": 3,
+      "code_size_bits": 5,
+      "encoder_rva": 1857792,
+      "decoder_rva": 1889952
+    },
+    {
+      "id": 9,
+      "name": "PushOneLeftDeltaNRightZero",
+      "raw_weight": 560,
+      "code_bits": 59,
+      "code_size_bits": 8,
+      "encoder_rva": 1859008,
+      "decoder_rva": 1891760
+    },
+    {
+      "id": 10,
+      "name": "PushOneLeftDeltaNRightNonZero",
+      "raw_weight": 471,
+      "code_bits": 155,
+      "code_size_bits": 8,
+      "encoder_rva": 1860224,
+      "decoder_rva": 1893472
+    },
+    {
+      "id": 11,
+      "name": "PushOneLeftDeltaNRightNonZeroPack6Bits",
+      "raw_weight": 10530,
+      "code_bits": 15,
+      "code_size_bits": 4,
+      "encoder_rva": 1862384,
+      "decoder_rva": 1896768
+    },
+    {
+      "id": 12,
+      "name": "PushOneLeftDeltaNRightNonZeroPack8Bits",
+      "raw_weight": 251,
+      "code_bits": 219,
+      "code_size_bits": 9,
+      "encoder_rva": 1862880,
+      "decoder_rva": 1897312
+    },
+    {
+      "id": 13,
+      "name": "PushTwoLeftDeltaZero",
+      "raw_weight": 0,
+      "code_bits": 4891,
+      "code_size_bits": 16,
+      "encoder_rva": 1863376,
+      "decoder_rva": 1897856
+    },
+    {
+      "id": 14,
+      "name": "PushTwoPack5LeftDeltaZero",
+      "raw_weight": 0,
+      "code_bits": 103195,
+      "code_size_bits": 17,
+      "encoder_rva": 1864432,
+      "decoder_rva": 1903456
+    },
+    {
+      "id": 15,
+      "name": "PushThreeLeftDeltaZero",
+      "raw_weight": 0,
+      "code_bits": 37659,
+      "code_size_bits": 17,
+      "encoder_rva": 1869040,
+      "decoder_rva": 1904656
+    },
+    {
+      "id": 16,
+      "name": "PushThreePack5LeftDeltaZero",
+      "raw_weight": 0,
+      "code_bits": 95003,
+      "code_size_bits": 17,
+      "encoder_rva": 1872976,
+      "decoder_rva": 1910256
+    },
+    {
+      "id": 17,
+      "name": "PushTwoLeftDeltaOne",
+      "raw_weight": 0,
+      "code_bits": 29467,
+      "code_size_bits": 17,
+      "encoder_rva": 1864752,
+      "decoder_rva": 1899632
+    },
+    {
+      "id": 18,
+      "name": "PushTwoPack5LeftDeltaOne",
+      "raw_weight": 0,
+      "code_bits": 127771,
+      "code_size_bits": 17,
+      "encoder_rva": 1865856,
+      "decoder_rva": 1903776
+    },
+    {
+      "id": 19,
+      "name": "PushThreeLeftDeltaOne",
+      "raw_weight": 0,
+      "code_bits": 62235,
+      "code_size_bits": 17,
+      "encoder_rva": 1870096,
+      "decoder_rva": 1906432
+    },
+    {
+      "id": 20,
+      "name": "PushThreePack5LeftDeltaOne",
+      "raw_weight": 0,
+      "code_bits": 78619,
+      "code_size_bits": 17,
+      "encoder_rva": 1873296,
+      "decoder_rva": 1910576
+    },
+    {
+      "id": 21,
+      "name": "PushTwoLeftDeltaN",
+      "raw_weight": 0,
+      "code_bits": 13083,
+      "code_size_bits": 17,
+      "encoder_rva": 1866224,
+      "decoder_rva": 1901456
+    },
+    {
+      "id": 22,
+      "name": "PushTwoPack5LeftDeltaN",
+      "raw_weight": 0,
+      "code_bits": 111387,
+      "code_size_bits": 17,
+      "encoder_rva": 1868000,
+      "decoder_rva": 1904112
+    },
+    {
+      "id": 23,
+      "name": "PushThreeLeftDeltaN",
+      "raw_weight": 0,
+      "code_bits": 45851,
+      "code_size_bits": 17,
+      "encoder_rva": 1871200,
+      "decoder_rva": 1908256
+    },
+    {
+      "id": 24,
+      "name": "PushThreePack5LeftDeltaN",
+      "raw_weight": 0,
+      "code_bits": 41755,
+      "code_size_bits": 16,
+      "encoder_rva": 1873664,
+      "decoder_rva": 1910912
+    },
+    {
+      "id": 25,
+      "name": "PushN",
+      "raw_weight": 0,
+      "code_bits": 8987,
+      "code_size_bits": 16,
+      "encoder_rva": 1874704,
+      "decoder_rva": 1911456
+    },
+    {
+      "id": 26,
+      "name": "PushNAndNonTopographical",
+      "raw_weight": 310,
+      "code_bits": 443,
+      "code_size_bits": 9,
+      "encoder_rva": 1877200,
+      "decoder_rva": 1913760
+    },
+    {
+      "id": 27,
+      "name": "PopOnePlusOne",
+      "raw_weight": 2,
+      "code_bits": 17179,
+      "code_size_bits": 15,
+      "encoder_rva": 1879152,
+      "decoder_rva": 1916000
+    },
+    {
+      "id": 28,
+      "name": "PopOnePlusN",
+      "raw_weight": 0,
+      "code_bits": 58139,
+      "code_size_bits": 16,
+      "encoder_rva": 1879200,
+      "decoder_rva": 1916080
+    },
+    {
+      "id": 29,
+      "name": "PopAllButOnePlusOne",
+      "raw_weight": 1837,
+      "code_bits": 51,
+      "code_size_bits": 6,
+      "encoder_rva": 1880368,
+      "decoder_rva": 1917744
+    },
+    {
+      "id": 30,
+      "name": "PopAllButOnePlusN",
+      "raw_weight": 149,
+      "code_bits": 27,
+      "code_size_bits": 9,
+      "encoder_rva": 1880496,
+      "decoder_rva": 1917840
+    },
+    {
+      "id": 31,
+      "name": "PopAllButOnePlusNPack3Bits",
+      "raw_weight": 300,
+      "code_bits": 187,
+      "code_size_bits": 9,
+      "encoder_rva": 1881648,
+      "decoder_rva": 1919520
+    },
+    {
+      "id": 32,
+      "name": "PopAllButOnePlusNPack6Bits",
+      "raw_weight": 634,
+      "code_bits": 123,
+      "code_size_bits": 8,
+      "encoder_rva": 1881952,
+      "decoder_rva": 1919840
+    },
+    {
+      "id": 33,
+      "name": "PopNPlusOne",
+      "raw_weight": 0,
+      "code_bits": 25371,
+      "code_size_bits": 16,
+      "encoder_rva": 1882256,
+      "decoder_rva": 1920160
+    },
+    {
+      "id": 34,
+      "name": "PopNPlusN",
+      "raw_weight": 0,
+      "code_bits": 33563,
+      "code_size_bits": 16,
+      "encoder_rva": 1883392,
+      "decoder_rva": 1922000
+    },
+    {
+      "id": 35,
+      "name": "PopNAndNonTopographical",
+      "raw_weight": 1,
+      "code_bits": 795,
+      "code_size_bits": 16,
+      "encoder_rva": 1884496,
+      "decoder_rva": 1923824
+    },
+    {
+      "id": 36,
+      "name": "NonTopoComplex",
+      "raw_weight": 76,
+      "code_bits": 1819,
+      "code_size_bits": 11,
+      "encoder_rva": 1885760,
+      "decoder_rva": 1925760
+    },
+    {
+      "id": 37,
+      "name": "NonTopoPenultimatePluseOne",
+      "raw_weight": 271,
+      "code_bits": 475,
+      "code_size_bits": 9,
+      "encoder_rva": 1886048,
+      "decoder_rva": 1925984
+    },
+    {
+      "id": 38,
+      "name": "NonTopoComplexPack4Bits",
+      "raw_weight": 99,
+      "code_bits": 283,
+      "code_size_bits": 10,
+      "encoder_rva": 1886096,
+      "decoder_rva": 1926048
+    },
+    {
+      "id": 39,
+      "name": "FieldPathEncodeFinish",
+      "raw_weight": 25474,
+      "code_bits": 1,
+      "code_size_bits": 2,
+      "encoder_rva": 41344,
+      "decoder_rva": 1926432
+    }
+  ]
+}

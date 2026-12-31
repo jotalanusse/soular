@@ -1,0 +1,3049 @@
+{
+  "map": {
+    "map_name": "dl_midtown",
+    "surface": "replay/panorama/images/minimap/base/minimap_midtown_mid_psd.vtex_c/f19de6f842e958f5d38e9f5a2727ce7060b25cd7e75a92746b05cca235593c57",
+    "shop_tunnels": "replay/panorama/images/minimap/base/minimap_midtown_mid_tunnels_psd.vtex_c/b489f6039a56561a0913f51ed5529b0d115beab42d7980a2441f5d5a7736d55c",
+    "rat_tunnels": "replay/panorama/images/minimap/base/minimap_midtown_rat_tunnels_psd.vtex_c/165136315ac220071a6f5bbb3869cc63170c0a7d980a93b0cfc269e36f8d4b48",
+    "bounds_units": [
+      [
+        -10752.0,
+        -10752.0
+      ],
+      [
+        10752.0,
+        10752.0
+      ]
+    ],
+    "shrine_positions_units": [
+      [
+        299.0,
+        -7535.0,
+        980.0
+      ],
+      [
+        2816.0,
+        7536.0,
+        1000.0
+      ],
+      [
+        -256.0,
+        7536.0,
+        1000.0
+      ],
+      [
+        -2859.0,
+        -7535.0,
+        980.0
+      ]
+    ],
+    "lane_colors": {
+      "1": [
+        190,
+        169,
+        78
+      ],
+      "4": [
+        85,
+        155,
+        190
+      ],
+      "6": [
+        102,
+        153,
+        92
+      ],
+      "7": [
+        140,
+        55,
+        38
+      ]
+    },
+    "lane_names": {
+      "1": "Yellow",
+      "4": "Blue",
+      "6": "Green"
+    },
+    "shrine_lanes": [
+      6,
+      6,
+      1,
+      1
+    ],
+    "hero_portraits": {
+      "1": "replay/panorama/images/heroes/inferno_mm_psd.vtex_c/a2487e6c62efd8b4802296996bba71d0803ffd45100612c9abe1d14d24a5c74f",
+      "2": "replay/panorama/images/heroes/gigawatt_mm_psd.vtex_c/5ebd66a3817655623622c1bf4705881a50bfba71899bf1f5d214b6852636b438",
+      "3": "replay/panorama/images/heroes/hornet_mm_psd.vtex_c/555fbaa0ad3203c027df8ca942064563c10b0dc02aaf7a4e8eb248d6817c1a03",
+      "4": "replay/panorama/images/heroes/spectre_mm_psd.vtex_c/93debe1961a313c15d701057dfa3f7049c31412ac4dc0ef5034840d98c0ab032",
+      "6": "replay/panorama/images/heroes/bull_mm_psd.vtex_c/6a3ad7cbf8d28c2e7644e770b1b0f573c0f73fb0a364ebbb7368a8a83f5ff869",
+      "7": "replay/panorama/images/heroes/wraith_mm_psd.vtex_c/8c9fe4e5c5b44e81a90a6f88f82bdb185b7e4388e6370eda8f3cdd5e439f8ea3",
+      "8": "replay/panorama/images/heroes/engineer_mm_psd.vtex_c/24ca45a35aba0dc4377c2960a926944a8a0297318a6a802b4520796504f4b2a8",
+      "10": "replay/panorama/images/heroes/chrono_mm_psd.vtex_c/1809fc926a9801b0296049c95811c8ad534f3289fa6a2b9a6a680d6c44bbe2b2",
+      "11": "replay/panorama/images/heroes/sumo_mm_psd.vtex_c/d59b7d5d82723b034b14edcb970b079cfdd8c6d94a95e9dfd128e5429912df2b",
+      "12": "replay/panorama/images/heroes/kelvin_mm_psd.vtex_c/07a9f27134d4285659d2d6c3eb2d2f45eb70583b1f55518c0f2e8cedbbf4092c",
+      "13": "replay/panorama/images/heroes/haze_mm_psd.vtex_c/91394f5486afa94bc77647c7f2d2b9b44835d4cbcb9679728af2f774cc76c76c",
+      "14": "replay/panorama/images/heroes/astro_mm_psd.vtex_c/64f778a5acdb15ea4c36738ea1ac3d665dd4372d986556c619c5d9bb0b3e81e8",
+      "15": "replay/panorama/images/heroes/bebop_mm_psd.vtex_c/2241c77be91feda56083e3d27046f6a922255fcf4cb3dad81605c535cb6bbb01",
+      "16": "replay/panorama/images/heroes/nano_mm_psd.vtex_c/c1702c17725b4f360253ec9f8e1fc3952aa3668051f6947308b5fdde52753dc3",
+      "17": "replay/panorama/images/heroes/archer_mm_psd.vtex_c/c4ed8c97ab00749ac32b5fea559b255618eba544b6ef0be000009d7fad87757b",
+      "18": "replay/panorama/images/heroes/digger_mm_psd.vtex_c/9c37de625ef6d8acf573ff57e235df0c72824c2b3fb66db29ebfc4a1d990f87c",
+      "19": "replay/panorama/images/heroes/shiv_mm_psd.vtex_c/4abaa27823817ea8d01872edb7b1b865df4570d3d3b9d89c75bfa49079954037",
+      "20": "replay/panorama/images/heroes/tengu_mm_psd.vtex_c/4dc052d6f17a5dce381c71574b3f6ba1bdd6c3b8652301dbb9a08cea9cbf55ca",
+      "21": "replay/panorama/images/heroes/kali_mm_psd.vtex_c/8a01986eae88d1fe291fd7cac0eb46b2f117478de53e161dc561d078896dabd6",
+      "25": "replay/panorama/images/heroes/warden_mm_psd.vtex_c/b6b21bd9757e48836669326f05f774d88632d273d5f7abdd0c8c9a08a71b5383",
+      "27": "replay/panorama/images/heroes/yamato_mm_psd.vtex_c/0e75d8d0e4e7acb1dd12197c6e4e50194648a9b3384c485f8e4ab4e302d9b13e",
+      "31": "replay/panorama/images/heroes/lash_mm_psd.vtex_c/145a9b46bf54ccc9043cfc4321943ae930d48fb53b9c342d043ed127cab69901",
+      "35": "replay/panorama/images/heroes/viscous_mm_psd.vtex_c/f5021174b6d9ad727f24c9fb63f72be50d3ee8b6a1baced779d5b20258fd50ce",
+      "38": "replay/panorama/images/heroes/gunslinger_mm_psd.vtex_c/9128b38d2c4aa2c10274d6e2c56bb3186b70853192ece3bae1fe5f15e90b8bfa",
+      "39": "replay/panorama/images/heroes/yakuza_mm_psd.vtex_c/2b6383434e677a80be66b9d521c8b43a5b84e375c11d9d2c207d8d44a0101a34",
+      "46": "replay/panorama/images/heroes/genericperson_mm_psd.vtex_c/b65c293293d4ee78f3cf5ffd6bfdccb62aaff61802375998a4bf41d4fb8e3dfa",
+      "48": "replay/panorama/images/heroes/wrecker_mm_psd.vtex_c/cc2de25631841b76341397ca67ef13347713798308dab7200e16795ef7f4e983",
+      "49": "replay/panorama/images/heroes/rutger_mm_psd.vtex_c/ea2ce80816058124dc80556407ce6e7cd011c8fc37b349879987e8f6949b10ae",
+      "50": "replay/panorama/images/heroes/synth_mm_psd.vtex_c/06d303b65099b3130d0a2e0757e5ca329134cb550eb2f157727182279c2407da",
+      "51": "replay/panorama/images/heroes/thumper_mm_psd.vtex_c/cb4160e24bbb9b62c83f23e5e8ed03a34eb30610eeca7c2a384d1d87bdfcbd8d",
+      "52": "replay/panorama/images/heroes/mirage_mm_psd.vtex_c/c197931c1c821b18b74186d5764191f5054fc823eed3f79168510475ca7348be",
+      "53": "replay/panorama/images/heroes/slork_mm_psd.vtex_c/b1658a358e97edcebfea41e85116db94ff5d8a5e6edad33d359b74ca7c37d579",
+      "54": "replay/panorama/images/heroes/cadence_mm_psd.vtex_c/5560b77ee042cf1f9021e56c40db0b9a0878ab7348eb3073a8c81c197de5a9f2",
+      "55": "replay/panorama/images/heroes/targetdummy_mm_psd.vtex_c/f04bd4ae8d37738d4c3a22f61cf1b176e7059ca1d9c111d63f84f786c3b01458",
+      "58": "replay/panorama/images/heroes/kali_mm_psd.vtex_c/8a01986eae88d1fe291fd7cac0eb46b2f117478de53e161dc561d078896dabd6",
+      "59": "replay/panorama/images/heroes/vandal_mm_psd.vtex_c/fd461671302835d443dd81fae088095d4b59afed466e0ff9bfc6b557cdc543ec",
+      "60": "replay/panorama/images/heroes/magician_mm_psd.vtex_c/5b9eeb37cd7ba28ae2a819ee191aac2360b50af5dab7efb23696b10a57054211",
+      "61": "replay/panorama/images/heroes/trapper_mm_psd.vtex_c/0f434bfdf0545fa0419feebe1b16f6fdcd667d083ca66ebb210af23cced1741f",
+      "62": "replay/panorama/images/heroes/operative_mm_psd.vtex_c/7c12e1e2efc0aeb51bd496baa8edeb958521fb1256c8d3f1ad4c2c7ede241cd8",
+      "63": "replay/panorama/images/heroes/vampirebat_mm_psd.vtex_c/0714dbd6763a71ec8f5202a009092a46b70e42bed02a8f506c773d48ee45a7c5",
+      "64": "replay/panorama/images/heroes/drifter_mm_psd.vtex_c/07047a2364fe0a940e7df0a144bca3aa991bb891c9af0997246563ab096c36cd",
+      "65": "replay/panorama/images/heroes/priest_mm_psd.vtex_c/57cfdf4cc00520e40934e63fcf73a9a5fb2e0d5c505b297374ff07080ce7998c",
+      "66": "replay/panorama/images/heroes/frank_mm_psd.vtex_c/7bfee2b8edcabe0546c7f826189cdc239d9511aa0e6e0498281ec745c6b2012f",
+      "67": "replay/panorama/images/heroes/bookworm_mm_psd.vtex_c/e2a509655e5bde76b67c0027985c1414f129023d5989d9b19da2f13373fcbbd3",
+      "69": "replay/panorama/images/heroes/doorman_mm_psd.vtex_c/bc5d213bff1d6a0614be00ddc69cecfb47b7a8ba008067be334394f044cf7dbd",
+      "70": "replay/panorama/images/heroes/skyrunner_mm_psd.vtex_c/87112c0af8c204fdecada052e81850035c182c940f190a664ae9e98bd28c6ebb",
+      "71": "replay/panorama/images/heroes/swan_mm_psd.vtex_c/bc1fdc7e703106a33ec9800e8d934cc984460abea5e2278664541b45a1452fa6",
+      "72": "replay/panorama/images/heroes/punkgoat_mm_psd.vtex_c/53c1adf403f4205f3c2bda8244f03763c745cb91e786d433b15eeb8a38d70000",
+      "73": "replay/panorama/images/heroes/druid_mm_psd.vtex_c/90f3ca193c1777d3483869cc616af08fc35e377934d0105e734d5e979aab44a6",
+      "74": "replay/panorama/images/heroes/graf_mm_psd.vtex_c/86668a796f9fbc3d2bb21caa029ea10c8b013c8531987474d5e7296d348946b3",
+      "75": "replay/panorama/images/heroes/fortuna_mm_psd.vtex_c/92672c28b827ff16ef2fd321fadec9a3401a1b437916a2bc70594e432c1b4e4b",
+      "76": "replay/panorama/images/heroes/necro_mm_psd.vtex_c/2a5d4d6e38bea635daf5d7d05d55104c1043f49eecd2b112005751ca970d801a",
+      "77": "replay/panorama/images/heroes/fencer_mm_psd.vtex_c/37ac7ebd33857101568b0c16ce60925e8b43a8e6e71f536910c734fcc95b1ce5",
+      "78": "replay/panorama/images/heroes/deadpack_mm_psd.vtex_c/0f7f9ef606287f9454b36cfacbca25c1de6e4dab7bd20aea90e3a2e16d703858",
+      "79": "replay/panorama/images/heroes/familiar_mm_psd.vtex_c/56faefcb4383a0039ff357c30b9b7677d00ddd314d26ff56d595ecd46ca553a9",
+      "80": "replay/panorama/images/heroes/werewolf_mm_psd.vtex_c/734621504395bf9b9c94d40d9a96bc9aff74b6e5f9196ba1cc966f69dc5dfb92",
+      "81": "replay/panorama/images/heroes/unicorn_mm_psd.vtex_c/c5738af947f1888b8e3e3369f9b0e77bec25aec9d700b2ba6328f146a1753b53",
+      "83": "replay/panorama/images/heroes/nano_mm_psd.vtex_c/c1702c17725b4f360253ec9f8e1fc3952aa3668051f6947308b5fdde52753dc3",
+      "84": "replay/panorama/images/heroes/ratking_mm_psd.vtex_c/85e883310c04c14712ecaa2377a181c2a1e2395136b7283962628a51f49872eb",
+      "85": "replay/panorama/images/heroes/chessmaster_mm_psd.vtex_c/c8a48642c9c42d4ced1764ea6caf57c243e73c36d718f100a95dfbcde89bfa24",
+      "86": "replay/panorama/images/heroes/artist_mm_psd.vtex_c/b619cf6bc2456af7a9b3f226b2053c0bf64e89f76acfdd254d4254cf9ae0047f",
+      "87": "replay/panorama/images/heroes/nurse_mm_psd.vtex_c/76abeede4ce24293c14e9208018778314d402bf4e4293722cd206ccbd8c05a37",
+      "88": "replay/panorama/images/heroes/baba_mm_psd.vtex_c/0952b5714c28480967a7c8780d84e66f848d4c4ef7de0c41ab4b81373a61d393"
+    },
+    "amber_patron": "replay/panorama/images/npcs/patron_hiddenking_psd.vtex_c/9b1274cc972f2a8db49f5424ae23af90c8f6d5bf17e683109cb176f9441f55c4",
+    "sapphire_patron": "replay/panorama/images/npcs/patron_archmother_psd.vtex_c/981f30d2aa8ceb131c5ad581a03b18be3d3138a0cdc50fcc40f4e7ac54f56894",
+    "mid_boss": "replay/panorama/images/minimap/super_neutral_marker_psd.vtex_c/28c9085808fba1bd9d2ae4b2e76d3c1db68524819584b458b66fd851e556591b",
+    "objective_icons": {
+      "weak_camp": "replay/panorama/images/minimap/neutral_small_psd.vtex_c/cbe120b564d9e27a97b97cd09c5f1726b9b4d99657dc87350de011dd8ae159c6",
+      "medium_camp": "replay/panorama/images/minimap/neutral_medium_psd.vtex_c/6dd57bb4a43e55f91725c25ac561d7eb908ea1ada362b6f94857b1699edc19a0",
+      "strong_camp": "replay/panorama/images/minimap/neutral_large_psd.vtex_c/21ecf3dfef815f6ad2f4166ec1ac7a902a2ee3695b9e678c1840b2d5a1caf07d",
+      "sinners_sacrifice": "replay/panorama/images/minimap/neutral_vault_psd.vtex_c/1edf7096e1e7a0e5032157c41e30dadeac4d5c8cac26711109770f0a0f18dee0",
+      "casting_buff": "replay/panorama/images/minimap/powerup_magic.vsvg_c/675ab7b7891b36e5af0f0884a99f0902621a11de464724125af0ab0bc2f073e0",
+      "gun_buff": "replay/panorama/images/minimap/powerup_weapon.vsvg_c/a230dbae93f2c1bb3a5f098b58dfab07857832dd2ee9544abc35baaaf22e9d41",
+      "movement_buff": "replay/panorama/images/minimap/powerup_movement.vsvg_c/5349251c9da9c9cce7f0c2c7cb01d3c504fbad676bb593cba1f0384dff4a2107",
+      "survival_buff": "replay/panorama/images/minimap/powerup_health.vsvg_c/a2bdfce9e3edd78b12c1777a9e80f7247ad338ffdcde59a8dc7fd13962ba01f6",
+      "rift": "replay/panorama/images/minimap/minimap_icon_koth_png.vtex_c/e7faca9e26faff635acb1ee6507cd818e2361b7c66ab3133b3204180c19cee94",
+      "shop": "replay/panorama/images/minimap/minimap_shop_psd.vtex_c/1b3fcb0a60a39ea4351acf9d5ccdae9758a68bd72f974ed0721e9f6696e72c3b",
+      "rejuvenator": "replay/panorama/images/minimap/rejuv_crystal_psd.vtex_c/73ef44c7663724c5f22d79eaf29d8c37656237a2df40e51286aab6b11fc8f61d"
+    },
+    "bridge_buff_colors": {
+      "casting_buff": [
+        225,
+        166,
+        255
+      ],
+      "gun_buff": [
+        255,
+        204,
+        128
+      ],
+      "movement_buff": [
+        153,
+        255,
+        221
+      ],
+      "survival_buff": [
+        215,
+        255,
+        154
+      ]
+    },
+    "rift_radius_units": 787.4015748031496,
+    "patron_pits": {
+      "amber": {
+        "position_units": [
+          -1280.0,
+          -8034.0,
+          632.0
+        ],
+        "radius_units": 550.0
+      },
+      "sapphire": {
+        "position_units": [
+          1280.0,
+          8048.0,
+          632.0
+        ],
+        "radius_units": 550.0
+      }
+    },
+    "neutral_camps": [
+      {
+        "icon": "sinners_sacrifice",
+        "position_units": [
+          3248.0,
+          -1888.0,
+          2499.0
+        ]
+      },
+      {
+        "icon": "strong_camp",
+        "position_units": [
+          -9248.0,
+          0.0,
+          288.8699951171875
+        ]
+      },
+      {
+        "icon": "medium_camp",
+        "position_units": [
+          -3318.0,
+          -1260.0,
+          256.0
+        ]
+      },
+      {
+        "icon": "weak_camp",
+        "position_units": [
+          -7168.0,
+          -1280.0,
+          264.0081787109375
+        ]
+      },
+      {
+        "icon": "medium_camp",
+        "position_units": [
+          7936.0,
+          -2288.0,
+          257.0
+        ]
+      },
+      {
+        "icon": "strong_camp",
+        "position_units": [
+          9184.0,
+          0.0,
+          256.0
+        ]
+      },
+      {
+        "icon": "medium_camp",
+        "position_units": [
+          4736.0,
+          3728.000244140625,
+          944.0
+        ]
+      },
+      {
+        "icon": "weak_camp",
+        "position_units": [
+          6304.0,
+          964.0,
+          264.0081787109375
+        ]
+      },
+      {
+        "icon": "medium_camp",
+        "position_units": [
+          -7958.7705078125,
+          2040.120361328125,
+          262.02825927734375
+        ]
+      },
+      {
+        "icon": "sinners_sacrifice",
+        "position_units": [
+          -3264.0,
+          -1600.0,
+          564.0
+        ]
+      },
+      {
+        "icon": "strong_camp",
+        "position_units": [
+          -4916.0,
+          -1792.0,
+          264.009765625
+        ]
+      },
+      {
+        "icon": "medium_camp",
+        "position_units": [
+          -5024.0,
+          -680.0,
+          -128.0
+        ]
+      },
+      {
+        "icon": "strong_camp",
+        "position_units": [
+          4544.0,
+          1856.0,
+          256.0
+        ]
+      },
+      {
+        "icon": "sinners_sacrifice",
+        "position_units": [
+          4160.0,
+          2784.0,
+          1008.0
+        ]
+      },
+      {
+        "icon": "medium_camp",
+        "position_units": [
+          4288.0,
+          1023.9999389648438,
+          -128.0
+        ]
+      },
+      {
+        "icon": "medium_camp",
+        "position_units": [
+          -4480.0,
+          2560.0,
+          264.0179138183594
+        ]
+      },
+      {
+        "icon": "sinners_sacrifice",
+        "position_units": [
+          2208.0,
+          -960.0,
+          400.0
+        ]
+      },
+      {
+        "icon": "medium_camp",
+        "position_units": [
+          4480.0,
+          -1920.0,
+          264.0179138183594
+        ]
+      },
+      {
+        "icon": "strong_camp",
+        "position_units": [
+          3872.0,
+          -4000.0,
+          376.0083923339844
+        ]
+      },
+      {
+        "icon": "strong_camp",
+        "position_units": [
+          -3520.0,
+          -4384.0,
+          384.0081787109375
+        ]
+      },
+      {
+        "icon": "sinners_sacrifice",
+        "position_units": [
+          -2220.0,
+          1024.0,
+          392.0
+        ]
+      },
+      {
+        "icon": "medium_camp",
+        "position_units": [
+          1920.0,
+          -3488.0,
+          406.0
+        ]
+      },
+      {
+        "icon": "medium_camp",
+        "position_units": [
+          -4480.0,
+          -3840.0,
+          384.0
+        ]
+      },
+      {
+        "icon": "medium_camp",
+        "position_units": [
+          5696.0,
+          -1728.0,
+          944.0
+        ]
+      },
+      {
+        "icon": "medium_camp",
+        "position_units": [
+          -5696.0,
+          1664.0,
+          936.0
+        ]
+      },
+      {
+        "icon": "strong_camp",
+        "position_units": [
+          3136.0,
+          -3888.0,
+          725.25
+        ]
+      },
+      {
+        "icon": "medium_camp",
+        "position_units": [
+          -5504.0,
+          -3680.0,
+          392.0179443359375
+        ]
+      },
+      {
+        "icon": "medium_camp",
+        "position_units": [
+          5824.0,
+          3984.0,
+          384.0000305175781
+        ]
+      },
+      {
+        "icon": "medium_camp",
+        "position_units": [
+          6304.0,
+          2208.0,
+          1000.0
+        ]
+      },
+      {
+        "icon": "medium_camp",
+        "position_units": [
+          -5824.0,
+          -2400.0,
+          1088.0009765625
+        ]
+      },
+      {
+        "icon": "weak_camp",
+        "position_units": [
+          -1296.9466552734375,
+          928.0,
+          384.0108642578125
+        ]
+      },
+      {
+        "icon": "weak_camp",
+        "position_units": [
+          1344.0,
+          -992.0000610351562,
+          432.0
+        ]
+      },
+      {
+        "icon": "medium_camp",
+        "position_units": [
+          3776.0,
+          1856.0,
+          256.0
+        ]
+      },
+      {
+        "icon": "strong_camp",
+        "position_units": [
+          2392.0,
+          -2792.0,
+          376.0
+        ]
+      },
+      {
+        "icon": "medium_camp",
+        "position_units": [
+          -4000.0,
+          -1696.0,
+          248.0
+        ]
+      },
+      {
+        "icon": "sinners_sacrifice",
+        "position_units": [
+          5792.00048828125,
+          -1248.0,
+          264.00811767578125
+        ]
+      },
+      {
+        "icon": "sinners_sacrifice",
+        "position_units": [
+          -5728.0,
+          1216.0001220703125,
+          256.0
+        ]
+      },
+      {
+        "icon": "sinners_sacrifice",
+        "position_units": [
+          -5920.0,
+          -1184.000244140625,
+          264.0260925292969
+        ]
+      },
+      {
+        "icon": "sinners_sacrifice",
+        "position_units": [
+          5912.0,
+          1348.0,
+          264.0260925292969
+        ]
+      },
+      {
+        "icon": "medium_camp",
+        "position_units": [
+          -1920.0,
+          -864.0,
+          256.0
+        ]
+      },
+      {
+        "icon": "medium_camp",
+        "position_units": [
+          1952.0,
+          832.0,
+          256.0162353515625
+        ]
+      },
+      {
+        "icon": "medium_camp",
+        "position_units": [
+          -8624.0,
+          4264.0,
+          648.0260620117188
+        ]
+      },
+      {
+        "icon": "medium_camp",
+        "position_units": [
+          8000.0,
+          -4736.0,
+          376.0
+        ]
+      },
+      {
+        "icon": "medium_camp",
+        "position_units": [
+          -2432.0,
+          2560.0,
+          -44.0
+        ]
+      },
+      {
+        "icon": "strong_camp",
+        "position_units": [
+          -3808.0009765625,
+          4024.00048828125,
+          384.0
+        ]
+      },
+      {
+        "icon": "strong_camp",
+        "position_units": [
+          -832.0,
+          3904.0,
+          384.0
+        ]
+      },
+      {
+        "icon": "strong_camp",
+        "position_units": [
+          -2976.0,
+          2560.0,
+          -44.0
+        ]
+      },
+      {
+        "icon": "medium_camp",
+        "position_units": [
+          3808.0,
+          3704.0,
+          448.0
+        ]
+      },
+      {
+        "icon": "medium_camp",
+        "position_units": [
+          3328.0,
+          3712.0,
+          944.0
+        ]
+      },
+      {
+        "icon": "sinners_sacrifice",
+        "position_units": [
+          -2176.0,
+          3040.0,
+          -32.0
+        ]
+      },
+      {
+        "icon": "sinners_sacrifice",
+        "position_units": [
+          -2176.0,
+          2080.0,
+          -32.0
+        ]
+      }
+    ],
+    "shop_positions_units": [
+      [
+        3920.0,
+        -1120.0,
+        -80.0
+      ],
+      [
+        -3920.0,
+        1120.0,
+        -80.0
+      ]
+    ],
+    "bridge_buff_positions_units": [
+      [
+        -3936.0,
+        136.0,
+        912.0
+      ],
+      [
+        3936.0,
+        -128.0,
+        912.0
+      ]
+    ]
+  },
+  "shop_items": {
+    "item_projectile_test_01": {
+      "icon": "replay/panorama/images/items/weapon/alchemical_fire_psd.vtex_c/5262437691680142f9157a1e3662d0749bd529803ba3a0e040a4db4b330f30f4",
+      "name_english": null
+    },
+    "item_projectile_test_02": {
+      "icon": "replay/panorama/images/items/weapon/alchemical_fire_psd.vtex_c/5262437691680142f9157a1e3662d0749bd529803ba3a0e040a4db4b330f30f4",
+      "name_english": null
+    },
+    "item_projectile_test_03": {
+      "icon": "replay/panorama/images/items/weapon/alchemical_fire_psd.vtex_c/5262437691680142f9157a1e3662d0749bd529803ba3a0e040a4db4b330f30f4",
+      "name_english": null
+    },
+    "item_projectile_test_04": {
+      "icon": "replay/panorama/images/items/weapon/alchemical_fire_psd.vtex_c/5262437691680142f9157a1e3662d0749bd529803ba3a0e040a4db4b330f30f4",
+      "name_english": null
+    },
+    "item_projectile_test_05": {
+      "icon": "replay/panorama/images/items/weapon/alchemical_fire_psd.vtex_c/5262437691680142f9157a1e3662d0749bd529803ba3a0e040a4db4b330f30f4",
+      "name_english": null
+    },
+    "item_projectile_test_06": {
+      "icon": "replay/panorama/images/items/weapon/alchemical_fire_psd.vtex_c/5262437691680142f9157a1e3662d0749bd529803ba3a0e040a4db4b330f30f4",
+      "name_english": null
+    },
+    "upgrade_ability_power_shard": {
+      "icon": "replay/panorama/images/items/spirit/echo_shard_psd.vtex_c/b23065db184bdb8148711830649cc727d581f98907f0e938309173381cfa8d6c",
+      "name_english": "Echo Shard"
+    },
+    "upgrade_ability_refresher": {
+      "icon": "replay/panorama/images/items/spirit/refresher_psd.vtex_c/acdbb9a71ca93b10a1a4c9d57bd9ac37f4b66962e6e5b445f506eda0b055f835",
+      "name_english": "Refresher"
+    },
+    "upgrade_absorbing_armor": {
+      "icon": "replay/panorama/images/items/vitality/witchmail_psd.vtex_c/5e42694de2d8e73eb4fd0f08035b58da93def0c980695a294f62b14fc5bd23db",
+      "name_english": "Witchmail"
+    },
+    "upgrade_acolytes_glove": {
+      "icon": "replay/panorama/images/items/spirit/spirit_strike_psd.vtex_c/45aa3b31f6521bee2ebb5a6b22e55e1fbca9adbb689a23dd4f0226316029178c",
+      "name_english": "Spirit Strike"
+    },
+    "upgrade_active_reload": {
+      "icon": "replay/panorama/images/items/weapon/active_reload_psd.vtex_c/42294ae4f90f494a6f885018747c1dd9e568649a00366b8003db6f9f1d6450fe",
+      "name_english": "Active Reload"
+    },
+    "upgrade_aerial_supremacy": {
+      "icon": "replay/panorama/images/items/brawl/aerial_mastery_psd.vtex_c/8c06737779eb426808b7226af1794c4684f765b4b1543ae138c94f67ae5fec56",
+      "name_english": "Aerial Supremacy"
+    },
+    "upgrade_ancient_shield": {
+      "icon": "replay/panorama/images/items/brawl/ancient_shielding_psd.vtex_c/15dc5677c75576ccee6ce61d5eebf20a272643f2545295fea11f61b86393abb1",
+      "name_english": "Ancient Shield"
+    },
+    "upgrade_aoe_root": {
+      "icon": "replay/panorama/images/items/spirit/vortex_web_psd.vtex_c/c737703e8c84ca2dd4ee6bc4f3edd5d68e56d72c78d1534e6de30eafd9da1bc9",
+      "name_english": "Vortex Web"
+    },
+    "upgrade_apex_combat": {
+      "icon": "replay/panorama/images/items/brawl/apex_combat_psd.vtex_c/f813f92149e0dbd86cde22a223b42070b05256b56a40e54afee284b7da3cb395",
+      "name_english": "Apex Combat"
+    },
+    "upgrade_aprounds": {
+      "icon": "replay/panorama/images/items/weapon/armor_piercing_rounds_psd.vtex_c/977cd01f2f85b9e55c39f4310c5b55d978b899da7b92a7e46641d91c2ef7b76e",
+      "name_english": "Armor Piercer"
+    },
+    "upgrade_arcane_extension": {
+      "icon": "replay/panorama/images/items/spirit/duration_extender_psd.vtex_c/748ad53527f4da5543525d61f9615433820d6fa52c9131717dcb4e801f91574d",
+      "name_english": "Duration Extender"
+    },
+    "upgrade_arcane_surge": {
+      "icon": "replay/panorama/images/items/spirit/arcane_surge_psd.vtex_c/9f9e1d338ca0f7246600acf7783c7802e6637e3292540dbf7a494131b61a5785",
+      "name_english": "Arcane Surge"
+    },
+    "upgrade_arctic_blast": {
+      "icon": "replay/panorama/images/items/spirit/arctic_blast_psd.vtex_c/1cc8bf8a0c7a38e0ca3b134153d0ef23e1c78e9fbcbd4e9ba81a99ceeac28ad3",
+      "name_english": "Arctic Blast"
+    },
+    "upgrade_auto_cleanse": {
+      "icon": "replay/panorama/images/items/vitality/indomitable_psd.vtex_c/1f5fe03b99e626b417ce5a4267287d8d309b6e9686dad8a7458434ae72e4e97e",
+      "name_english": "Indomitable"
+    },
+    "upgrade_banshee_slugs": {
+      "icon": "replay/panorama/images/items/weapon/crippling_headshot_psd.vtex_c/911d2a897a376596014caf31a7473798cc1bcd2aed837713caf118ef9b9afb48",
+      "name_english": "Crippling Headshot"
+    },
+    "upgrade_berserker": {
+      "icon": "replay/panorama/images/items/weapon/berserker_psd.vtex_c/ee4680f0a060bfbba29fe81474299e95217dfe3e562fd8f19690a0467fa5558d",
+      "name_english": "Berserker"
+    },
+    "upgrade_blitz_bullets": {
+      "icon": "replay/panorama/images/items/weapon/swift_striker_psd.vtex_c/58fbdfa9482de9bde732882efd9e8b005ab22745f1179dd02da1c1568a314102",
+      "name_english": "Swift Striker"
+    },
+    "upgrade_blood_tribute": {
+      "icon": "replay/panorama/images/items/weapon/blood_tribute_psd.vtex_c/8b13e7c6610a88b3e22fe635fb4f50311094a770ab4bc2ea695aad06c8fb5cb5",
+      "name_english": "Blood Tribute"
+    },
+    "upgrade_boundless_spirit": {
+      "icon": "replay/panorama/images/items/spirit/boundless_spirit_psd.vtex_c/c609d36732a61fcb2f57b8194793c29b011ff64183a073fef9ab39562b556613",
+      "name_english": "Boundless Spirit"
+    },
+    "upgrade_boxing_glove": {
+      "icon": "replay/panorama/images/items/vitality/lifestrike_psd.vtex_c/57b6ef315b855c45dc0f7e81905ec6cd306a5b15874f142fa398fa9361752aaa",
+      "name_english": "Lifestrike"
+    },
+    "upgrade_bullet_armor": {
+      "icon": "replay/panorama/images/items/vitality/bullet_resilience_psd.vtex_c/9849ca24a52e4f42216fabcdbaa3bf7fb138a964ab5c6b4b53694a3122097978",
+      "name_english": "Bullet Armor"
+    },
+    "upgrade_bullet_armor_reduction_aura": {
+      "icon": "replay/panorama/images/items/weapon/hunters_aura_psd.vtex_c/f1debd85037d1f727cc7052ca40dee13c5b53f67abbf9cbe3c18622b52363cb6",
+      "name_english": "Hunter's Aura"
+    },
+    "upgrade_bullet_resist_shredder": {
+      "icon": "replay/panorama/images/items/spirit/bullet_resist_shredder_psd.vtex_c/f7865b5a95d73c42e67624c48952f234347c85c2f446627d9c9b11e0b94829bb",
+      "name_english": "Bullet Resist Shredder"
+    },
+    "upgrade_bulletshredimbue": {
+      "icon": "replay/panorama/images/items/weapon/alchemical_seal_psd.vtex_c/337c8440775e4373bcc96c06019c2b203ef4c0bbc9a0cd93bae15782c5e6727d",
+      "name_english": "Ballistic Enchantment"
+    },
+    "upgrade_burst_fire": {
+      "icon": "replay/panorama/images/items/weapon/burst_fire_psd.vtex_c/0b8a329087cb3a1d4e4f47e080ec89f6d7e1f81e9475ecd7e35cad3181c7ddd9",
+      "name_english": "Burst Fire"
+    },
+    "upgrade_capacitor": {
+      "icon": "replay/panorama/images/items/weapon/capacitor_psd.vtex_c/7eb47e8da77102a968d49aef336aef5d269d8a3930dc882c050ac8510bd3052e",
+      "name_english": "Capacitor"
+    },
+    "upgrade_cardio_calibrator": {
+      "icon": "replay/panorama/images/items/vitality/enduring_speed_psd.vtex_c/9e700d66b05911af4c2f2c42c126dcedaae62a2878510b79ad4ca47918a79a2f",
+      "name_english": "Enduring Speed"
+    },
+    "upgrade_celestial_guidance": {
+      "icon": "replay/panorama/images/items/brawl/celestial_guidance_psd.vtex_c/3d94b90abafd3c78084f0b47e2e4f73d010d1521901f4b081bf9b8c467e3ec29",
+      "name_english": "Celestial Blessing"
+    },
+    "upgrade_chain_lightning": {
+      "icon": "replay/panorama/images/items/weapon/tesla_bullets_psd.vtex_c/ebe05e7b01f146d86a895180c709cd3141562560187c925ff7e589d8daccebe0",
+      "name_english": "Tesla Bullets"
+    },
+    "upgrade_cheat_death": {
+      "icon": "replay/panorama/images/items/vitality/cheat_death_psd.vtex_c/49d70c1ff545554f6f0218debcb47a2d71c24c4742e1e978fd13df238701f71d",
+      "name_english": "Cheat Death"
+    },
+    "upgrade_chonky": {
+      "icon": "replay/panorama/images/items/vitality/fortitude_psd.vtex_c/79fa5a5e1751e34d49c56df438439972b71f8d415d5e9469cb206f26fc4db6ee",
+      "name_english": "Fortitude"
+    },
+    "upgrade_clip_size": {
+      "icon": "replay/panorama/images/items/weapon/basic_magazine_psd.vtex_c/6ca66abbd13cabd43e92d14e190123ab84f3b24a56d15208a27e056318959e91",
+      "name_english": "Extended Magazine"
+    },
+    "upgrade_cloak_of_opportunity": {
+      "icon": "replay/panorama/images/items/brawl/cloak_of_opportunity_psd.vtex_c/fabafd361bb5f7a11c91914ccca17a97a37690188be1bec68754cc7d4a226ea4",
+      "name_english": "Cloak of Opportunity"
+    },
+    "upgrade_cloaking_device_active": {
+      "icon": "replay/panorama/images/items/weapon/shadow_weave_psd.vtex_c/fc66db0ddf678afa04e8518e254cf8e378f26476ffd8a3a04a7b2c7b886a834a",
+      "name_english": "Shadow Weave"
+    },
+    "upgrade_close_quarter_combat": {
+      "icon": "replay/panorama/images/items/weapon/point_blank_psd.vtex_c/8b5b5e39b7ca1ec5d3845653bc15e86301ced11ea66e138024cbb2543bf9432a",
+      "name_english": "Point Blank"
+    },
+    "upgrade_close_range": {
+      "icon": "replay/panorama/images/items/weapon/close_quarters_psd.vtex_c/5d45794c231199eb433215aed6e58cef05524e34df2c6b682ef39f6706d1e4d8",
+      "name_english": "Close Quarters"
+    },
+    "upgrade_cold_front": {
+      "icon": "replay/panorama/images/items/spirit/cold_front_psd.vtex_c/1a37ba519d71fc1cb3c2d9d9dd2b3c33a6c8b9f08c42089b93ad727cc1eb633b",
+      "name_english": "Cold Front"
+    },
+    "upgrade_colossus": {
+      "icon": "replay/panorama/images/items/vitality/colossus_psd.vtex_c/6252ab64e0b76d1355a7951d5d90f922b72a86ed5f1e062488895175f0e28a2d",
+      "name_english": "Colossus"
+    },
+    "upgrade_containment": {
+      "icon": "replay/panorama/images/items/spirit/slowing_hex_psd.vtex_c/490d316fd147783b3ce2bd1f7aca0cf3a4b6e20d5dfae9e925845f7f9d74304b",
+      "name_english": "Slowing Hex"
+    },
+    "upgrade_cooldown_reduction": {
+      "icon": "replay/panorama/images/items/spirit/superior_cooldown_psd.vtex_c/66243665d986b65d332df6e660f1283f7b6292ce4bce36a4c14feee9c9a3ec6a",
+      "name_english": "Superior Cooldown"
+    },
+    "upgrade_counterspell": {
+      "icon": "replay/panorama/images/items/vitality/counterspell_psd.vtex_c/7f682d916dbda25154ed2f50334e4d6957dd898d1d6b5a1fe6be4e62992ab34e",
+      "name_english": "Counterspell"
+    },
+    "upgrade_crackshot": {
+      "icon": "replay/panorama/images/items/weapon/mystic_shot_psd.vtex_c/1dc5c1483b50d6c9f43e98b657a87bd74eb0a6c60c0414d02fa7235eb6fca0b9",
+      "name_english": "Mystic Shot"
+    },
+    "upgrade_critshot": {
+      "icon": "replay/panorama/images/items/weapon/lucky_shot_psd.vtex_c/b9b6c6ead51488dfe7fd67d0ee7d5650bd80fc770eaccddc55ec796dbec9c391",
+      "name_english": "Lucky Shot"
+    },
+    "upgrade_crushing_fists": {
+      "icon": "replay/panorama/images/items/weapon/crushing_fists_psd.vtex_c/729a3fce41701bd9fbd59cb74e8ff5a28de7c70a2fdcdabd9c1b93e11e59c750",
+      "name_english": "Crushing Fists"
+    },
+    "upgrade_damage_recycler": {
+      "icon": "replay/panorama/images/items/vitality/leech_psd.vtex_c/04425a4ac13e583a5883fb1568f78636ebfb58f609a0f607e9598dc40fc3f489",
+      "name_english": "Leech"
+    },
+    "upgrade_debuff_reducer": {
+      "icon": "replay/panorama/images/items/vitality/debuff_reducer_psd.vtex_c/d7a755d5b0236be056a93035518b7b117867761f10a7bccb4c6e128cddf0bf47",
+      "name_english": "Debuff Reducer"
+    },
+    "upgrade_deflecting_armor": {
+      "icon": "replay/panorama/images/items/vitality/plated_armor_psd.vtex_c/ad67f97744edd12cb97d746831995c6deda94d93ab32d6eba8350626ac961c6e",
+      "name_english": "Plated Armor"
+    },
+    "upgrade_discord": {
+      "icon": "replay/panorama/images/items/spirit/scourge_psd.vtex_c/ce0c4af7f702f75fddeacff5131a488ba0343ded24e0eda1bfbee14719dcda89",
+      "name_english": "Scourge"
+    },
+    "upgrade_divine_barrier": {
+      "icon": "replay/panorama/images/items/vitality/divine_barrier_psd.vtex_c/53f7cb102b7624722e1adb30e16798aeaa5b6e218e30b4bfdfe2a4c1f5e955ef",
+      "name_english": "Divine Barrier"
+    },
+    "upgrade_diviners_kevlar": {
+      "icon": "replay/panorama/images/items/vitality/diviners_kevlar_psd.vtex_c/b4d1d19d531f2477fcd9620e0ddf77a0e3f161ba15b8c9042140c4a627d4e4a4",
+      "name_english": "Diviner's Kevlar"
+    },
+    "upgrade_dps_aura": {
+      "icon": "replay/panorama/images/items/weapon/heroic_aura_psd.vtex_c/34b5b16d8b4f6734046b9787afed91fcf70d0ffc3a7ec7602065416bc676bfda",
+      "name_english": "Heroic Aura"
+    },
+    "upgrade_eldritch_shot": {
+      "icon": "replay/panorama/images/items/brawl/eldritch_shot_psd.vtex_c/3ed053cde6b024d0c1978c6d75286a40abec90021d7cc37cbcd712f42ea6f0d8",
+      "name_english": "Haunting Shot"
+    },
+    "upgrade_electric_slippers": {
+      "icon": "replay/panorama/images/items/brawl/electric_slippers_psd.vtex_c/430328116aeac6d9e86f68d913f4e4b3b9da64386f793dc1d957f0254ec5bed0",
+      "name_english": "Electric Slippers"
+    },
+    "upgrade_enchanted_holsters": {
+      "icon": "replay/panorama/images/items/weapon/spell_slinger_psd.vtex_c/d261e7e57218fd00b94ed0ce2a1eb14f0611741bb6c5a8950cebebd1990a29e2",
+      "name_english": "Spellslinger"
+    },
+    "upgrade_endurance": {
+      "icon": "replay/panorama/images/items/vitality/extra_regen_psd.vtex_c/5e5e4978b6014f858fd80c1e60a280e81eb9d3afdb01243797ba43c2238e44aa",
+      "name_english": "Extra Regen"
+    },
+    "upgrade_escalating_exposure": {
+      "icon": "replay/panorama/images/items/spirit/escalating_exposure_psd.vtex_c/387c42ac3e4d6b13c0cc579c77c7ef7d4ce7eee58ddacda73460400965341035",
+      "name_english": "Escalating Exposure"
+    },
+    "upgrade_eternal_gift": {
+      "icon": "replay/panorama/images/items/brawl/eternal_gift_psd.vtex_c/5aa06cfdd4bcb9726fda43778217b7d7c1e325d56abe20071734acb133511d5f",
+      "name_english": "Eternal Gift"
+    },
+    "upgrade_ethereal_bullets": {
+      "icon": "replay/panorama/images/items/spirit/mercurial_magnum_psd.vtex_c/ec96c3b103bd94fac63e641a0c8e0914f55976364cc406ef8f38d106387839d4",
+      "name_english": "Mercurial Magnum"
+    },
+    "upgrade_express_shot": {
+      "icon": "replay/panorama/images/items/weapon/express_shot_psd.vtex_c/7054654aeeb0df9ae35fea001cd081c88492203d99e6b4e3f72a58316603839a",
+      "name_english": "Express Shot"
+    },
+    "upgrade_extra_charge": {
+      "icon": "replay/panorama/images/items/spirit/extra_charge_psd.vtex_c/890c775b171c356116e53f57110946e507047ac6ac0ffd3aa3065639a796e799",
+      "name_english": "Extra Charge"
+    },
+    "upgrade_fervor": {
+      "icon": "replay/panorama/images/items/weapon/frenzy_psd.vtex_c/db09e2996c0289fd875afb1e2921a9984302e9cc8346c0e3f7842557eef2c69c",
+      "name_english": "Frenzy"
+    },
+    "upgrade_fleetfoot_boots": {
+      "icon": "replay/panorama/images/items/weapon/fleetfoot_psd.vtex_c/ea530f029484b305145093dc3ebcc9fb5a81ce5b669cb7beb71119e5ccf72687",
+      "name_english": "Fleetfoot"
+    },
+    "upgrade_focus_lens": {
+      "icon": "replay/panorama/images/items/spirit/focus_lens_psd.vtex_c/7c85a0407afd6d6eebbe0a4937be3a25b2698763a21820e7583a0a3711cb1e24",
+      "name_english": "Focus Lens"
+    },
+    "upgrade_fury_trance": {
+      "icon": "replay/panorama/images/items/vitality/fury_trance_psd.vtex_c/3cdf197597de932fb46a2313ba37068ba4b220e06e1267279161721a2a51bfaa",
+      "name_english": "Fury Trance"
+    },
+    "upgrade_glass_cannon": {
+      "icon": "replay/panorama/images/items/weapon/glass_cannon_psd.vtex_c/d5952e989b5ae9dbe7163772b64807e757f1689c8a8489414d9c95a3d8ff27ec",
+      "name_english": "Glass Cannon"
+    },
+    "upgrade_glitch": {
+      "icon": "replay/panorama/images/items/spirit/curse_psd.vtex_c/a27290b8135bcc4aa9b9dc5fc62556c4ca880b0932df582b8307205a7936c5e7",
+      "name_english": "Cursed Relic"
+    },
+    "upgrade_goose_egg": {
+      "icon": "replay/panorama/images/items/spirit/goose_egg_psd.vtex_c/7b14c2a3900f605b322790d142fbb5b35e62d1327a12fe730897a9aa4116c1cd",
+      "name_english": "Golden Goose Egg"
+    },
+    "upgrade_greater_withering_whip": {
+      "icon": "replay/panorama/images/items/spirit/disarming_hex_psd.vtex_c/85195355fa9d5c9119ddd47d1b951906aabc13ce8439a9bc59ab748541d0a174",
+      "name_english": "Disarming Hex"
+    },
+    "upgrade_grit": {
+      "icon": "replay/panorama/images/items/vitality/grit_psd.vtex_c/5581f6cd8fee600079e43132b4cba7513d21057f26e9c739381bbb5d6e196b28",
+      "name_english": "Grit"
+    },
+    "upgrade_guardian_ward": {
+      "icon": "replay/panorama/images/items/vitality/guardian_ward_psd.vtex_c/0a655307f85e8cff9ff3cf93ff4f364351e0a8fb80b7135108d943af87e835cb",
+      "name_english": "Guardian Ward"
+    },
+    "upgrade_haunting_scream": {
+      "icon": "replay/panorama/images/items/brawl/haunting_scream_psd.vtex_c/660fefc6327f0abd09b4c3e90db739ccdfe45bf29292efb51a6d81cf56dd7a77",
+      "name_english": "Haunting Scream"
+    },
+    "upgrade_headhunter": {
+      "icon": "replay/panorama/images/items/weapon/headhunter_psd.vtex_c/bde5cea978abed15db586cc7b3571d6170c6c46e30d56abceac82a119f9c787e",
+      "name_english": "Headhunter"
+    },
+    "upgrade_headshot_booster": {
+      "icon": "replay/panorama/images/items/weapon/headshot_booster_psd.vtex_c/b38959645aaab9936b397e3dd87f28432b0f910d53b9713d5b2d72f818c37234",
+      "name_english": "Headshot Booster"
+    },
+    "upgrade_headshot_booster2": {
+      "icon": "replay/panorama/images/items/weapon/weakening_headshot_psd.vtex_c/a43abceea8c5af1b7c4243c3869dd0cf7ec485714e988344d54d96cbc0c1e0e7",
+      "name_english": "Weakening Headshot"
+    },
+    "upgrade_healbane": {
+      "icon": "replay/panorama/images/items/vitality/healbane_psd.vtex_c/ba33f9c027667bc29412e675b6c3e2cae38d2fcb169e600c83703ae7c0725173",
+      "name_english": "Healbane"
+    },
+    "upgrade_healbuff": {
+      "icon": "replay/panorama/images/items/vitality/healing_tempo_psd.vtex_c/5ea73d5fa94b1ee7f03786f12d30df8e3eaa0aa625d3457d93a3dd4269d1c8cb",
+      "name_english": "Healing Tempo"
+    },
+    "upgrade_healing_booster": {
+      "icon": "replay/panorama/images/items/vitality/healing_booster_psd.vtex_c/abbbd58ccdb75c1d8ebf2b84a14f77fe982e9b62f09bafc2ec6a41f794ab7fae",
+      "name_english": "Healing Booster"
+    },
+    "upgrade_health": {
+      "icon": "replay/panorama/images/items/vitality/extra_health_psd.vtex_c/4576192244f818c844b4659998f512d337f1828b0786c7c99694e74ab82d7d71",
+      "name_english": "Extra Health"
+    },
+    "upgrade_health_nova": {
+      "icon": "replay/panorama/images/items/vitality/healing_nova_psd.vtex_c/ba4da7e593c7d97851d7615e570c2572adddc39e4572ffc9182a39e5db1cf851",
+      "name_english": "Healing Nova"
+    },
+    "upgrade_health_stealing_magic": {
+      "icon": "replay/panorama/images/items/vitality/spirit_lifesteal_psd.vtex_c/36d1ba80bc835cfea2e216899bbbca80b915f744033a3379cd175f1685dea45c",
+      "name_english": "Spirit Lifesteal"
+    },
+    "upgrade_health_stimpak": {
+      "icon": "replay/panorama/images/items/vitality/healing_rite_psd.vtex_c/df5fbafd2feb74263074fab0ef4c84b4101190082551e2faf0fc090c712ad130",
+      "name_english": "Healing Rite"
+    },
+    "upgrade_high_velocity_mag": {
+      "icon": "replay/panorama/images/items/weapon/high_velocity_rounds_psd.vtex_c/3ea9804766aaf579fe4bca805a7badbb20b154c7f48720a801a0d7c25c44c56e",
+      "name_english": "High-Velocity Rounds"
+    },
+    "upgrade_hollow_point_rounds": {
+      "icon": "replay/panorama/images/items/weapon/hollow_point_psd.vtex_c/6a50bb3d698e1a3579fefdde1c5c07ef795bf00776fab3e99a117beb330f7a21",
+      "name_english": "Hollow Point"
+    },
+    "upgrade_icarus_wings": {
+      "icon": "replay/panorama/images/items/brawl/icarus_wings_psd.vtex_c/9d4bb592916fd390cf49ec275a8614e929e2b6ddcfb50d28c0e3895b0f345b1a",
+      "name_english": "Seraphim Wings"
+    },
+    "upgrade_imbued_duration_extender": {
+      "icon": "replay/panorama/images/items/spirit/superior_duration_psd.vtex_c/991923bdc6801488bf2d98f46e9667dbd26c3157576a55ddd3cd609c0de85e6c",
+      "name_english": "Superior Duration"
+    },
+    "upgrade_improved_bullet_armor": {
+      "icon": "replay/panorama/images/items/vitality/bullet_resilience_psd.vtex_c/9849ca24a52e4f42216fabcdbaa3bf7fb138a964ab5c6b4b53694a3122097978",
+      "name_english": "Bullet Resilience"
+    },
+    "upgrade_improved_spirit": {
+      "icon": "replay/panorama/images/items/spirit/extra_spirit_psd.vtex_c/ea4ac031df4afde52fde0ac1d2abd6a41f19ac1264bacef398673ca294470eeb",
+      "name_english": "Extra Spirit"
+    },
+    "upgrade_improved_stamina": {
+      "icon": "replay/panorama/images/items/vitality/extra_stamina_psd.vtex_c/7b810d707216bda95381495289bf47a3bc38d1c913d622aa09cfc39369188b2b",
+      "name_english": "Extra Stamina"
+    },
+    "upgrade_infinite_rounds": {
+      "icon": "replay/panorama/images/items/brawl/infinite_rounds_psd.vtex_c/64218356e103c68250ddaceca31de6d2d87621c5ec286298127bbd863030a5dc",
+      "name_english": "Infinite Rounds"
+    },
+    "upgrade_infuser": {
+      "icon": "replay/panorama/images/items/vitality/infuser_psd.vtex_c/f9b52f67681182e8b36efc6cb8f59c51be281491a7689470ca398bcabf8c971f",
+      "name_english": "Infuser"
+    },
+    "upgrade_inhibitor": {
+      "icon": "replay/panorama/images/items/vitality/inhibitor_psd.vtex_c/b44bc21d18f1ae393f5b6df5adf166df03c161df50be8dca441119b45a27d104",
+      "name_english": "Inhibitor"
+    },
+    "upgrade_intensifying_clip": {
+      "icon": "replay/panorama/images/items/weapon/intensifying_magazine_psd.vtex_c/4d91d6790c5ae283e5de8d7d39de9f381c7e6fc8abc5a44a8508c01bc4dc673d",
+      "name_english": "Intensifying Magazine"
+    },
+    "upgrade_juggernaut": {
+      "icon": "replay/panorama/images/items/vitality/juggernaut_psd.vtex_c/a6a4d275788d0833aa29b82d337727b766e153b90e0157a9b1969ad732d19b10",
+      "name_english": "Juggernaut"
+    },
+    "upgrade_kinetic_sash": {
+      "icon": "replay/panorama/images/items/weapon/kinetic_dash_psd.vtex_c/d2d5cf43a6b4ef2eee57bf0a496d9d72f29d35deffda24d4308cb5a5539d6043",
+      "name_english": "Kinetic Dash"
+    },
+    "upgrade_lifestrike_gauntlets": {
+      "icon": "replay/panorama/images/items/vitality/melee_lifesteal_psd.vtex_c/4aa089066cbeec1f8d76f4c31585bfbe5e2157466a9e2358057651eaf7b98153",
+      "name_english": "Melee Lifesteal"
+    },
+    "upgrade_long_range": {
+      "icon": "replay/panorama/images/items/weapon/long_range_psd.vtex_c/424b5e4e2cc108077123e49d621e6cb6983a361481c1b8695744ca5c7d82b30f",
+      "name_english": "Long Range"
+    },
+    "upgrade_magic_burst": {
+      "icon": "replay/panorama/images/items/spirit/mystic_burst_psd.vtex_c/19b4dce517f783767bcb90f07a7cb658b01787771e5a11c534303e94e44a587e",
+      "name_english": "Mystic Burst"
+    },
+    "upgrade_magic_carpet": {
+      "icon": "replay/panorama/images/items/spirit/magic_carpet_psd.vtex_c/c6c8c8713ef8c4a62e7fd199eb38177728b56ce3130ef6fb59d9e11bbca7590a",
+      "name_english": "Magic Carpet"
+    },
+    "upgrade_magic_reach": {
+      "icon": "replay/panorama/images/items/spirit/mystic_reach_psd.vtex_c/6e57f66bbb54eefd4f94ae46af3b89f7ffcd7659d9d036949824b4e375dd0f63",
+      "name_english": "Mystic Expansion"
+    },
+    "upgrade_magic_shield": {
+      "icon": "replay/panorama/images/items/vitality/enchanters_emblem_psd.vtex_c/b7a513b7fcfb61795be3bca5952066c051a46614dfc8fb96f5f361a5ac1e1087",
+      "name_english": "Enchanter's Emblem"
+    },
+    "upgrade_magic_shock": {
+      "icon": "replay/panorama/images/items/spirit/tankbuster_psd.vtex_c/22303f793105db8b9e0562f14a459e2713de950559b43565201571f723292e54",
+      "name_english": "Tankbuster"
+    },
+    "upgrade_magic_slow": {
+      "icon": "replay/panorama/images/items/spirit/mystic_slow_psd.vtex_c/97e35ef2515251ad24fb244e91cf6ccf1fa0990624bf042be960ee85927c0417",
+      "name_english": "Mystic Slow"
+    },
+    "upgrade_magic_storm": {
+      "icon": "replay/panorama/images/items/spirit/surge_of_power_psd.vtex_c/b934f4451422bb560fdd8240dd40784099cd8e2e94fd768fe63ab79599f98d2d",
+      "name_english": "Surge of Power"
+    },
+    "upgrade_magic_tempo": {
+      "icon": "replay/panorama/images/items/spirit/improved_cooldown_psd.vtex_c/819a2f08a43bf91faecb25d9dacae180971b4ac45e81134b461462bf9633ac92",
+      "name_english": "Compress Cooldown"
+    },
+    "upgrade_magic_vulnerability": {
+      "icon": "replay/panorama/images/items/spirit/mystic_vulnerability_psd.vtex_c/0839ba3ba1a231239bcfe8e40762c7017866934fb811deb9b1ad29ce3004fbf4",
+      "name_english": "Mystic Vulnerability"
+    },
+    "upgrade_medic_bullets": {
+      "icon": "replay/panorama/images/items/weapon/restorative_shot_psd.vtex_c/eb2c386571fafbb23ecd32a7ead54c33f089c40b742422b603b72a475895704a",
+      "name_english": "Restorative Shot"
+    },
+    "upgrade_melee_charge": {
+      "icon": "replay/panorama/images/items/weapon/melee_charge_psd.vtex_c/3adb51329eb0891e3956b1ea51fa781f341d2ef71cbf4bac5484d852a3ef5627",
+      "name_english": "Melee Charge"
+    },
+    "upgrade_melee_rebuttal": {
+      "icon": "replay/panorama/images/items/vitality/rebuttal_psd.vtex_c/d9b8a475dcb296bcf070f359cebe9bec0d6a9bb8bbfa0bca00576f5ad9f64568",
+      "name_english": "Rebuttal"
+    },
+    "upgrade_metal_skin": {
+      "icon": "replay/panorama/images/items/vitality/metal_skin_psd.vtex_c/30f6bc3a45c4e0b2c68238fe2695c5ed851234e216ad400f76b560b87c1874dd",
+      "name_english": "Metal Skin"
+    },
+    "upgrade_mystic_regeneration": {
+      "icon": "replay/panorama/images/items/spirit/mystic_regen_psd.vtex_c/70ab407dbf9050d63963b021ed87304bad71cc3cc07afc36d812f0800e7680ce",
+      "name_english": "Mystic Regeneration"
+    },
+    "upgrade_mystic_reverb": {
+      "icon": "replay/panorama/images/items/spirit/mystic_reverb_psd.vtex_c/7f00d5630087c14ef4691275d3d6fe7b00ad9fedfd5a86c19c1c9d575079339e",
+      "name_english": "Mystic Reverb"
+    },
+    "upgrade_mystical_piano": {
+      "icon": "replay/panorama/images/items/brawl/mystical_piano_psd.vtex_c/7173227cf7d67b1cc1f96320f596a091091f8367413bfda486b8f08b9ffc6093",
+      "name_english": "Mystical Piano"
+    },
+    "upgrade_non_player_bonus": {
+      "icon": "replay/panorama/images/items/weapon/monster_rounds_psd.vtex_c/32d924c9b819c05d3050e885ae3d6acf88c652adb20fd5ef9856362657f1c67c",
+      "name_english": "Monster Rounds"
+    },
+    "upgrade_non_player_bonus_sacrifice": {
+      "icon": "replay/panorama/images/items/weapon/cultist_sacrifice_psd.vtex_c/c7dd52753d1dba4697bb8f356d51df89bb9fdadaffa7479f843e7df76ab27b54",
+      "name_english": "Cultist Sacrifice"
+    },
+    "upgrade_nullification_aura": {
+      "icon": "replay/panorama/images/items/brawl/nullification_aura_psd.vtex_c/01a2d4a0f08c66ebf89c35635697b20cfe1fe5e48825fbe619c84c4317e1275b",
+      "name_english": "Nullification Burst"
+    },
+    "upgrade_omnicharge_pendant": {
+      "icon": "replay/panorama/images/items/brawl/omnicharge_pendant_psd.vtex_c/59482493b308226cf48d43e98dcf98d71acf4f66c627b656f7a26e110191c726",
+      "name_english": "Omnicharge Signet"
+    },
+    "upgrade_patrons_blessing": {
+      "icon": "replay/panorama/images/items/brawl/patrons_blessing_psd.vtex_c/a1f520a4ef2b5cd5059568f8a373a29fc3d7a2832c81cce02d5d58255f070dd9",
+      "name_english": "Mystic Conduit"
+    },
+    "upgrade_phantom_strike": {
+      "icon": "replay/panorama/images/items/vitality/phantom_strike_psd.vtex_c/50de971794e60a8f87dc29a6419ece86dff45c8e110da42f29c8d2a9f142920a",
+      "name_english": "Phantom Strike"
+    },
+    "upgrade_prism_blast": {
+      "icon": "replay/panorama/images/items/brawl/prism_blast_psd.vtex_c/02e8ca795e3d96b47ad580cade5d9a83c63b38e92040d2fc24a7a99b3e8c5e28",
+      "name_english": "Prism Blast"
+    },
+    "upgrade_pristine_emblem": {
+      "icon": "replay/panorama/images/items/weapon/opening_rounds_psd.vtex_c/ba0657164783fdd2535c0f74319d4bbb59be77ebe7cd570941e636ae32b6f61c",
+      "name_english": "Opening Rounds"
+    },
+    "upgrade_proc_silence": {
+      "icon": "replay/panorama/images/items/weapon/silencer_psd.vtex_c/5620d29cc16b38c7f0d88bb1999b53715c6e15e5b70354867dde5d12449bd6b8",
+      "name_english": "Silencer"
+    },
+    "upgrade_quick_silver": {
+      "icon": "replay/panorama/images/items/spirit/quicksilver_reload_psd.vtex_c/b8e546a6bfdd40907a570f73993a83947d4d5edd050b3064d52e02cdb8302b92",
+      "name_english": "Quicksilver Reload"
+    },
+    "upgrade_rapid_recharge": {
+      "icon": "replay/panorama/images/items/spirit/rapid_recharge_psd.vtex_c/68a5c584dab1c3ac1b76edebe6e096b5e6ad254423e4610af93713cd1b9c45dc",
+      "name_english": "Rapid Recharge"
+    },
+    "upgrade_rapid_rounds": {
+      "icon": "replay/panorama/images/items/weapon/rapid_rounds_psd.vtex_c/86f1090318c8d7a4c0d311d88c2e955ac89eca76c678dd8d04181e292cb19c61",
+      "name_english": "Rapid Rounds"
+    },
+    "upgrade_rechargingbullets": {
+      "icon": "replay/panorama/images/items/weapon/recharging_rounds_psd.vtex_c/8d778a0c81da62f61b45e691a7dc9235a737b9fd424f18efad3963ed4aa9e3f1",
+      "name_english": "Recharging Rush"
+    },
+    "upgrade_reduce_debuff_duration": {
+      "icon": "replay/panorama/images/items/vitality/debuff_remover_psd.vtex_c/dc48d3d4a2dcc6ed4adc3a8b2099908a26ba02bf70348f2ee01d36e682898d05",
+      "name_english": "Dispel Magic"
+    },
+    "upgrade_regenerating_bullet_shield": {
+      "icon": "replay/panorama/images/items/vitality/battle_vest_psd.vtex_c/d742d8c2d39525055a26455c945fd25d614faca39ad914a431886cc33ba2d255",
+      "name_english": "Battle Vest"
+    },
+    "upgrade_reinforcing_casings": {
+      "icon": "replay/panorama/images/items/weapon/escalating_resilience_psd.vtex_c/d357be87e799633f24b60b6ff3e966207426835629313dae9e4c31caa9fb0c10",
+      "name_english": "Escalating Resilience"
+    },
+    "upgrade_rescue_beam": {
+      "icon": "replay/panorama/images/items/vitality/rescue_beam_psd.vtex_c/845259e2b06d7ae3e5d265f195fcbf5c0a9692dee605c8daeda178629a633b00",
+      "name_english": "Rescue Beam"
+    },
+    "upgrade_resonant_healing": {
+      "icon": "replay/panorama/images/items/spirit/radiant_regeneration_psd.vtex_c/0d254412394f8b4878f26c0d29cbf0bffa9c73b338014bffdb2df68aef2f92c1",
+      "name_english": "Radiant Regeneration"
+    },
+    "upgrade_restorative_locket": {
+      "icon": "replay/panorama/images/items/vitality/restorative_locket_psd.vtex_c/27b8ada98741f3359aa66b144470760e3058064e3eb810068fc86dd769ca1ea6",
+      "name_english": "Restorative Locket"
+    },
+    "upgrade_return_fire": {
+      "icon": "replay/panorama/images/items/vitality/return_fire_psd.vtex_c/b1cbd6f3d28484fc34aea308a8e82f33fe1f61b5a472a36eaf59c03d7159db0e",
+      "name_english": "Return Fire"
+    },
+    "upgrade_ricochet": {
+      "icon": "replay/panorama/images/items/weapon/ricochet_psd.vtex_c/feb0abda136b6d8d93af906d1ab472fa077b5ab3606923e1f53b3a561d6e94cc",
+      "name_english": "Ricochet"
+    },
+    "upgrade_rocket_booster": {
+      "icon": "replay/panorama/images/items/vitality/majestic_leap_psd.vtex_c/440f8c7df2b2b787af9f7225a4c8edf515fcf6722ecb16adbf323e24baad928b",
+      "name_english": "Majestic Leap"
+    },
+    "upgrade_runed_gauntlets": {
+      "icon": "replay/panorama/images/items/brawl/runed_gauntlets_psd.vtex_c/2c43f28dd97455e84ddeb70ee436a4683da802f6fc40952a8a3b42f914eef28a",
+      "name_english": "Runed Gauntlets"
+    },
+    "upgrade_rupture": {
+      "icon": "replay/panorama/images/items/spirit/decay_psd.vtex_c/fc9c7cd12e6ff2ffc3ccb2016187b3f4578a33c44b495b72b57b84df6bbb08ac",
+      "name_english": "Decay"
+    },
+    "upgrade_self_bubble": {
+      "icon": "replay/panorama/images/items/spirit/ethereal_shift_psd.vtex_c/47ff31523203756887f33e91a2ca2567a3193b5620a7edfc59fd4e867423511e",
+      "name_english": "Ethereal Shift"
+    },
+    "upgrade_shadow_step": {
+      "icon": "replay/panorama/images/items/brawl/shadow_step_psd.vtex_c/726233beb11769027f159b495fbaaac7b6083325f246b800cc8d3a2f0dd91965",
+      "name_english": "Shadow Step"
+    },
+    "upgrade_shadow_strike": {
+      "icon": "replay/panorama/images/items/brawl/shadow_strike_psd.vtex_c/e939346466e9c8dfd687bb015d9d932097376b4d965713874e6964301778c724",
+      "name_english": "Shadow Strike"
+    },
+    "upgrade_sharpshooter": {
+      "icon": "replay/panorama/images/items/weapon/sharp_shooter_psd.vtex_c/5ff7d1397aa544cbc7325c7ea2cfd037c286d87283ad2c209d7595d000b6c2fc",
+      "name_english": "Sharpshooter"
+    },
+    "upgrade_shivas_bracelet": {
+      "icon": "replay/panorama/images/items/brawl/frostbite_psd.vtex_c/6f6f0d00d2d831cc6177af6f1cdd249112ca7e090d5e7a5fbfe8a08fe0691dc5",
+      "name_english": "Frostbite Charm"
+    },
+    "upgrade_shrink_ray": {
+      "icon": "replay/panorama/images/items/brawl/shrink_ray_psd.vtex_c/f3ef0ba3d2e7068f8e4475db3503adbf2df6f0e0e75f2744797bc6408421aa1c",
+      "name_english": "Shrink Ray"
+    },
+    "upgrade_silencer": {
+      "icon": "replay/panorama/images/items/weapon/silencer_psd.vtex_c/5620d29cc16b38c7f0d88bb1999b53715c6e15e5b70354867dde5d12449bd6b8",
+      "name_english": "Silencer"
+    },
+    "upgrade_siphon_bullets": {
+      "icon": "replay/panorama/images/items/vitality/siphon_bullets_psd.vtex_c/27c449b2b594dd34fd07214af22d219eefd265980e50ed058f350a577bf76b45",
+      "name_english": "Siphon Bullets"
+    },
+    "upgrade_slowing_bullets": {
+      "icon": "replay/panorama/images/items/weapon/slowing_bullets_psd.vtex_c/5ea234dcf6dfae0d7a51d3cd2abc65bbe625f248aa99e1e3e4267150b388f346",
+      "name_english": "Slowing Bullets"
+    },
+    "upgrade_soaring_spirit": {
+      "icon": "replay/panorama/images/items/spirit/improved_spirit_psd.vtex_c/c8441ab764f5c886ee1d500346411f61bf07339aad58ccb9cc6c02a9d80cf4c9",
+      "name_english": "Improved Spirit"
+    },
+    "upgrade_spellbreaker": {
+      "icon": "replay/panorama/images/items/vitality/spellbreaker_psd.vtex_c/9eb1fd75ebc1b9a28f07f335e25b2c2aafd6783e6e11cb429c9859e7abbe99e1",
+      "name_english": "Spellbreaker"
+    },
+    "upgrade_spellslinger_headshots": {
+      "icon": "replay/panorama/images/items/weapon/spellslinger_headshots_psd.vtex_c/4cf06284f53d3a3c83a3627daa897eb457aed12e6e26dd6436f2d931c49a9b79",
+      "name_english": "Spirit Rend"
+    },
+    "upgrade_spirit_bubble": {
+      "icon": "replay/panorama/images/items/vitality/spirit_shielding_psd.vtex_c/790f4f41a29b08c42136d6df340e0fd7200fc58729561eb1f7c5b5fc3dc827ca",
+      "name_english": "Spirit Shielding"
+    },
+    "upgrade_spirit_burn": {
+      "icon": "replay/panorama/images/items/spirit/spirit_burn_psd.vtex_c/69eee38cd1b45732b4fc031665fd8a556d6d35d1eaa19688e2b304f053daa8ed",
+      "name_english": "Spirit Burn"
+    },
+    "upgrade_spirit_sap": {
+      "icon": "replay/panorama/images/items/spirit/spirit_sap_psd.vtex_c/23a981fab370a523401d9f8a5600914f95ea7419051ec01105679819a1c75611",
+      "name_english": "Spirit Sap"
+    },
+    "upgrade_spirit_snatch": {
+      "icon": "replay/panorama/images/items/spirit/spirit_snatch_psd.vtex_c/3b373c4eaa59a7196a6f6518a85e6e7acafbf5f700e890f6f1b16a4775eb625b",
+      "name_english": "Spirit Snatch"
+    },
+    "upgrade_split_shot": {
+      "icon": "replay/panorama/images/items/weapon/split_shot_psd.vtex_c/e180ca38ee94b3d13a8b1f7d96b6420272bd4146dac765f884b9c7b177ed1df6",
+      "name_english": "Split Shot"
+    },
+    "upgrade_sprint_booster": {
+      "icon": "replay/panorama/images/items/vitality/sprint_boots_psd.vtex_c/00859cb0cd1ceb84b2213a32909608ba8049148ca89dcde118911276c854d7ff",
+      "name_english": "Sprint Boots"
+    },
+    "upgrade_superior_stamina": {
+      "icon": "replay/panorama/images/items/vitality/stamina_mastery_psd.vtex_c/cf9b5485285df96073b7f9e9272a145eef049348e098d8a7830e5ed4ce50e69a",
+      "name_english": "Stamina Mastery"
+    },
+    "upgrade_suppressor": {
+      "icon": "replay/panorama/images/items/spirit/suppressor_psd.vtex_c/b9dcaa1839d979c0fbce62bb1591a41cd05dc3736e65715ac8a2f9a39acd9042",
+      "name_english": "Suppressor"
+    },
+    "upgrade_surging_power": {
+      "icon": "replay/panorama/images/items/vitality/vampiric_burst_psd.vtex_c/0fa6b4ac66a34423f503ae8b419e9b053b5ea47a80529d0a63a9c7ed29540f77",
+      "name_english": "Vampiric Burst"
+    },
+    "upgrade_target_stun": {
+      "icon": "replay/panorama/images/items/spirit/knockdown_psd.vtex_c/4c25b437de0c12ecb785bd88eb63e4a1c0e44226bc687b0840a42409a0cb8c4f",
+      "name_english": "Knockdown"
+    },
+    "upgrade_targeted_silence": {
+      "icon": "replay/panorama/images/items/spirit/silence_glyph_psd.vtex_c/84e6b81e6879d9784440371f704ea543ca08214a87798b2d2de06ef3827d5a14",
+      "name_english": "Silence Wave"
+    },
+    "upgrade_tech_armor": {
+      "icon": "replay/panorama/images/items/vitality/spirit_resilience_psd.vtex_c/df69641cf2f28a76b501596d8a949b8e37fd7dfc4b6d11c581c0bcfc7d58873c",
+      "name_english": "Spirit Armor"
+    },
+    "upgrade_tech_damage_pulse": {
+      "icon": "replay/panorama/images/items/spirit/torment_pulse_psd.vtex_c/a772bdade27dcf35d42581354637553febad56daabbc13cc1eba18c12e6ee8cf",
+      "name_english": "Torment Pulse"
+    },
+    "upgrade_tech_defense_shredders": {
+      "icon": "replay/panorama/images/items/weapon/spirit_shredder_bullets_psd.vtex_c/700a6bdbe2c4cc5a60e68a20ef221446e792c57f461aac18663925bad558821e",
+      "name_english": "Spirit Shredder"
+    },
+    "upgrade_tech_overflow": {
+      "icon": "replay/panorama/images/items/weapon/spiritual_overflow_psd.vtex_c/c501dda91bc3df86065726d8698ad39baab4e4ee851b25359774452521ce4fb3",
+      "name_english": "Spiritual Overflow"
+    },
+    "upgrade_tech_purge": {
+      "icon": "replay/panorama/images/items/vitality/spirit_resilience_psd.vtex_c/df69641cf2f28a76b501596d8a949b8e37fd7dfc4b6d11c581c0bcfc7d58873c",
+      "name_english": "Spirit Resilience"
+    },
+    "upgrade_tech_range": {
+      "icon": "replay/panorama/images/items/spirit/greater_expansion_psd.vtex_c/890a82323ab4847ccfc957390bff750654263e1585621d9e870817cc213ce5f7",
+      "name_english": "Greater Expansion"
+    },
+    "upgrade_thermal_detonator": {
+      "icon": "replay/panorama/images/items/weapon/alchemical_fire_psd.vtex_c/5262437691680142f9157a1e3662d0749bd529803ba3a0e040a4db4b330f30f4",
+      "name_english": "Alchemical Fire"
+    },
+    "upgrade_timeless_emblem": {
+      "icon": "replay/panorama/images/items/brawl/timeless_emblem_psd.vtex_c/b774e4120cb47d113b9ddd9345d357af8aa7a3e11f3b8e0be2897562370cdcf7",
+      "name_english": "Timeless Emblem"
+    },
+    "upgrade_titan_round": {
+      "icon": "replay/panorama/images/items/weapon/titanic_magazine_psd.vtex_c/aefa4ba70decb73aafcd2449eea3aafbc0ee6c43f712598495e091ce51ef98fa",
+      "name_english": "Titanic Magazine"
+    },
+    "upgrade_toxic_bullets": {
+      "icon": "replay/panorama/images/items/weapon/toxic_bullets_psd.vtex_c/dc08e33c1225a3e52c5af50044423d00b493bda64ec4be811f73c6c7fe269da8",
+      "name_english": "Toxic Bullets"
+    },
+    "upgrade_transcendent_cooldown": {
+      "icon": "replay/panorama/images/items/spirit/transcendent_cooldown_psd.vtex_c/875f7d9604da0ee84dc82359cafaee313fd9a6d87b89cd6a6cb584a357db3db1",
+      "name_english": "Transcendent Cooldown"
+    },
+    "upgrade_trophy_collector": {
+      "icon": "replay/panorama/images/items/vitality/trophy_collector_psd.vtex_c/1282022c9970af17300aa3063644c2feb742883872503eaf65bf93113cecd7d5",
+      "name_english": "Trophy Collector"
+    },
+    "upgrade_ultimate_burst": {
+      "icon": "replay/panorama/images/items/spirit/lightning_scroll_psd.vtex_c/74987f4ad752d949ffe7de6796694f051b9aeded8bd6b114e81c64b57cf57ff3",
+      "name_english": "Lightning Scroll"
+    },
+    "upgrade_unstable_concoction": {
+      "icon": "replay/panorama/images/items/brawl/unstable_concoction_psd.vtex_c/f1b89582f17dd8fe70a5eb76df9bd1dfc06eb8a4a28c80239d72d4962a6d71c2",
+      "name_english": "Unstable Concoction"
+    },
+    "upgrade_unstoppable": {
+      "icon": "replay/panorama/images/items/vitality/unstoppable_psd.vtex_c/45a3cb6e839ebca27f600d7a94f2e4d2428953b6a1febadecc18f032c9190bfc",
+      "name_english": "Unstoppable"
+    },
+    "upgrade_vampire": {
+      "icon": "replay/panorama/images/items/vitality/bullet_lifesteal_psd.vtex_c/2aa745afa4f93f57bac2f6198dea6d86cff6906816107a5c97b4a140d5a92a14",
+      "name_english": "Bullet Lifesteal"
+    },
+    "upgrade_veil_walker": {
+      "icon": "replay/panorama/images/items/vitality/veil_walker_psd.vtex_c/5bb983ada07962c5744fb113771c4ef436eb1ab0a2ba4b42702f90326ad4248c",
+      "name_english": "Veil Walker"
+    },
+    "upgrade_vex_barrier": {
+      "icon": "replay/panorama/images/items/vitality/reactive_barrier_psd.vtex_c/0377732fe9aa0e00f32b11fe55724857830e206e4d156b4b0d0f2fa28d6647ae",
+      "name_english": "Reactive Barrier"
+    },
+    "upgrade_warp_stone": {
+      "icon": "replay/panorama/images/items/vitality/warp_stone_psd.vtex_c/3afb5c17eb0a74fb91e7095ca2d9bafe5b8e8ed281b2a56a0ba3775fba52dfda",
+      "name_english": "Warp Stone"
+    },
+    "upgrade_weapon_backstabber": {
+      "icon": "replay/panorama/images/items/weapon/backstabber_psd.vtex_c/157ba782b1a42da17591ab54f53bb647bb25ce31b8e6fb07f9d8d7876f9cf615",
+      "name_english": "Stalker"
+    },
+    "upgrade_weapon_shielding": {
+      "icon": "replay/panorama/images/items/vitality/weapon_shielding_psd.vtex_c/7fd149042508539e8719c5fb226bbc65f5f548f72d73b12581c232528a75b252",
+      "name_english": "Weapon Shielding"
+    },
+    "upgrade_weighted_shots": {
+      "icon": "replay/panorama/images/items/weapon/weighted_shots_psd.vtex_c/9012f3f08b2c1839a4c842fa7a06b075259ba7200c01c4706068b75664ebad7c",
+      "name_english": "Weighted Shots"
+    },
+    "upgrade_withering_whip": {
+      "icon": "replay/panorama/images/items/spirit/rusted_barrel_psd.vtex_c/b83a1e9c88fd7f659b54e84231b980db75a07350c5eae1e53497a1acf21a265b",
+      "name_english": "Rusted Barrel"
+    }
+  },
+  "signature_abilities": {
+    "0": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "1": [
+      {
+        "definition": "ability_incendiary_projectile",
+        "name_english": "Napalm",
+        "icon": "replay/panorama/images/hud/abilities/inferno_molotov_psd.vtex_c/e319786f15622c1219689f146e3d7c7141a8264448ce803a74e6c9dd152333e7",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_flame_dash",
+        "name_english": "Flame Dash",
+        "icon": "replay/panorama/images/hud/abilities/inferno_dash_psd.vtex_c/4e1440cdb3e141a5a74f7bd74a15350546324db6d5163da4ed20efe13199d880",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_afterburn",
+        "name_english": "Afterburn",
+        "icon": "replay/panorama/images/hud/abilities/inferno_deflect_psd.vtex_c/8cb78a5223d9f4407397db213acc3a75e8ad694a8bb376968e65480408ce97ac",
+        "has_cooldown": false
+      },
+      {
+        "definition": "ability_fire_bomb",
+        "name_english": "Concussive Combustion",
+        "icon": "replay/panorama/images/hud/abilities/inferno_bomb_psd.vtex_c/f2920dfc5e6e0f25d52820754cbb2794fb62de25c8adcc9fee4d8a966363600f",
+        "has_cooldown": true
+      }
+    ],
+    "2": [
+      {
+        "definition": "citadel_ability_lightning_ball",
+        "name_english": "Lightning Ball",
+        "icon": "replay/panorama/images/hud/abilities/giga_ball_psd.vtex_c/248d741b6ebe6a213a304afef35bbfda5a0c92f6332f4da40a135171923030ec",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_static_charge",
+        "name_english": "Static Charge",
+        "icon": "replay/panorama/images/hud/abilities/giga_static_psd.vtex_c/2d17aad43a80deb6e4324eecb4b106d8a65c1725cee13120a2426eefe9fc4be7",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_power_surge",
+        "name_english": "Power Surge",
+        "icon": "replay/panorama/images/hud/abilities/giga_chain_psd.vtex_c/c6c656baab0f37b7ec63cc0cb87204b8cdf737752b886842b1d6173244df19af",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_storm_cloud",
+        "name_english": "Storm Cloud",
+        "icon": "replay/panorama/images/hud/abilities/giga_storm_psd.vtex_c/c443b4734dad9cc20ac18b70d23ee2221fd32a0c76e610c711995e79d821640f",
+        "has_cooldown": true
+      }
+    ],
+    "3": [
+      {
+        "definition": "citadel_ability_hornet_chain",
+        "name_english": "Stake",
+        "icon": "replay/panorama/images/hud/abilities/hornet/vindicta_stake_psd.vtex_c/380ad428f026ee174a785ee63725d963bb43d35a948c14124da1a6b3426416fc",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_hornet_leap",
+        "name_english": "Flight",
+        "icon": "replay/panorama/images/hud/abilities/hornet/vindicta_flight_psd.vtex_c/959ef8e35364d0004ef4e4d0bde4715a78d61c68394596dd683e53e78c32a201",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_hornet_sting",
+        "name_english": "Crow Familiar",
+        "icon": "replay/panorama/images/hud/abilities/hornet/hornet_crow_psd.vtex_c/18bfbd7d0fb525e9b0437eb2e47ac262f226e1aa18e5ec53e258c5cd8aa0e7eb",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_hornet_snipe",
+        "name_english": "Assassinate",
+        "icon": "replay/panorama/images/hud/abilities/hornet/hornet_assassinate_psd.vtex_c/4cd46698185c462a27571d2eddb766ac0ac0151f4bef7b955c24dbb776900d31",
+        "has_cooldown": true
+      }
+    ],
+    "4": [
+      {
+        "definition": "ability_blood_bomb",
+        "name_english": "Essence Bomb",
+        "icon": "replay/panorama/images/hud/abilities/spectre/blood_bomb_psd.vtex_c/a0aadb49b6abe749727b390198354d1e1380219ce86e85e4a69c3183ae5ac217",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_life_drain",
+        "name_english": "Life Drain",
+        "icon": "replay/panorama/images/hud/abilities/spectre/life_drain_psd.vtex_c/cecb88f23a2076a4eff0e400b06bff4113aead2599369f83345f8d843491d035",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_blood_shards",
+        "name_english": "Malice",
+        "icon": "replay/panorama/images/hud/abilities/spectre/geist_dagger_psd.vtex_c/364827036ea7845882e635d5d53f9fa23583d4d3f8f1e830e3ce5985bba7fd64",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_health_swap",
+        "name_english": "Soul Exchange",
+        "icon": "replay/panorama/images/hud/abilities/spectre/blood_exchange_psd.vtex_c/966caf2cc40e831cbc91984fb03cc587f6e786cbdb809f2f6db4892bbca7b1bd",
+        "has_cooldown": true
+      }
+    ],
+    "6": [
+      {
+        "definition": "citadel_ability_bull_heal",
+        "name_english": "Siphon Life",
+        "icon": "replay/panorama/images/hud/abilities/bull_drain_psd.vtex_c/b4fba8c18c8ce4ee0a6a5f143ff6c9f58ef13857ffd63f6270e921446c7f4e00",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_bull_charge",
+        "name_english": "Shoulder Charge",
+        "icon": "replay/panorama/images/hud/abilities/bull_charge_psd.vtex_c/fe71d689c4eac3e7b48b6dcab192e3da2e44a4e3f9af06e8f93c5fda16ccb997",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_passive_beefy",
+        "name_english": "Infernal Resilience",
+        "icon": "replay/panorama/images/hud/abilities/bull_beef_psd.vtex_c/b0c96a89c1abafe35144394c8e7128f1de8938bcb78beed5a12454084ec92bca",
+        "has_cooldown": false
+      },
+      {
+        "definition": "citadel_ability_bull_leap",
+        "name_english": "Seismic Impact",
+        "icon": "replay/panorama/images/hud/abilities/bull_jump_psd.vtex_c/52f288987803989b81420d8506ff84310f69856dd86893e577168a4155e9ade0",
+        "has_cooldown": true
+      }
+    ],
+    "7": [
+      {
+        "definition": "citadel_ability_card_toss",
+        "name_english": "Card Trick",
+        "icon": "replay/panorama/images/hud/abilities/wraith_card_trick_psd.vtex_c/af1a8e29347024c9e84004ae4f0a10af4586c3cec3f5bb362081cad9be9c6ea7",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_projectmind",
+        "name_english": "Project Mind",
+        "icon": "replay/panorama/images/hud/abilities/wraith_teleport_psd.vtex_c/66d327193c1ca749ad7ac721ae224d512f5ba7c8f77677bce2da6b8dbd2fe9d7",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_wraith_rapidfire",
+        "name_english": "Full Auto",
+        "icon": "replay/panorama/images/hud/abilities/wraith_aura_psd.vtex_c/9646d14f1a8c095b1fa9dc8da7eef0b69dc6041234ed268a6d204780e6d7d84a",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_psychic_lift",
+        "name_english": "Telekinesis",
+        "icon": "replay/panorama/images/hud/abilities/wraith_lift_psd.vtex_c/03e5bd019853b30959b4359f4f24340d5dd255db23c7d441e5c54ea2bf996ebb",
+        "has_cooldown": true
+      }
+    ],
+    "8": [
+      {
+        "definition": "citadel_ability_shieldedsentry",
+        "name_english": "Mini Turret",
+        "icon": "replay/panorama/images/hud/abilities/engineer_turret_psd.vtex_c/9a54aaffe5303e6901065d5278a975d87f225d8437c6ae5f47ea65d21a0af759",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_mobile_resupply",
+        "name_english": "Medicinal Specter",
+        "icon": "replay/panorama/images/hud/abilities/engineer_resupply_psd.vtex_c/0084b305d4a976f171008797eddd8c40ec066ff0ddaccb224c2167f30b583d5f",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_fissure_wall",
+        "name_english": "Spectral Wall",
+        "icon": "replay/panorama/images/hud/abilities/engineer_fissure_2_psd.vtex_c/7c13fc63bc5cf36b3cc60a2204215642544d22b3dbf19601860b6163d2902e01",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_rocket_barrage",
+        "name_english": "Heavy Barrage",
+        "icon": "replay/panorama/images/hud/abilities/engineer_rockets_psd.vtex_c/571162ebc310d76d358b01379a46f031d74fde56b2fe1ec9139be094564dbac4",
+        "has_cooldown": true
+      }
+    ],
+    "10": [
+      {
+        "definition": "citadel_ability_chrono_pulse_grenade",
+        "name_english": "Pulse Grenade",
+        "icon": "replay/panorama/images/hud/abilities/chrono/chrono_time_bomb_psd.vtex_c/2643da00e7c542c75d9d5768c5a13b9b5523b8d940f892353fa8d58d0c769e05",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_chrono_time_wall",
+        "name_english": "Time Wall",
+        "icon": "replay/panorama/images/hud/abilities/chrono/chrono_time_wall_psd.vtex_c/66283d809804d5664c4aa712be73dbb867730d519491bcefb5c41de4b6034c91",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_chrono_kinetic_carbine",
+        "name_english": "Kinetic Carbine",
+        "icon": "replay/panorama/images/hud/abilities/duo/duo_attack_psd.vtex_c/5293f36269c5d321dc878988fcb7779f700946d32bf59400a7c31cacc39badef",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_chrono_swap",
+        "name_english": "Paradoxical Swap",
+        "icon": "replay/panorama/images/hud/abilities/chrono/chrono_swap_psd.vtex_c/5465aa6af6b7b1669c5b5fa828385c84a7b7c41bc1ca75ed70d65caea4976c62",
+        "has_cooldown": true
+      }
+    ],
+    "11": [
+      {
+        "definition": "citadel_ability_stomp",
+        "name_english": "Kinetic Pulse",
+        "icon": "replay/panorama/images/hud/abilities/sumo/sumo_stomp_psd.vtex_c/2e242dd3fa809e7639af5a9a61e81b7cd613248de34e4fd7df7c52628e1a9e6b",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_void_sphere",
+        "name_english": "Quantum Entanglement",
+        "icon": "replay/panorama/images/hud/abilities/sumo/sumo_quantum_psd.vtex_c/ed756eb7ab1a5957022272c63bf2cd6ee57d78aa3150f0b00fd82269bd0bacd1",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_nikuman",
+        "name_english": "Rejuvenating Aurora",
+        "icon": "replay/panorama/images/hud/abilities/sumo/sumo_pork_bun_psd.vtex_c/6dddf087f4919f3e830326f3c291ffe39597d144136cd49c6ed64efa238c2d5e",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_self_vacuum",
+        "name_english": "Singularity",
+        "icon": "replay/panorama/images/hud/abilities/sumo/sumo_vacuum_psd.vtex_c/4de913335a27f9bfdf4a1487d853d4ba58d0177fa7bacd0e1408a97fd849cb55",
+        "has_cooldown": true
+      }
+    ],
+    "12": [
+      {
+        "definition": "ability_ice_grenade",
+        "name_english": "Frost Grenade",
+        "icon": "replay/panorama/images/hud/abilities/kelvin/freezing_grenade_psd.vtex_c/7f05dcc95cc8b63e7d6f05b77ad123d53e53d9d9ac38e30ae1f42251a8e8b75c",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_icepath",
+        "name_english": "Ice Path",
+        "icon": "replay/panorama/images/hud/abilities/kelvin/ice_path_psd.vtex_c/07fb5130a56d0b4b0a99c422081ef8624095d4d88cc3359eb02fa61c205baf56",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_icebeam",
+        "name_english": "Arctic Beam",
+        "icon": "replay/panorama/images/hud/abilities/kelvin/ice_beam_psd.vtex_c/dfb2bc13da1722bfeb38dc5ce8295c986bd1a4738079acc67330fe5cf7432711",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_ice_dome",
+        "name_english": "Frozen Shelter",
+        "icon": "replay/panorama/images/hud/abilities/kelvin/frozen_shelter_psd.vtex_c/fd7c8063648cbf34b37ebe1d42312d3be06aab7b2dc96524b9094bb21d4b0e79",
+        "has_cooldown": true
+      }
+    ],
+    "13": [
+      {
+        "definition": "ability_sleep_dagger",
+        "name_english": "Sleep Dagger",
+        "icon": "replay/panorama/images/hud/abilities/haze/haze_sleep_dagger_psd.vtex_c/699fcf9ed1c0c8eaccd873c5d853bedaec4bff5a94bd666da437bc8edb0e4468",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_smoke_bomb",
+        "name_english": "Smoke Bomb",
+        "icon": "replay/panorama/images/hud/abilities/haze/haze_smoke_bomb_psd.vtex_c/8dcb24ac5e80d1cbd9fe97f93d1be8707e46709c1c4436329ff25b2f426e900b",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_stacking_damage",
+        "name_english": "Fixation",
+        "icon": "replay/panorama/images/hud/abilities/haze/haze_fixation_psd.vtex_c/5b7c3378507bad4784b1d17061b6124f731be99da8cf9f7799857641c3c83566",
+        "has_cooldown": false
+      },
+      {
+        "definition": "ability_bullet_flurry",
+        "name_english": "Bullet Dance",
+        "icon": "replay/panorama/images/hud/abilities/haze/haze_bullet_flurry_psd.vtex_c/20035eb06b19bf3a578273f615bfc6364057f0bd642efedda5862dcbd7e6d868",
+        "has_cooldown": true
+      }
+    ],
+    "14": [
+      {
+        "definition": "ability_explosive_barrel",
+        "name_english": "Powder Keg",
+        "icon": "replay/panorama/images/hud/abilities/astro/holliday_powder_keg_psd.vtex_c/aacd4076277a09eaa636076f108cc0b09ac1c95c6cea283e84259d5a319a767b",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_bounce_pad",
+        "name_english": "Bounce Pad",
+        "icon": "replay/panorama/images/hud/abilities/astro/holliday_bounce_pad_psd.vtex_c/a896f68d341f15e0a182183781b2ed2070296edd5eb52064307794618e9792dc",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_crackshot",
+        "name_english": "Crackshot",
+        "icon": "replay/panorama/images/hud/abilities/astro/holliday_crackshot_psd.vtex_c/5d10ef16c58685e00d8916d3ad8c331222ecc88b6f0ac0d5480dcfb89faf522c",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_gravity_lasso",
+        "name_english": "Spirit Lasso",
+        "icon": "replay/panorama/images/hud/abilities/astro/holliday_spirit_lasso_psd.vtex_c/c7894602d3859501363e25a912e37bf1261d6afb4bf81e4207c1e0a837a86cf5",
+        "has_cooldown": true
+      }
+    ],
+    "15": [
+      {
+        "definition": "citadel_ability_uppercut",
+        "name_english": "Exploding Uppercut",
+        "icon": "replay/panorama/images/hud/abilities/bebop/bebop_uppercut_psd.vtex_c/3c0bf407d7b9b9983fe91c167f321d7e44e6beb9bc1deac2a2e75b77b3095a5d",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_sticky_bomb",
+        "name_english": "Sticky Bomb",
+        "icon": "replay/panorama/images/hud/abilities/bebop/bebop_sticky_bomb_psd.vtex_c/c02e7dced3d7842276783919f64e19ad6ec3bb56fe6045dab196925d5d37edfd",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_hook",
+        "name_english": "Grapple Arm",
+        "icon": "replay/panorama/images/hud/abilities/bebop/bebop_hook_psd.vtex_c/485353ae98c7856955d14d6ec38fdee8b37430e4e42d1bee59a832bcdb801392",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_bebop_laser_beam",
+        "name_english": "Hyper Beam",
+        "icon": "replay/panorama/images/hud/abilities/bebop/bebop_hyper_beam_psd.vtex_c/eebc7604488e16ed0865aa2c7210b7df91835702e2c3a34debca1e5b1ff762b7",
+        "has_cooldown": true
+      }
+    ],
+    "16": [
+      {
+        "definition": "ability_nano_clustergrenade",
+        "name_english": "Gloom Bombs",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_clustergrenade_psd.vtex_c/c13238326af5259529d97f4bd0aaa9dff8eeccf0330994e4fc4874bffc665cec",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_nano_dash",
+        "name_english": "Leaping Slash",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_dash_psd.vtex_c/d59776b0fa59b444fd7a57f41a37810000580f0dfb69866955cf0e9f1b06f9ba",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_nano_catform",
+        "name_english": "Ava",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_catform_psd.vtex_c/deb6dc9fa23248cdd4700fba7df867d495b1c66536eabc95dd3fe2f2c5dbdad1",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_nano_shadow_pulse",
+        "name_english": "Return to Shadows",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_shadow_pulse_psd.vtex_c/eda05c78282319fb935938e4649ea60dbc8aaf6c950f1bcadc2dbe645504f647",
+        "has_cooldown": true
+      }
+    ],
+    "17": [
+      {
+        "definition": "ability_charged_shot",
+        "name_english": "Charged Shot",
+        "icon": "replay/panorama/images/hud/abilities/archer/archer_charged_shot_psd.vtex_c/d09701c3b63aedd81ca87d9af8f94964da8fa0e862b5382a1fa9e155d2dc88c7",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_power_jump",
+        "name_english": "Rain of Arrows",
+        "icon": "replay/panorama/images/hud/abilities/archer/archer_power_jump_psd.vtex_c/4e2c706747c9f9c971f189cb6b704ee6b33f65b6d5542851cb21d52b49e9c9ae",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_immobilize_trap",
+        "name_english": "Spirit Snare",
+        "icon": "replay/panorama/images/hud/abilities/archer/imobolize_trap_psd.vtex_c/4cc650860bb88142ba2f68e550eb5d73260017476c61a4bb1affc8c408a90dc1",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_guided_arrow",
+        "name_english": "Guided Owl",
+        "icon": "replay/panorama/images/hud/abilities/archer/archer_guided_arrow_psd.vtex_c/fe5dc49c29d78d085e26912842343eb19e79b0433953d96b1b419125deea8277",
+        "has_cooldown": true
+      }
+    ],
+    "18": [
+      {
+        "definition": "ability_intimidate",
+        "name_english": "Scorn",
+        "icon": "replay/panorama/images/hud/abilities/grappler/grappler_regen_psd.vtex_c/70a912f13f79187acc1019f5c44af3f29ee42f20a2f02b08a29200e9c287e6ce",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_burrow",
+        "name_english": "Burrow",
+        "icon": "replay/panorama/images/hud/abilities/grappler/grappler_spin_psd.vtex_c/7f2f7aeb30336cd4cdd38166ac57923300a60ab0d990f8588983749fe7871f86",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_throw_sand",
+        "name_english": "Sand Blast",
+        "icon": "replay/panorama/images/hud/abilities/grappler/grappler_throw_sand_psd.vtex_c/06501f54471c9c5cd73f73c9c489c2f885dda36ad53304e02367ded7d4732e96",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_ult_combo",
+        "name_english": "Combo",
+        "icon": "replay/panorama/images/hud/abilities/grappler/grappler_combo_psd.vtex_c/463ac097e00d4deb88b9fd3cfffffecf5235e15376b1765022e9408a99618b75",
+        "has_cooldown": true
+      }
+    ],
+    "19": [
+      {
+        "definition": "citadel_ability_shiv_dagger",
+        "name_english": "Serrated Knives",
+        "icon": "replay/panorama/images/hud/abilities/shiv/shiv_toss_psd.vtex_c/c093701c966c069f27a318a6b1318c4e8ab6f89b57b736681377230d522a6b38",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_shiv_dash",
+        "name_english": "Slice and Dice",
+        "icon": "replay/panorama/images/hud/abilities/shiv/shiv_flash_psd.vtex_c/a985d2a15561e3a360f2a356692878cd3a6f06bf312e23c0c1cfc8dd5d477584",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_shiv_defer_damage",
+        "name_english": "Bloodletting",
+        "icon": "replay/panorama/images/hud/abilities/shiv/shiv_bloodletting_psd.vtex_c/b357ab1b0d26a3260a9c71d75c09e01cf932c1ff305134c6c117f1315fff88fd",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_shiv_killing_blow",
+        "name_english": "Killing Blow",
+        "icon": "replay/panorama/images/hud/abilities/shiv/shiv_killing_blow_psd.vtex_c/ea362da12b146271d03e538d7a4182021652d611842a4a3f8505777125ef482a",
+        "has_cooldown": true
+      }
+    ],
+    "20": [
+      {
+        "definition": "citadel_ability_tengu_urn",
+        "name_english": "Entangling Thorns",
+        "icon": "replay/panorama/images/hud/abilities/tengu/tengu_storm_flask_psd.vtex_c/e23737004c546da0e70a2d74dcb1cde6151b2bbca57fbf2c910afa56bd3c878b",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_tangotether",
+        "name_english": "Kudzu Connection",
+        "icon": "replay/panorama/images/hud/abilities/tengu/tengu_tether_psd.vtex_c/cfbb5a113cceccfb12fbc26813d3c4dfde7d3705abc6b7068c30772ef3943dfe",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_tengu_stone_form",
+        "name_english": "Stone Form",
+        "icon": "replay/panorama/images/hud/abilities/tengu/tengu_stone_form_psd.vtex_c/ab5976cc722c1533063c7e1bc2f2c64adc2677a9e862707ad8edd7bd80a30af2",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_tengu_airlift",
+        "name_english": "Air Drop",
+        "icon": "replay/panorama/images/hud/abilities/tengu/tengu_lightning_crash_psd.vtex_c/458727a48c6c63d3deab0832dbec720643a7e2a6f41cb2a11588c95a46855f27",
+        "has_cooldown": true
+      }
+    ],
+    "21": [
+      {
+        "definition": "citadel_ability_kali_spinning_blade",
+        "icon": "replay/panorama/images/hud/abilities/kali/kali_oscilloblade_psd.vtex_c/8ca79cde054627eb37f3527ebfaef8412643f8a93baffb8e7afd7ef0afc64787",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_kali_disruptive_charge",
+        "icon": "replay/panorama/images/hud/abilities/kali/kali_speed_burst_psd.vtex_c/e7f70c1da8f9913245f71ce21da43888b209252e2ca5db7f7a857b9bfa01d592",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_kali_dust_storm",
+        "icon": "replay/panorama/images/hud/abilities/kali/kali_whirling_blade_psd.vtex_c/2eb4b2deb14e02250bc57fab35ba2c9195c8bde580488f4a6728ae8765af396a",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_kali_trappers_bolo",
+        "icon": "replay/panorama/images/hud/abilities/bebop/bebop_sticky_bomb_psd.vtex_c/c02e7dced3d7842276783919f64e19ad6ec3bb56fe6045dab196925d5d37edfd",
+        "has_cooldown": true
+      }
+    ],
+    "25": [
+      {
+        "definition": "ability_warden_crowd_control",
+        "name_english": "Alchemical Flask",
+        "icon": "replay/panorama/images/hud/abilities/warden/warden_crowd_control_psd.vtex_c/555990f1245e83c6ef54a2cdee1da9dfb476bd3e7850001837960c6ad9c74625",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_warden_high_alert",
+        "name_english": "Willpower",
+        "icon": "replay/panorama/images/hud/abilities/warden/warden_high_alert_psd.vtex_c/f5897991231df2750d37f29f845e07ef9e8fdf267f525065e0d99aaa0c346616",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_warden_lock_down",
+        "name_english": "Binding Word",
+        "icon": "replay/panorama/images/hud/abilities/warden/warden_lock_down_psd.vtex_c/0152a05b94be737ce8619bb42449036586d62394b14b5046dcf2dae57533097c",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_warden_riot_protocol",
+        "name_english": "Last Stand",
+        "icon": "replay/panorama/images/hud/abilities/warden/warden_riot_protocol_psd.vtex_c/39073fb31e9e9c971e413f67949dd27cb5ef801c0a3b206d5f7de1a57bd57261",
+        "has_cooldown": true
+      }
+    ],
+    "27": [
+      {
+        "definition": "citadel_ability_power_slash",
+        "name_english": "Power Slash",
+        "icon": "replay/panorama/images/hud/abilities/yamato/yamato_power_slash_psd.vtex_c/7f0f383f6b1c7ec288a3bcee4751f08f6cee7ee3b8bdf22253e54cbea867dfcd",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_flying_strike",
+        "name_english": "Flying Slash",
+        "icon": "replay/panorama/images/hud/abilities/yamato/yamato_flying_strike_psd.vtex_c/18c5c98e9f54b3ef9be110eea847238073abede5248e37af855a1e6d8d1875ab",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_healing_slash",
+        "name_english": "Crimson Slash",
+        "icon": "replay/panorama/images/hud/abilities/yamato/yamato_crimson_slash_psd.vtex_c/16b9417f207f37845a36bb815a79642d2f43aade4b0f3a78daef226c320385e5",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_infinity_slash",
+        "name_english": "Shadow Transformation",
+        "icon": "replay/panorama/images/hud/abilities/yamato/yamato_blinding_steel_psd.vtex_c/9a1f17388eb12b4345aafb60c46a8f86215575aeeaf4c2f8989acbd3e5564f97",
+        "has_cooldown": true
+      }
+    ],
+    "31": [
+      {
+        "definition": "citadel_ability_lash_down_strike",
+        "name_english": "Ground Strike",
+        "icon": "replay/panorama/images/hud/abilities/lash/lash_death_slam_psd.vtex_c/0ca2e0d8c75f83809f5c5c4352a359e9c3fa61802227284fb5724ae5c5bad5d7",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_lash",
+        "name_english": "Grapple",
+        "icon": "replay/panorama/images/hud/abilities/lash/lash_lash_psd.vtex_c/5229510ec474f409c38bc080c43775f7e4096f5af4b30778c45158e98ea9521d",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_lash_flog",
+        "name_english": "Flog",
+        "icon": "replay/panorama/images/hud/abilities/lash/lash_flog_psd.vtex_c/b2af08c8fb444c84e35d88f8a5166b26d3bec1b5b5fd2da1c0657cea4f6ccc94",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_lash_ultimate",
+        "name_english": "Death Slam",
+        "icon": "replay/panorama/images/hud/abilities/lash/lash_counter_lash_psd.vtex_c/544dd4e218afd9d2af7edb7138d8a9342e708c8a0ba5d6a84bb5080b8a2a28a9",
+        "has_cooldown": true
+      }
+    ],
+    "35": [
+      {
+        "definition": "viscous_goo_grenade",
+        "name_english": "Splatter",
+        "icon": "replay/panorama/images/hud/abilities/viscous/viscous_goo_ball_psd.vtex_c/1bb279c35c56fb5af14d02096f40ede2505996ee7db384ee9b8ce7dd99654351",
+        "has_cooldown": true
+      },
+      {
+        "definition": "viscous_restorative_goo",
+        "name_english": "The Cube",
+        "icon": "replay/panorama/images/hud/abilities/viscous/viscous_restorative_goo_psd.vtex_c/2dcbaa2e44a12dadc531b36e9b17ae20c3d663c3ef3f8d679f911734e5b28835",
+        "has_cooldown": true
+      },
+      {
+        "definition": "viscous_telepunch",
+        "name_english": "Puddle Punch",
+        "icon": "replay/panorama/images/hud/abilities/viscous/viscous_goo_punch_psd.vtex_c/429a5310344aad52a044af951972057f4ec51eab6f1833a53b6fa92ed34458d9",
+        "has_cooldown": true
+      },
+      {
+        "definition": "viscous_goo_bowling_ball",
+        "name_english": "Goo Ball",
+        "icon": "replay/panorama/images/hud/abilities/viscous/viscous_goo_sphere_psd.vtex_c/969929af6120314c39cea84a3e0c7a002f14ac6a24a9bd00d388843faf326920",
+        "has_cooldown": true
+      }
+    ],
+    "38": [
+      {
+        "definition": "citadel_ability_chrono_pulse_grenade",
+        "name_english": "Pulse Grenade",
+        "icon": "replay/panorama/images/hud/abilities/chrono/chrono_time_bomb_psd.vtex_c/2643da00e7c542c75d9d5768c5a13b9b5523b8d940f892353fa8d58d0c769e05",
+        "has_cooldown": true
+      },
+      {
+        "definition": "gunslinger_knockbackblast",
+        "icon": "replay/panorama/images/hud/abilities/tokamak/tokamak_hot_shot_psd.vtex_c/41ba298fb6e3d69b64c3980bbd7c7157e62638e3baaefd068f3e4951ccdff942",
+        "has_cooldown": false
+      },
+      {
+        "definition": "gunslinger_demonMark",
+        "name_english": "Infernal Brand",
+        "icon": "replay/panorama/images/hud/abilities/hornet/hornet_assassinate_psd.vtex_c/4cd46698185c462a27571d2eddb766ac0ac0151f4bef7b955c24dbb776900d31",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_gunslinger_salvo",
+        "name_english": "Demontrigger Blitz",
+        "icon": "replay/panorama/images/hud/abilities/tokamak/tokamak_hot_shot_psd.vtex_c/41ba298fb6e3d69b64c3980bbd7c7157e62638e3baaefd068f3e4951ccdff942",
+        "has_cooldown": true
+      }
+    ],
+    "39": [
+      {
+        "definition": "yakuza_shakedown_target",
+        "icon": "replay/panorama/images/hud/abilities/theboss/the_boss_shakedown_psd.vtex_c/efab2b8c8de7be0fb0fda6ca01b6aa4230ae0a7dd8071198d8b0a8f370ac04a1",
+        "has_cooldown": true
+      },
+      {
+        "definition": "yakuza_kobun",
+        "icon": "replay/panorama/images/hud/abilities/theboss/the_boss_hired_muscle_psd.vtex_c/3c8d696795605310f0aae720a7cff9286d4e159177772fc52e2f7b16c5150c93",
+        "has_cooldown": true
+      },
+      {
+        "definition": "yakuza_protection_racket",
+        "icon": "replay/panorama/images/hud/abilities/theboss/the_boss_protection_racket_psd.vtex_c/e79f9dfc3dfdcdf76ad472761eacaeecfc4f6395d9cd0f5d842ae25933625723",
+        "has_cooldown": true
+      },
+      {
+        "definition": "yakuza_setting_sun",
+        "icon": "replay/panorama/images/hud/abilities/theboss/the_boss_setting_sun_psd.vtex_c/2b1f5638a70a74c7a62cce197ede7ccf728c991078c698f158cf37af05852d88",
+        "has_cooldown": true
+      }
+    ],
+    "46": [
+      {
+        "definition": "genericperson_ability_1",
+        "icon": "replay/panorama/images/hud/abilities/genericperson/genericperson_ability_1_psd.vtex_c/2124e501130eb241f43d4d0ec368878f3e326aec5c91b945c33bebb7ae0be12f",
+        "has_cooldown": true
+      },
+      {
+        "definition": "genericperson_ability_2",
+        "icon": "replay/panorama/images/hud/abilities/genericperson/genericperson_ability_2_psd.vtex_c/0acf1d986d50b071a43e55d4e87c6c5a313b85b4ab1b0fe8fab6032e1a56812d",
+        "has_cooldown": true
+      },
+      {
+        "definition": "genericperson_ability_3",
+        "icon": "replay/panorama/images/hud/abilities/genericperson/genericperson_ability_3_psd.vtex_c/7fde6eec66e7b9b3d666d846c5860ef2e9af75fdbf744b7583c68c4a26b6882f",
+        "has_cooldown": true
+      },
+      {
+        "definition": "genericperson_ability_4",
+        "icon": "replay/panorama/images/hud/abilities/genericperson/genericperson_ability_4_psd.vtex_c/e5c57fa5bb07726a8f4df582f6c68be8656337c6af054489ad7afe0aeb7e9b38",
+        "has_cooldown": true
+      }
+    ],
+    "48": [
+      {
+        "definition": "citadel_ability_wrecker_bouldergrenade",
+        "name_english": "Wrecking Ball",
+        "icon": "replay/panorama/images/hud/abilities/wrecker/wrecking_ball_psd.vtex_c/897006fe44063d130534a46efd84a26b0fdf7dbbd87eadd60c8d004792d19afc",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_wrecker_salvage",
+        "name_english": "Consume",
+        "icon": "replay/panorama/images/hud/abilities/wrecker/salvage_psd.vtex_c/ec4f07ba6f1b1d7fcf328e7df7a5a4930e3d75a3538aa18a14fd3dca31b1b37e",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_scrap_blast",
+        "name_english": "Bio Blast",
+        "icon": "replay/panorama/images/hud/abilities/wrecker/scrap_blast_psd.vtex_c/ee78fb754b11a706eef1850bb69243b6835d1f034bc044b9e81aa4e222dd6cf5",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_wrecker_garbage_suck",
+        "name_english": "Overload",
+        "icon": "replay/panorama/images/hud/abilities/mirage/mirage_sunfire_cataclysm_psd.vtex_c/4f98563f1008719c4898a9f6770987039c49176b19834afe121e87b8fc91a504",
+        "has_cooldown": true
+      }
+    ],
+    "49": [
+      {
+        "definition": "rutger_rocket",
+        "icon": "replay/panorama/images/hud/abilities/rutger/rutger_rocket_launcher_psd.vtex_c/7788807634e53c1677f6c7ee3a69ceb8a52fc71a2242ce066e9ab75c334f1364",
+        "has_cooldown": true
+      },
+      {
+        "definition": "rutger_force_field",
+        "icon": "replay/panorama/images/hud/abilities/rutger/rutger_force_field_psd.vtex_c/598fc3f859e63633b7943ff931af16af1deb965c2bd910f8e2f34e4008847b46",
+        "has_cooldown": true
+      },
+      {
+        "definition": "rutger_cheat_death",
+        "icon": "replay/panorama/images/hud/abilities/rutger/rutger_cheat_death_psd.vtex_c/de2b4e596544570ee8d5c16bca4fb38dcddfc66cd8e29f58767ec2d4854acb03",
+        "has_cooldown": true
+      },
+      {
+        "definition": "rutger_pulse",
+        "icon": "replay/panorama/images/hud/abilities/rutger/rutger_pulse_psd.vtex_c/f21fe45f830a34b1d7a423c1e1f4b2e7b217a21ad615302fcd4b3ddd4f4f6102",
+        "has_cooldown": true
+      }
+    ],
+    "50": [
+      {
+        "definition": "synth_barrage",
+        "name_english": "Barrage",
+        "icon": "replay/panorama/images/hud/abilities/synth/synth_barrage_psd.vtex_c/eb9080fbf13df2dec1e414c46b7dab778cbb6c19b15bc9001274719fca63910f",
+        "has_cooldown": true
+      },
+      {
+        "definition": "synth_plasma_flux",
+        "name_english": "Flying Cloak",
+        "icon": "replay/panorama/images/hud/abilities/synth/synth_plasma_flux_psd.vtex_c/c20f28222369a80093f5573b78027095db254d8cb7188bda7cb1d3d213a9385e",
+        "has_cooldown": true
+      },
+      {
+        "definition": "synth_pulse",
+        "name_english": "Enchanter's Satchel",
+        "icon": "replay/panorama/images/hud/abilities/synth/synth_pulse_psd.vtex_c/bf15d63d280747b16380e334894bf0a0f16011ab5f36aae1b1b17c402539105e",
+        "has_cooldown": true
+      },
+      {
+        "definition": "synth_affliction",
+        "name_english": "Affliction",
+        "icon": "replay/panorama/images/hud/abilities/synth/synth_affliction_psd.vtex_c/c1645a8c9662b0843106b74d76aa999c0a275a5836588fb00e7b64d6d97c9ed1",
+        "has_cooldown": true
+      }
+    ],
+    "51": [
+      {
+        "definition": "thumper_ability_1",
+        "icon": "replay/panorama/images/hud/abilities/thumper/thumper_ability_1_psd.vtex_c/6117fcbe17dde431570d713b2beea1048a826209f9959601db6707e3496543ce",
+        "has_cooldown": true
+      },
+      {
+        "definition": "thumper_ability_2",
+        "icon": "replay/panorama/images/hud/abilities/thumper/thumper_ability_2_psd.vtex_c/2f6d1efe8a1e301073e396ab34d6a0367a39778d2fabe2eb8d677e8e4bd0550d",
+        "has_cooldown": true
+      },
+      {
+        "definition": "thumper_ability_3",
+        "icon": "replay/panorama/images/hud/abilities/thumper/thumper_ability_3_psd.vtex_c/a34b8e175014e4f7e4b61bad1dfa0542c691dc40dedf65e862d70f039d138ed5",
+        "has_cooldown": true
+      },
+      {
+        "definition": "thumper_ability_4",
+        "icon": "replay/panorama/images/hud/abilities/thumper/thumper_ability_4_psd.vtex_c/28544ab934ef9346f75c944e54393b8d937d2ff0a4570f08ee9bbfc58687cbae",
+        "has_cooldown": true
+      }
+    ],
+    "52": [
+      {
+        "definition": "mirage_fire_beetles",
+        "name_english": "Fire Scarabs",
+        "icon": "replay/panorama/images/hud/abilities/mirage/mirage_fire_beetles_psd.vtex_c/70ecf1eeb754b8f7cbd7a8eb4dd27b26bc118661b5f1167493ec18611074420a",
+        "has_cooldown": true
+      },
+      {
+        "definition": "mirage_tornado",
+        "name_english": "Dust Devil",
+        "icon": "replay/panorama/images/hud/abilities/mirage/mirage_tornado_psd.vtex_c/db1509c26a3f69ffb1d118d407769a0a1461468176e2d14239f1ed9f0ecd519c",
+        "has_cooldown": true
+      },
+      {
+        "definition": "mirage_sand_phantom",
+        "name_english": "Djinn's Mark",
+        "icon": "replay/panorama/images/hud/abilities/mirage/mirage_sand_phantom_psd.vtex_c/ffa0a25257d75d5c98637227f1c61f1c03f7c2e65ddac9c29f96dc47436a1a33",
+        "has_cooldown": true
+      },
+      {
+        "definition": "mirage_teleport",
+        "name_english": "Traveler",
+        "icon": "replay/panorama/images/hud/abilities/mirage/mirage_teleport_psd.vtex_c/cb70f750197e6e28c87b2253092d4dddf72b6197d12886909371917a728efb64",
+        "has_cooldown": true
+      }
+    ],
+    "53": [
+      {
+        "definition": "fathom_scalding_spray",
+        "name_english": "Scalding Spray",
+        "icon": "replay/panorama/images/hud/abilities/slork/slork_scald_psd.vtex_c/36c6398b158237576ff1738184e0024603eec3fdb068189a6540cdf730f30aae",
+        "has_cooldown": true
+      },
+      {
+        "definition": "fathom_breach",
+        "name_english": "Breach",
+        "icon": "replay/panorama/images/hud/abilities/tokamak/tokamak_dying_star_psd.vtex_c/d268e54f558e12c35a879dfe5524267d09ddc97101b29f95e8e94398762c4325",
+        "has_cooldown": true
+      },
+      {
+        "definition": "fathom_reefdweller_harpoon",
+        "name_english": "Reefdweller Harpoon",
+        "icon": "replay/panorama/images/hud/abilities/haze/haze_sleep_dagger_psd.vtex_c/699fcf9ed1c0c8eaccd873c5d853bedaec4bff5a94bd666da437bc8edb0e4468",
+        "has_cooldown": true
+      },
+      {
+        "definition": "fathom_lurkers_ambush",
+        "name_english": "Lurker's Ambush",
+        "icon": "replay/panorama/images/hud/abilities/slork/slork_invis_psd.vtex_c/0a78f268dacbac40c718cfaace983013ed2ceef7f52215a4987562b5ccf708a7",
+        "has_cooldown": true
+      }
+    ],
+    "54": [
+      {
+        "definition": "cadence_ability_anthem",
+        "icon": "replay/panorama/images/hud/abilities/cadence/cadence_ability_1_psd.vtex_c/a53a46b39840f4bdfae48b4afee5cea373dd57a8d6083b2bee2138e642d6498d",
+        "has_cooldown": true
+      },
+      {
+        "definition": "cadence_ability_silencecontraptions",
+        "icon": "replay/panorama/images/hud/abilities/cadence/cadence_ability_2_psd.vtex_c/25df1ecbdba700936b815fe78572486f0bab3063d220e9a9de50bc49ac83e9a9",
+        "has_cooldown": true
+      },
+      {
+        "definition": "cadence_ability_lullaby",
+        "icon": "replay/panorama/images/hud/abilities/cadence/cadence_ability_3_psd.vtex_c/b4161476c1c59993bca8620da248076267a14c4da596591050d0ad795f3e5d1f",
+        "has_cooldown": true
+      },
+      {
+        "definition": "cadence_ability_crescendo",
+        "icon": "replay/panorama/images/hud/abilities/cadence/cadence_ability_4_psd.vtex_c/732a1d26d472a017ae336109861ca9eadfa683e9c8a60619fcb722356cc7b895",
+        "has_cooldown": true
+      }
+    ],
+    "55": [
+      {
+        "definition": "targetdummy_ability_1",
+        "icon": "replay/panorama/images/hud/abilities/targetdummy/targetdummy_ability_1_psd.vtex_c/ee28614f34328092df27e1eeceb64ba31f9ed9401696ea23c7f985bc2db973c0",
+        "has_cooldown": true
+      },
+      {
+        "definition": "targetdummy_ability_2",
+        "icon": "replay/panorama/images/hud/abilities/targetdummy/targetdummy_ability_2_psd.vtex_c/baf8d4a7ff74c8cec8ee9754defeb57b736f365c1c24fb1bdd88db3d45ff8263",
+        "has_cooldown": true
+      },
+      {
+        "definition": "targetdummy_ability_3",
+        "icon": "replay/panorama/images/hud/abilities/targetdummy/targetdummy_ability_3_psd.vtex_c/14e07051fd078a87a27d017f599e41e619d768cdbd8518f9aed5d36a7e3febf3",
+        "has_cooldown": true
+      },
+      {
+        "definition": "targetdummy_ability_4",
+        "icon": "replay/panorama/images/hud/abilities/targetdummy/targetdummy_ability_4_psd.vtex_c/643e4bfdc3114c5310b872fc96a0ad7a6e066c4b5b17d03f3d308975d3a5940f",
+        "has_cooldown": true
+      }
+    ],
+    "56": [
+      {
+        "definition": "ability_charged_bomb",
+        "icon": "replay/panorama/images/hud/abilities/bebop/bebop_sticky_bomb_psd.vtex_c/c02e7dced3d7842276783919f64e19ad6ec3bb56fe6045dab196925d5d37edfd",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_bomber_ability02",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_roller_bomb_psd.vtex_c/74d40127712ab34765f672d24695480738eaabb1b0e643cc7eebbf379c5002d7",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_bomber_ability03",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_roller_bomb_psd.vtex_c/74d40127712ab34765f672d24695480738eaabb1b0e643cc7eebbf379c5002d7",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_bomber_ult",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_tunnel_vision_psd.vtex_c/fdf7a32be8f04d33f016be85aebe61c6d249dae0a15e17eca46fbd40acdf3713",
+        "has_cooldown": true
+      }
+    ],
+    "57": [
+      {
+        "definition": "ability_shieldguy_ability01",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_roller_bomb_psd.vtex_c/74d40127712ab34765f672d24695480738eaabb1b0e643cc7eebbf379c5002d7",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_shieldguy_ability02",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_roller_bomb_psd.vtex_c/74d40127712ab34765f672d24695480738eaabb1b0e643cc7eebbf379c5002d7",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_shieldguy_ability03",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_roller_bomb_psd.vtex_c/74d40127712ab34765f672d24695480738eaabb1b0e643cc7eebbf379c5002d7",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_shieldguy_ult",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_tunnel_vision_psd.vtex_c/fdf7a32be8f04d33f016be85aebe61c6d249dae0a15e17eca46fbd40acdf3713",
+        "has_cooldown": true
+      }
+    ],
+    "58": [
+      {
+        "definition": "ability_viper_debuffdagger",
+        "name_english": "Screwjab Dagger",
+        "icon": "replay/panorama/images/hud/abilities/viper/viper_debuffdagger_psd.vtex_c/4144380ebe61f209a6ae4e533b844d62e67991b1497f2ff69368787fa5f9fc51",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_viper_venom",
+        "name_english": "Lethal Venom",
+        "icon": "replay/panorama/images/hud/abilities/viper/viper_venom_psd.vtex_c/688e03376fdb3e26188678ed306b87c93f210d523bed779cba6c6197103ccd15",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_viper_snakedash",
+        "name_english": "Slither",
+        "icon": "replay/panorama/images/hud/abilities/viper/viper_snakedash_psd.vtex_c/fe6b4f0927f4489e9c5a9a20ffb2f262c14c5dd5a0ccaa19cb035dbe80d45a97",
+        "has_cooldown": false
+      },
+      {
+        "definition": "ability_viper_petrifybola",
+        "name_english": "Petrifying Bola",
+        "icon": "replay/panorama/images/hud/abilities/viper/viper_petrifybola_psd.vtex_c/11035b88d668c8733778467a5d8f4c46261c8d47dc4d4e4bfff6f74244310cc5",
+        "has_cooldown": true
+      }
+    ],
+    "59": [
+      {
+        "definition": "citadel_ability_vandal_surge",
+        "icon": "replay/panorama/images/hud/abilities/wraith_lift_psd.vtex_c/03e5bd019853b30959b4359f4f24340d5dd255db23c7d441e5c54ea2bf996ebb",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_vandal_pillar",
+        "icon": "replay/panorama/images/hud/abilities/tokamak/tokamak_blinding_radiance_psd.vtex_c/cf93ca3c4ea7d7655fecde720fcc22e87906044ab40cbed818885de5ad370e0b",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_haunt",
+        "icon": "replay/panorama/images/hud/abilities/inferno_deflect_psd.vtex_c/8cb78a5223d9f4407397db213acc3a75e8ad694a8bb376968e65480408ce97ac",
+        "has_cooldown": false
+      },
+      {
+        "definition": "citadel_ability_vandal_overflow",
+        "icon": "replay/panorama/images/hud/abilities/wraith_lift_psd.vtex_c/03e5bd019853b30959b4359f4f24340d5dd255db23c7d441e5c54ea2bf996ebb",
+        "has_cooldown": true
+      }
+    ],
+    "60": [
+      {
+        "definition": "ability_magician_magicbolt",
+        "name_english": "Vexing Bolt",
+        "icon": "replay/panorama/images/hud/abilities/magician/magician_magicbolt_psd.vtex_c/4ec2717b47246925444bcce018a280f00f45d2e7926ae950eec09c13fd32c618",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_magician_cloneturret",
+        "name_english": "Spectral Assistant",
+        "icon": "replay/panorama/images/hud/abilities/magician/magician_cloneturret_psd.vtex_c/608e252cc034cc9c17f7758abeb20498d3f085826a8fe638e602630d4f7d5f02",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_magician_animalhexarea",
+        "name_english": "Rabbit Hex",
+        "icon": "replay/panorama/images/hud/abilities/magician/magician_animalcurse_psd.vtex_c/dba37a2b036fcf114410fafc574e6e57e6cb718ef0c3956f2cdbdebe5bee3d4d",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_magician_copyult",
+        "name_english": "Audience Participation",
+        "icon": "replay/panorama/images/hud/abilities/magician/magician_copyult_psd.vtex_c/0d434e0314bd7c18a8f6fc3f9f11ba68bbe5d72a6ab0ca2528e48fc9a963a63b",
+        "has_cooldown": true
+      }
+    ],
+    "61": [
+      {
+        "definition": "ability_trapper_poisonjar",
+        "name_english": "Bottled Phantasmicide",
+        "icon": "replay/panorama/images/hud/abilities/trapper/trapper_poison_jar_psd.vtex_c/4eca0f17cfc38b81d219ea12b7da270af1097daadfc7f8d1fac0bd528e22b6ce",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_trapper_webwall",
+        "name_english": "Silktrap",
+        "icon": "replay/panorama/images/hud/abilities/trapper/trapper_web_wall_psd.vtex_c/f85dadd725b705ae2c5c70b17efbf669cf5b95f498cc8167f1b1e834b1b3c0f2",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_trapper_spidershield",
+        "name_english": "Pest Barrier",
+        "icon": "replay/panorama/images/hud/abilities/trapper/trapper_spider_shield_psd.vtex_c/d22d433181404d56b4d8227bc92c09f4f344b44e41b64b4139a70cc9f630b4d6",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_trapper_spiderwave",
+        "name_english": "Crawling Plague",
+        "icon": "replay/panorama/images/hud/abilities/trapper/trapper_spider_wave_psd.vtex_c/0a2d70b30bf81196b99347ee6baf8480c9aeee42f56adbebc6cb29de3ae4bc27",
+        "has_cooldown": true
+      }
+    ],
+    "62": [
+      {
+        "definition": "operative_blindside",
+        "name_english": "Blindside",
+        "icon": "replay/panorama/images/hud/abilities/operative/operative_blindside_psd.vtex_c/19ebee3189f6d14295bd564a0afb0a8ef6bb0e6a6bafe296b61f40268bbf0d09",
+        "has_cooldown": true
+      },
+      {
+        "definition": "operative_umbrella_maneuver",
+        "name_english": "Umbrella Maneuver",
+        "icon": "replay/panorama/images/upgrades/mods_utility/springy_boots_psd.vtex_c/1720d99a7bd0523632199f66e8b1cd23d91020948c031ddf12e59ec9480a915e",
+        "has_cooldown": true
+      },
+      {
+        "definition": "citadel_ability_wraith_rapidfire",
+        "name_english": "Full Auto",
+        "icon": "replay/panorama/images/hud/abilities/wraith_aura_psd.vtex_c/9646d14f1a8c095b1fa9dc8da7eef0b69dc6041234ed268a6d204780e6d7d84a",
+        "has_cooldown": true
+      },
+      {
+        "definition": "operative_revelation",
+        "name_english": "Revelation",
+        "icon": "replay/panorama/images/hud/abilities/sumo/sumo_pork_bun_psd.vtex_c/6dddf087f4919f3e830326f3c291ffe39597d144136cd49c6ed64efa238c2d5e",
+        "has_cooldown": true
+      }
+    ],
+    "63": [
+      {
+        "definition": "ability_vampirebat_steallife",
+        "name_english": "Rake",
+        "icon": "replay/panorama/images/hud/abilities/vampirebat/vampirebat_rake_psd.vtex_c/bc3f9a723c82c636c1fe7c5b952b915a3caceeea5d5cb386ce584ad401b32327",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_vampirebat_batblink",
+        "name_english": "Sanguine Retreat",
+        "icon": "replay/panorama/images/hud/abilities/vampirebat/vampirebat_sanguine_retreat_psd.vtex_c/7d230d92ffb124dd23cc7ad7b2a67b93525b36075c4f44467107d1bca2c7e9f5",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_vampirebat_lovebites",
+        "name_english": "Love Bites",
+        "icon": "replay/panorama/images/hud/abilities/vampirebat/vampirebat_love_bites_psd.vtex_c/1b875fcdbbffebcbd45c1d222c8b4e11da32577bca88433b09f1c89933ca8e88",
+        "has_cooldown": false
+      },
+      {
+        "definition": "ability_vampirebat_batswarm",
+        "name_english": "Nox Nostra",
+        "icon": "replay/panorama/images/hud/abilities/vampirebat/vampirebat_nox_nostra_psd.vtex_c/a0156d09c58ce955f7155dd0d74e25eb3e181ec93242cec225d99be15c18f27e",
+        "has_cooldown": true
+      }
+    ],
+    "64": [
+      {
+        "definition": "drifter_blood_blast",
+        "name_english": "Rend",
+        "icon": "replay/panorama/images/hud/abilities/drifter/drifter_claw_psd.vtex_c/a7d37179c763c510f3735075db99c5ec99ede8eda7bd1aa06dc1e7a4ee8447ca",
+        "has_cooldown": true
+      },
+      {
+        "definition": "drifter_shadow_mark",
+        "name_english": "Stalker's Mark",
+        "icon": "replay/panorama/images/hud/abilities/drifter/drifter_stalkersmark_psd.vtex_c/e72111e42742700b9f07b49aa184e22bfde582b730526762854a1668bd54b580",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_drifter_hunger",
+        "name_english": "Bloodscent",
+        "icon": "replay/panorama/images/hud/abilities/drifter/drifter_thehunger_psd.vtex_c/f7b748090a924c8a7a58d7d29c04abe5011777928ae2f5e62ddf163d7fefd198",
+        "has_cooldown": false
+      },
+      {
+        "definition": "drifter_darkness",
+        "name_english": "Eternal Night",
+        "icon": "replay/panorama/images/hud/abilities/drifter/darkness_psd.vtex_c/578f42c1caf5413b6f5601b09f511a57689aeaca2d87794c73232f2eed5d72b3",
+        "has_cooldown": true
+      }
+    ],
+    "65": [
+      {
+        "definition": "ability_priest_flashbang",
+        "name_english": "Consecrating Grenade",
+        "icon": "replay/panorama/images/hud/abilities/priest/priest_grenade_psd.vtex_c/ba234e533a171de254de6b4654290e145c724cef8b6f93ebf92693f28df20886",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_priest_knockback",
+        "name_english": "Gutshot",
+        "icon": "replay/panorama/images/hud/abilities/priest/priest_shotgun_psd.vtex_c/4be68d0955e2efb7de5c404015788ddce1c84155750b74ddf2cbfd0d5f648c18",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_priest_beartrap",
+        "name_english": "Hex-Lined Snap Trap",
+        "icon": "replay/panorama/images/hud/abilities/priest/priest_trap_psd.vtex_c/ff04f0809e81d58c661c0bd8658f658cd8cab136052bd42486ac0d927ebf92d0",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_priest_weaponswap",
+        "name_english": "Ira Domini",
+        "icon": "replay/panorama/images/hud/abilities/priest/priest_crossbow_psd.vtex_c/2e0b8e0d0258afe4bd313855bf45bf002d617a654fc9bee15b468f8351290307",
+        "has_cooldown": true
+      }
+    ],
+    "66": [
+      {
+        "definition": "ability_frank_shocktarget2",
+        "name_english": "Pain Battery",
+        "icon": "replay/panorama/images/hud/abilities/frank/frank_pain_battery_psd.vtex_c/264c8dc08640ab3ec7e91183d00da15632259c2e3f9920c75fd76ecb55d6363f",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_frank_selfzap",
+        "name_english": "Jumpstart",
+        "icon": "replay/panorama/images/hud/abilities/frank/frank_jump_start_psd.vtex_c/d82d777266f9d39d77105ff66d6256bb3ed15908e636e3cee462270e52581920",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_frank_painaura",
+        "name_english": "Aura of Suffering",
+        "icon": "replay/panorama/images/hud/abilities/frank/frank_aura_of_suffering_psd.vtex_c/7e7c0e1454ea3deb0fe7563a8ca8fee0b311ad90e3fc4b55bb33372dd7d6bdad",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_frank_revive",
+        "name_english": "Shocking Reanimation",
+        "icon": "replay/panorama/images/hud/abilities/frank/frank_shocking_reanimation_psd.vtex_c/fe93afb584f2f73838969b296a238028c46f026400a3e86de4319e57b5dec696",
+        "has_cooldown": true
+      }
+    ],
+    "67": [
+      {
+        "definition": "ability_bookworm_dragonfire",
+        "name_english": "Bookwyrm",
+        "icon": "replay/panorama/images/hud/abilities/bookworm/bookworm_dragon_psd.vtex_c/c26a43255a8c55ee0e909a53ef9d79ec82a0cbfb7e2c681be7382f6ad661f560",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_bookworm_knightbarrier",
+        "name_english": "Plot Armor",
+        "icon": "replay/panorama/images/hud/abilities/bookworm/bookworm_defendandfight_psd.vtex_c/0930bd2c7e3fdf3b61b6a1664f2565ef5e6b2f5e18b2533710ce216162c9699e",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_bookworm_aoemagic",
+        "name_english": "Captivating Read",
+        "icon": "replay/panorama/images/hud/abilities/bookworm/bookworm_blindinglight_psd.vtex_c/4adb2bd72259285ff07e6fc5c8946a4893c5e94d24b2bb0c6acd7bab2fe7c79f",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_bookworm_knightcharge",
+        "name_english": "Rallying Charge",
+        "icon": "replay/panorama/images/hud/abilities/bookworm/bookworm_charge_psd.vtex_c/098a2d5d3efc5806e7f2512234356a31308ed1b5f347b793df5e689f14c7839e",
+        "has_cooldown": true
+      }
+    ],
+    "68": [
+      {
+        "definition": "ability_boho_skipgrenade",
+        "icon": "replay/panorama/images/hud/abilities/astro/bounce_pad_psd.vtex_c/360edb7d337460b1516fb09f12ec8117c904f7bc13dbdbdbfd09b125672e0265",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_boho_ability02",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_roller_bomb_psd.vtex_c/74d40127712ab34765f672d24695480738eaabb1b0e643cc7eebbf379c5002d7",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_boho_ability03",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_roller_bomb_psd.vtex_c/74d40127712ab34765f672d24695480738eaabb1b0e643cc7eebbf379c5002d7",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_boho_ridebroom",
+        "icon": "replay/panorama/images/hud/abilities/hornet/vindicta_flight_psd.vtex_c/959ef8e35364d0004ef4e4d0bde4715a78d61c68394596dd683e53e78c32a201",
+        "has_cooldown": true
+      }
+    ],
+    "69": [
+      {
+        "definition": "ability_doorman_bomb",
+        "name_english": "Call Bell",
+        "icon": "replay/panorama/images/hud/abilities/doorman/doorman_bell_psd.vtex_c/d19721281a97c7e6bbcb5a6dceb254c043254ec38fd93e4c6df69cc3db351b0d",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_doorman_doorway",
+        "name_english": "Doorway",
+        "icon": "replay/panorama/images/hud/abilities/doorman/doorman_doorway_psd.vtex_c/80987fd2980993abb242b0797d210eb2ca6f87b91a2cce2430cc933d12636d5b",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_doorman_luggage_cart",
+        "name_english": "Luggage Cart",
+        "icon": "replay/panorama/images/hud/abilities/doorman/doorman_luggagetrolley_psd.vtex_c/6ca3a1edf67acbb53ba5f9a1fae87cf602e9e15ed13231ab916974623c3ff0c7",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_doorman_hotel",
+        "name_english": "Hotel Guest",
+        "icon": "replay/panorama/images/hud/abilities/doorman/doorman_elevator_psd.vtex_c/a8e58b88c0ba549b254ff48fd065d75144b5022dbb46e93b77954d3a63f71eec",
+        "has_cooldown": true
+      }
+    ],
+    "70": [
+      {
+        "definition": "ability_skyrunner_swingline",
+        "name_english": "Lifethread",
+        "icon": "replay/panorama/images/hud/abilities/lash/lash_flog_psd.vtex_c/b2af08c8fb444c84e35d88f8a5166b26d3bec1b5b5fd2da1c0657cea4f6ccc94",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_skyrunner_magic_beam",
+        "icon": "replay/panorama/images/hud/abilities/kelvin/freezing_grenade_psd.vtex_c/7f05dcc95cc8b63e7d6f05b77ad123d53e53d9d9ac38e30ae1f42251a8e8b75c",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_skyrunner_flakshot",
+        "name_english": "Flakshot",
+        "icon": "replay/panorama/images/upgrades/mods_weapon/ricochet_psd.vtex_c/2459cc70577b1dbfe3e9c07fc9f2d0684bdba732106d8f6825f02bcbff735ec9",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_gunslinger_salvo",
+        "name_english": "Demontrigger Blitz",
+        "icon": "replay/panorama/images/hud/abilities/tokamak/tokamak_hot_shot_psd.vtex_c/41ba298fb6e3d69b64c3980bbd7c7157e62638e3baaefd068f3e4951ccdff942",
+        "has_cooldown": true
+      }
+    ],
+    "71": [
+      {
+        "definition": "ability_swan_featherboomerang",
+        "icon": "replay/panorama/images/hud/abilities/mirage/mirage_fire_beetles_psd.vtex_c/70ecf1eeb754b8f7cbd7a8eb4dd27b26bc118661b5f1167493ec18611074420a",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_swan_leap",
+        "name_english": "Jeté",
+        "icon": "replay/panorama/images/hud/abilities/bull_jump_psd.vtex_c/52f288987803989b81420d8506ff84310f69856dd86893e577168a4155e9ade0",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_swan_acrobat",
+        "name_english": "Acrobat",
+        "icon": "replay/panorama/images/hud/abilities/kelvin/ice_path_psd.vtex_c/07fb5130a56d0b4b0a99c422081ef8624095d4d88cc3359eb02fa61c205baf56",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_swan_ult",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_tunnel_vision_psd.vtex_c/fdf7a32be8f04d33f016be85aebe61c6d249dae0a15e17eca46fbd40acdf3713",
+        "has_cooldown": true
+      }
+    ],
+    "72": [
+      {
+        "definition": "ability_punkgoat_ult",
+        "name_english": "Bashdown",
+        "icon": "replay/panorama/images/hud/abilities/punkgoat/goat_sigilslam_psd.vtex_c/d32026d7fb9e707312473f6efac5cd78d3c07e5f4c0c7a02f0939bf61f954501",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_punkgoat_goatflip",
+        "name_english": "Rising Ram",
+        "icon": "replay/panorama/images/hud/abilities/punkgoat/goat_risingram_psd.vtex_c/e0e91ac665f0a1724906d0f2fa3606d68b9077fe2b4407039befd69cd391205f",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_punkgoat_blasted",
+        "name_english": "Blasted",
+        "icon": "replay/panorama/images/hud/abilities/punkgoat/goat_blasted_psd.vtex_c/f0ec2390723e43fef238ef0c5abd58be1ebdf952ab17def4bb5a8c929bb6a642",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_punkgoat_tether",
+        "name_english": "Chain Gang",
+        "icon": "replay/panorama/images/hud/abilities/punkgoat/goat_chaingang_psd.vtex_c/4cd06ff189865f85a41a7ae47b3e12aaec188e026c38cb16c073bc156656ea95",
+        "has_cooldown": true
+      }
+    ],
+    "73": [
+      {
+        "definition": "ability_druid_leech_seed",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_roller_bomb_psd.vtex_c/74d40127712ab34765f672d24695480738eaabb1b0e643cc7eebbf379c5002d7",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_druid_helicopter_seeds",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_roller_bomb_psd.vtex_c/74d40127712ab34765f672d24695480738eaabb1b0e643cc7eebbf379c5002d7",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_druid_sprout",
+        "icon": null,
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_druid_ult",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_tunnel_vision_psd.vtex_c/fdf7a32be8f04d33f016be85aebe61c6d249dae0a15e17eca46fbd40acdf3713",
+        "has_cooldown": true
+      }
+    ],
+    "74": [
+      {
+        "definition": "ability_graf_ability01",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_roller_bomb_psd.vtex_c/74d40127712ab34765f672d24695480738eaabb1b0e643cc7eebbf379c5002d7",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_graf_ability02",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_roller_bomb_psd.vtex_c/74d40127712ab34765f672d24695480738eaabb1b0e643cc7eebbf379c5002d7",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_graf_ability03",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_roller_bomb_psd.vtex_c/74d40127712ab34765f672d24695480738eaabb1b0e643cc7eebbf379c5002d7",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_graf_ult",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_tunnel_vision_psd.vtex_c/fdf7a32be8f04d33f016be85aebe61c6d249dae0a15e17eca46fbd40acdf3713",
+        "has_cooldown": true
+      }
+    ],
+    "75": [
+      {
+        "definition": "ability_fortuna_ability01",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_roller_bomb_psd.vtex_c/74d40127712ab34765f672d24695480738eaabb1b0e643cc7eebbf379c5002d7",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_fortuna_ability02",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_roller_bomb_psd.vtex_c/74d40127712ab34765f672d24695480738eaabb1b0e643cc7eebbf379c5002d7",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_fortuna_ability03",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_roller_bomb_psd.vtex_c/74d40127712ab34765f672d24695480738eaabb1b0e643cc7eebbf379c5002d7",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_fortuna_ult",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_tunnel_vision_psd.vtex_c/fdf7a32be8f04d33f016be85aebe61c6d249dae0a15e17eca46fbd40acdf3713",
+        "has_cooldown": true
+      }
+    ],
+    "76": [
+      {
+        "definition": "ability_necro_hauntingskull",
+        "name_english": "Jar of Dead",
+        "icon": "replay/panorama/images/hud/abilities/necro/necro_skull_psd.vtex_c/3b84a5c5077880867d70a06f34704b7f85efd8cd626df8500978a7da7f3102f6",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_necro_zombiewall",
+        "name_english": "Grasping Hands",
+        "icon": "replay/panorama/images/hud/abilities/necro/necro_hands_psd.vtex_c/06d991a388bbf4cf366f839705956b8c6da46eaa9456f1cdfc550d840d1cad61",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_necro_fear",
+        "name_english": "Essence Theft",
+        "icon": "replay/panorama/images/hud/abilities/necro/necro_siphon_psd.vtex_c/b15feee866e189bf4f31864cb7f05dbc8e7c2a56210d8118dc53cfff5cba6f15",
+        "has_cooldown": false
+      },
+      {
+        "definition": "ability_necro_gravestone",
+        "name_english": "Borrowed Decree",
+        "icon": "replay/panorama/images/hud/abilities/necro/necro_gravestone_psd.vtex_c/fa99b536ad6f7f6c31d1a1c86afb6e0fba9661c99c89ed31c3675ce52480a669",
+        "has_cooldown": true
+      }
+    ],
+    "77": [
+      {
+        "definition": "ability_fencer_throwblade",
+        "name_english": "Disengaging Sigil",
+        "icon": "replay/panorama/images/hud/abilities/fencer/fencer_sigil_psd.vtex_c/0b46a31be9a7b78258815d8beb761cfc16b3f6c3e93ce39e5ef07e8d71ac7bff",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_fencer_riposte",
+        "name_english": "Riposte",
+        "icon": "replay/panorama/images/hud/abilities/fencer/fencer_riposte_psd.vtex_c/09105c71eb1eaa8a6957deea38f232c743885b9b6587057ff1dba68b2956d7cb",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_fencer_lunge",
+        "name_english": "Flawless Advance",
+        "icon": "replay/panorama/images/hud/abilities/fencer/fencer_lungingstab_psd.vtex_c/833a4f61cad86a9ec071080094cccb3cbac132b84b3ee2120f40cf3d13617972",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_fencer_ultimate",
+        "name_english": "Itani Lo Sahn",
+        "icon": "replay/panorama/images/hud/abilities/fencer/fencer_ult_psd.vtex_c/3c747c985105e7d1515a225f3e46fbfd5a4a70e5a89ac2ce03619d4ea7a2be46",
+        "has_cooldown": true
+      }
+    ],
+    "78": [
+      {
+        "definition": "ability_deadpack_chargeblast",
+        "name_english": "Strix Salvo",
+        "icon": "replay/panorama/images/hud/abilities/deadpack/deadpack_salvo_psd.vtex_c/ce086e729763bea96bbbcd44f008c4e1db81affc7f287b977188036ba892610c",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_deadpack_rocketeer",
+        "name_english": "Chimera Mk1",
+        "icon": "replay/panorama/images/hud/abilities/deadpack/deadpack_chimera_psd.vtex_c/2c8f199347df80379eb642eeba018a8945fcecfb99f92014222ee37046aa4006",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_deadpack_flamethrower",
+        "name_english": "Jettison Fuel",
+        "icon": "replay/panorama/images/hud/abilities/deadpack/deadpack_thermalmass_psd.vtex_c/3ba3b64055c04518b23c95c0c624385492d8b6ce44fb766eba97b88c864b7f85",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_deadpack_ultimate",
+        "name_english": "Close The Deal",
+        "icon": "replay/panorama/images/hud/abilities/deadpack/deadpack_flight_psd.vtex_c/b10ec0f3250b679545a0f15b632c1fab7545168e19c4a3f238225aa65a80ab75",
+        "has_cooldown": true
+      }
+    ],
+    "79": [
+      {
+        "definition": "ability_familiar_ability02",
+        "name_english": "Pillow Toss",
+        "icon": "replay/panorama/images/hud/abilities/familiar/familiar_pillow_psd.vtex_c/30d81dd6cc963f7d1771a4d7d8e26227b29522e1466754c0d03a34b457f78449",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_familiar_attach",
+        "name_english": "Tag Along",
+        "icon": "replay/panorama/images/hud/abilities/familiar/familiar_tag_along_psd.vtex_c/cc742040c2e7c9276a93fca66c19331cf83bf5f472a3a1d06068e6ef2da2774c",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_familiar_helpinghands",
+        "name_english": "Lil Helpers",
+        "icon": "replay/panorama/images/hud/abilities/familiar/familiar_helpers_psd.vtex_c/2ff7ebfed1a503d35131198388739a59bb0b4b7809ad7d27d75eb4d85aef9e70",
+        "has_cooldown": false
+      },
+      {
+        "definition": "ability_familiar_ability01",
+        "name_english": "Naptime",
+        "icon": "replay/panorama/images/hud/abilities/familiar/familiar_sleep_psd.vtex_c/ce496046261257310c326e2ec98b9bdd0b8ef7a1afe4d6da9e0c3f26dd77bfd7",
+        "has_cooldown": true
+      }
+    ],
+    "80": [
+      {
+        "definition": "ability_werewolf_unloadgun",
+        "name_english": "Slam Fire",
+        "icon": "replay/panorama/images/hud/abilities/werewolf/werewolf_slamfire_psd.vtex_c/b27d9d92400cc7e1a1fb89e068843c566d815df4b21150ba4fff3a250fd73847",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_werewolf_kickflip",
+        "name_english": "Boot Kick",
+        "icon": "replay/panorama/images/hud/abilities/werewolf/werewolf_jumpback_psd.vtex_c/46bd853c5f67c9006f558e8d47906c2ceac9f5284ba31c7e04d35ef822871dc6",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_werewolf_netshot",
+        "name_english": "Entangling Bola",
+        "icon": "replay/panorama/images/hud/abilities/werewolf/werewolf_bola_psd.vtex_c/29db4d9ee0850e9eb00f518b81f382d4479fdc8972b8aaeb6fd4f74cadbf399d",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_werewolf_transformation",
+        "name_english": "Lycan Curse",
+        "icon": "replay/panorama/images/hud/abilities/werewolf/werewolf_lycancurse_psd.vtex_c/d889a98ecdd4a0f20d9e186e0b94a78914c93826f390e8529bd3f310313c609b",
+        "has_cooldown": true
+      }
+    ],
+    "81": [
+      {
+        "definition": "ability_unicorn_radiantblast",
+        "name_english": "Light Eater",
+        "icon": "replay/panorama/images/hud/abilities/unicorn/unicorn_flare_psd.vtex_c/a8fdb18ff8cdcc0feba6526ff87d79b37e783650d40c08bcd3aad6c47b80a8aa",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_unicorn_prismaticguard",
+        "name_english": "Dazzling Trick",
+        "icon": "replay/panorama/images/hud/abilities/unicorn/unicorn_shield_psd.vtex_c/3d581071daf361ecc0e8cdbc49623651cc488a34cd5d2bc43bb6497038c9f22c",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_unicorn_luminousstrike",
+        "name_english": "Radiant Daggers",
+        "icon": "replay/panorama/images/hud/abilities/unicorn/unicorn_luminousflux_psd.vtex_c/dc2ea5e61cc13041cd5108235990d42b7d449f01bfa72c103c49756f65ff6dd4",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_unicorn_dazzlingorb",
+        "name_english": "Shining Wonder",
+        "icon": "replay/panorama/images/hud/abilities/unicorn/unicorn_orb_psd.vtex_c/348d02fcfeb2cf76f997c91a4d6d06caa51286d662a0dc6bf3e44ceece078a79",
+        "has_cooldown": true
+      }
+    ],
+    "82": [
+      {
+        "definition": "ability_opera_ability01",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_roller_bomb_psd.vtex_c/74d40127712ab34765f672d24695480738eaabb1b0e643cc7eebbf379c5002d7",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_opera_ability02",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_roller_bomb_psd.vtex_c/74d40127712ab34765f672d24695480738eaabb1b0e643cc7eebbf379c5002d7",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_opera_ability03",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_roller_bomb_psd.vtex_c/74d40127712ab34765f672d24695480738eaabb1b0e643cc7eebbf379c5002d7",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_opera_ult",
+        "icon": "replay/panorama/images/hud/abilities/nano/nano_tunnel_vision_psd.vtex_c/fdf7a32be8f04d33f016be85aebe61c6d249dae0a15e17eca46fbd40acdf3713",
+        "has_cooldown": true
+      }
+    ],
+    "83": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "84": [
+      {
+        "definition": "ability_ratking_scrap_grenade",
+        "name_english": "Scrap Grenade",
+        "icon": "replay/panorama/images/hud/abilities/ratking/ratking_grenade_psd.vtex_c/4fe380209f697ebcee9c386b977bc208c99f60e952aff17cf5ee6d88d609107d",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_ratking_ratnibble",
+        "name_english": "Rat Swarm",
+        "icon": "replay/panorama/images/hud/abilities/ratking/ratking_swarm_psd.vtex_c/56558b323eb1a8ab3b845ee9b85e8b4119c40fce2679bf6b030be54465ac57d8",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_ratking_ratarmor",
+        "name_english": "Royal Pestments",
+        "icon": "replay/panorama/images/hud/abilities/ratking/ratking_shield_psd.vtex_c/9f315b69724654da86d5fd8779b3efa403462ed5fd2e6551f694a4d3967e9661",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_ratking_standard_bearer",
+        "name_english": "Rule, Ratannia!",
+        "icon": "replay/panorama/images/hud/abilities/ratking/ratking_flag_psd.vtex_c/9ec1cd73a5184cfefc64aa18e0ef00ca3f5217d174608474681e6c3f4b3db646",
+        "has_cooldown": true
+      }
+    ],
+    "85": [
+      {
+        "definition": "ability_chessmaster_throwbishop",
+        "name_english": "Setup Bishop",
+        "icon": "replay/panorama/images/hud/abilities/chess/chessmaster_bishop_psd.vtex_c/01de2593d0a0556e7793b5b03e601bc5054422c6dccb98fc0942e212b18d2f4f",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_chessmaster_knightbuff",
+        "name_english": "Kingside Knight",
+        "icon": "replay/panorama/images/hud/abilities/chess/chessmaster_knight_psd.vtex_c/320f647df50406bc85f19e85925e042760d0de7de5bde72dbdf9579254980e9f",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_chessmaster_forkpiece",
+        "name_english": "Rook Battery",
+        "icon": "replay/panorama/images/hud/abilities/chess/chessmaster_rook_psd.vtex_c/c07df90d4348fa320aaa7c2131320bdaae4a04be62d8f67f34d00156e3180608",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_chessmaster_queen",
+        "name_english": "Develop Queen",
+        "icon": "replay/panorama/images/hud/abilities/chess/chessmaster_queen_psd.vtex_c/fe495095cdc879ef5f6cd1970d3542e8d3477a1c81386b478395df7018e5a4c5",
+        "has_cooldown": true
+      }
+    ],
+    "86": [
+      {
+        "definition": "ability_artist_homingbrush",
+        "name_english": "Living Ink",
+        "icon": "replay/panorama/images/hud/abilities/artist/artist_livingink_psd.vtex_c/5b7cf780ccebf22c4a306637c4bd8b43391b22397736c9c448ec823919920c63",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_artist_rollingprojectile",
+        "name_english": "Flow State",
+        "icon": "replay/panorama/images/hud/abilities/artist/artist_brush_psd.vtex_c/b5f2f1e475e5c394de1bdd35a58d5b461e0c1a4c5034e04daac8ef8c4e49f1a9",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_artist_tether",
+        "name_english": "Still Life",
+        "icon": "replay/panorama/images/hud/abilities/artist/artist_portrait_psd.vtex_c/640bc8db72407616af791e5d818f3685959c36753cb03b804edf5ad926193b9b",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_artist_bamboogrove",
+        "name_english": "Abstract Landscape",
+        "icon": "replay/panorama/images/hud/abilities/artist/artist_landscape_psd.vtex_c/61d5cc32820ff5991a6c8bcfec8e253cb2dcdee8401cbf5411383a031cc74daa",
+        "has_cooldown": true
+      }
+    ],
+    "87": [
+      {
+        "definition": "ability_nurse_leech_therapy",
+        "name_english": "Leech Therapy",
+        "icon": "replay/panorama/images/hud/abilities/nurse/leech_psd.vtex_c/7ea92726d8ccafeba4fa83ffd6c8cb863a40d79b61432a502ab9fe3590e83286",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_nurse_adrenaline_rush",
+        "name_english": "Wretched Vapors",
+        "icon": "replay/panorama/images/hud/abilities/nurse/nurse_vapors_psd.vtex_c/11dde808b16756100232686bbd01cee4ff8779e53204caababeafb784198e1b1",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_nurse_healing_needles",
+        "name_english": "Healing Needles",
+        "icon": "replay/panorama/images/hud/abilities/nurse/needle_psd.vtex_c/599907bfabca11ae38a19a24b017bcf8209c433ae5cbb563daf17f96a551e781",
+        "has_cooldown": false
+      },
+      {
+        "definition": "ability_nurse_fear",
+        "name_english": "Lurking Terrors",
+        "icon": "replay/panorama/images/hud/abilities/nurse/medicine_bag_psd.vtex_c/7aab364b08ebdd9c2af238967fbffaedc7552da547580e9417561aed84fb5380",
+        "has_cooldown": true
+      }
+    ],
+    "88": [
+      {
+        "definition": "ability_baba_bubbling_brew",
+        "name_english": "Threadsap",
+        "icon": "replay/panorama/images/hud/abilities/baba/threadsap_psd.vtex_c/9ec23384e4e9feea28c640aa0fa7a66b8139357ececf3240ec8e47234a09a3dd",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_baba_bench_run",
+        "name_english": "Granny Long Legs",
+        "icon": "replay/panorama/images/hud/abilities/baba/strafing_run_psd.vtex_c/a770a6880b0a3c2aae190e46d3d72e868fa204cae31ffc5d8f3481b66462ccd5",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_baba_hexing_brew",
+        "name_english": "Baba's Brew",
+        "icon": "replay/panorama/images/hud/abilities/baba/teapot_brew_psd.vtex_c/e2d99e784b5941589f509fa6d4cf21c8599d9db0812d08e8caf802ed0c51a2ab",
+        "has_cooldown": true
+      },
+      {
+        "definition": "ability_baba_ultimate_2",
+        "name_english": "Feed The Birds",
+        "icon": "replay/panorama/images/hud/abilities/baba/pigeon_launcher_psd.vtex_c/93770484bba2685c2812ffca6a7bc6fb136da9d9cb77ee16446eb8a85f726a99",
+        "has_cooldown": true
+      }
+    ]
+  }
+}

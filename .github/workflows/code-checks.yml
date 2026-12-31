@@ -1,0 +1,79 @@
+name: Code Checks
+
+on:
+  workflow_call:
+    outputs:
+      api-ready:
+        value: ${{ jobs.format-lint-test.outputs.api-ready }}
+
+permissions:
+  contents: read
+
+jobs:
+  format-lint-test:
+    name: Format, lint, and test
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    outputs:
+      api-ready: ${{ steps.pages.outcome == 'success' }}
+    env:
+      CARGO_INCREMENTAL: "0"
+      CARGO_PROFILE_DEV_DEBUG: "0"
+      CARGO_PROFILE_DEV_OPT_LEVEL: "0"
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+
+      - name: Set up desktop dependencies
+        uses: ./.github/actions/setup-desktop
+
+      - name: Check formatting
+        run: cargo fmt --all --check
+
+      - name: Check documentation and project conventions
+        run: |
+          cargo xtask docs check
+          cargo xtask conventions check
+
+      - name: Check links between the code and the wiki
+        if: github.repository == 'jotalanusse/soular' && github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash .github/check-wiki.sh
+
+      - name: Check the Rust API and examples
+        env:
+          RUSTDOCFLAGS: -D warnings
+        run: |
+          packages=(-p soular-analysis -p soular-demo -p soular-schemas)
+          cargo check --locked --examples "${packages[@]}"
+          cargo test --locked --doc "${packages[@]}"
+          cargo doc --locked --no-deps --features compact-docs "${packages[@]}"
+          printf '%s\n' '<!doctype html><meta charset="utf-8"><title>Soular API</title><meta http-equiv="refresh" content="0; URL=soular_analysis/"><a href="soular_analysis/">Soular API</a>' > target/doc/index.html
+
+      - name: Upload API reference for GitHub Pages
+        id: pages
+        if: github.event_name == 'push' && github.event.repository.has_pages && !github.event.repository.private && github.repository == 'jotalanusse/soular'
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
+        with:
+          path: target/doc
+
+      - name: Verify game data and embedded artwork
+        run: |
+          cargo xtask game-data verify
+          cargo xtask game-data verify-artwork --offline
+
+      - name: Lint the desktop and release tools
+        run: cargo clippy --locked --all-targets -p soular-release -p soular-app -p soular-xtask -- -D warnings
+
+      - name: Test project tools and release verification
+        run: |
+          cargo test --locked -p soular-release
+          cargo test --locked -p soular-xtask -- release:: docs_command:: conventions_command:: depot_fetcher::
+          cargo test --locked -p soular-corpus --example replay_archive
+          cargo test --locked -p soular-inspect --test inspect describe_lists_every_subcommand_with_an_output_schema
+
+      - name: Test desktop artwork and updates
+        run: bash packaging/test-desktop.sh

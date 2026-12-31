@@ -1,0 +1,1275 @@
+{
+  "proto_set_sha256": "fd657a3c22a6dcf1892bb6d9a37800134ab75051d88178bbff7de5e331b7e597",
+  "descriptor_options_sha256": "31f9a52e242dc7096bdf43ba0446b0aa5147e4a4cc4eb11b3b181a349bb64bf3",
+  "libraries": [
+    {
+      "library_name": "server.dll",
+      "library_sha256": "cb480d4091735abe7b74695c8c8077a882528aaaaa9f457d81fbca886b6c9bd8",
+      "layout": "MsvcProtobufX64",
+      "descriptors": [
+        {
+          "file_name": "citadel_usercmd.proto",
+          "table_rva": 55125216,
+          "descriptor_rva": 44109296,
+          "file_name_rva": 44109816,
+          "descriptor_size_bytes": 492,
+          "descriptor_sha256": "87e3eb9c6c7d77fbecd08b54508421e4cc61ada6da54d6a4bd3c5da7c5746eda",
+          "consumers": [
+            {
+              "reference_rva": 898480,
+              "reference_function_rva": 898480,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                898480,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "usercmd.proto",
+          "table_rva": 55462304,
+          "descriptor_rva": 44785840,
+          "file_name_rva": 44786848,
+          "descriptor_size_bytes": 986,
+          "descriptor_sha256": "9d4da8c8e95462055eb9c7bb2286e9f8769d71e71827269c87efe6218338e912",
+          "consumers": [
+            {
+              "reference_rva": 1168544,
+              "reference_function_rva": 1168544,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1168544,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "citadel_gamemessages.proto",
+          "table_rva": 55838704,
+          "descriptor_rva": 46999568,
+          "file_name_rva": 47001160,
+          "descriptor_size_bytes": 1582,
+          "descriptor_sha256": "3ed76386a2d3fc8f40f53d39859e1f42f2005a8682f1049c62aa67d78a66aeee",
+          "consumers": [
+            {
+              "reference_rva": 1616944,
+              "reference_function_rva": 1616944,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1616944,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "base_modifier.proto",
+          "table_rva": 55838800,
+          "descriptor_rva": 47009504,
+          "file_name_rva": 47010984,
+          "descriptor_size_bytes": 1469,
+          "descriptor_sha256": "8e1c927c8d98c81f3f33a97c126c800be90780ad13178e2a2ef1c1605dca0135",
+          "consumers": [
+            {
+              "reference_rva": 1616816,
+              "reference_function_rva": 1616816,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1616816,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "base_gcmessages.proto",
+          "table_rva": 55838896,
+          "descriptor_rva": 47023392,
+          "file_name_rva": 47032024,
+          "descriptor_size_bytes": 8600,
+          "descriptor_sha256": "60054b9f1a4a2cdcff21c1b4cc4aedbf5d4bba8071e118cda391ff34f06ef137",
+          "consumers": [
+            {
+              "reference_rva": 1616784,
+              "reference_function_rva": 1616784,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1616784,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "citadel_client_localmatchmessages.proto",
+          "table_rva": 55839392,
+          "descriptor_rva": 47017040,
+          "file_name_rva": 47017408,
+          "descriptor_size_bytes": 347,
+          "descriptor_sha256": "112392ee3a7e7f927b19333ac8b3973396109bb501c3af67a3bd67daecdb527c",
+          "consumers": [
+            {
+              "reference_rva": 1616848,
+              "reference_function_rva": 1616848,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1616848,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "citadel_gameevents.proto",
+          "table_rva": 55839568,
+          "descriptor_rva": 46991328,
+          "file_name_rva": 46997288,
+          "descriptor_size_bytes": 5939,
+          "descriptor_sha256": "730bda48d5e24571ac5bcc4f9f331b76b67508e9840c3a6ba2477f1d1c04a7e4",
+          "consumers": [
+            {
+              "reference_rva": 1616912,
+              "reference_function_rva": 1616912,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1616912,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "citadel_clientmessages.proto",
+          "table_rva": 55839664,
+          "descriptor_rva": 47037696,
+          "file_name_rva": 47042760,
+          "descriptor_size_bytes": 5044,
+          "descriptor_sha256": "b954ee750daa2af920b6367ab8cd5daec2b04d7b5fbab465d7d07dfdb3112e87",
+          "consumers": [
+            {
+              "reference_rva": 1616880,
+              "reference_function_rva": 1616880,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1616880,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "citadel_usermessages.proto",
+          "table_rva": 55847424,
+          "descriptor_rva": 47256640,
+          "file_name_rva": 47275848,
+          "descriptor_size_bytes": 19170,
+          "descriptor_sha256": "0b1d5742759cf31d9bb1f936d4a6204752aa83aecb4831b4ccb8ec009bcfb743",
+          "consumers": [
+            {
+              "reference_rva": 1621088,
+              "reference_function_rva": 1621088,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1621088,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "citadel_gcmessages_server.proto",
+          "table_rva": 55847600,
+          "descriptor_rva": 47122832,
+          "file_name_rva": 47148328,
+          "descriptor_size_bytes": 25462,
+          "descriptor_sha256": "05b2fb727b7710fc31657e07ec8864bf0aad6a2a89d62bd0e5a5253d3383f355",
+          "consumers": [
+            {
+              "reference_rva": 1621056,
+              "reference_function_rva": 1621056,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1621056,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "econ_gcmessages.proto",
+          "table_rva": 55849104,
+          "descriptor_rva": 47225296,
+          "file_name_rva": 47251464,
+          "descriptor_size_bytes": 26129,
+          "descriptor_sha256": "54467da0373409b7e6357531eea5683738b36ddad687eeab90411361f930ca45",
+          "consumers": [
+            {
+              "reference_rva": 1621184,
+              "reference_function_rva": 1621184,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1621184,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "demo.proto",
+          "table_rva": 55849360,
+          "descriptor_rva": 47279744,
+          "file_name_rva": 47282688,
+          "descriptor_size_bytes": 2924,
+          "descriptor_sha256": "0646be11f53d840a1c47ee0d79300aff6f8a29b3a5f40cf5fd209f63612613dc",
+          "consumers": [
+            {
+              "reference_rva": 1621152,
+              "reference_function_rva": 1621152,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1621152,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "clientmessages.proto",
+          "table_rva": 55849456,
+          "descriptor_rva": 47163744,
+          "file_name_rva": 47164664,
+          "descriptor_size_bytes": 916,
+          "descriptor_sha256": "4eb7c0576753925aa9f7d1101af03af380740ec9d2d6bbfbcf1950c293094ead",
+          "consumers": [
+            {
+              "reference_rva": 1621120,
+              "reference_function_rva": 1621120,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1621120,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "citadel_gcmessages_common.proto",
+          "table_rva": 55849552,
+          "descriptor_rva": 47049968,
+          "file_name_rva": 47074176,
+          "descriptor_size_bytes": 24169,
+          "descriptor_sha256": "6e1b909911a0ed42aa1cca783598e638ed6bfa0d412015461eb7d0f5ea4d2a94",
+          "consumers": [
+            {
+              "reference_rva": 1621024,
+              "reference_function_rva": 1621024,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1621024,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "engine_gcmessages.proto",
+          "table_rva": 55874624,
+          "descriptor_rva": 47294816,
+          "file_name_rva": 47295112,
+          "descriptor_size_bytes": 283,
+          "descriptor_sha256": "5016aa18f8f8b7a10f77aac4280d4f5501d81f4ded20dc899272d7c5409d872e",
+          "consumers": [
+            {
+              "reference_rva": 1626032,
+              "reference_function_rva": 1626032,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1626032,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "events.proto",
+          "table_rva": 55874720,
+          "descriptor_rva": 47301136,
+          "file_name_rva": 47301208,
+          "descriptor_size_bytes": 69,
+          "descriptor_sha256": "2a3f3f9183f4c9495a2e1268f50d318406df08c256eb240518c39507b204f564",
+          "consumers": [
+            {
+              "reference_rva": 1626128,
+              "reference_function_rva": 1626128,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1626128,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "gameevents.proto",
+          "table_rva": 55874816,
+          "descriptor_rva": 47288336,
+          "file_name_rva": 47291144,
+          "descriptor_size_bytes": 2794,
+          "descriptor_sha256": "0ce6fd0c0b38b701e97e46b2d4bd7ff24bdebfc5cd1f93a2426c070ce2a3267a",
+          "consumers": [
+            {
+              "reference_rva": 1626160,
+              "reference_function_rva": 1626160,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1626160,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "econ_shared_enums.proto",
+          "table_rva": 55874912,
+          "descriptor_rva": 47291200,
+          "file_name_rva": 47292496,
+          "descriptor_size_bytes": 1290,
+          "descriptor_sha256": "2fcb0c374f0e11b2a0a21c6092a24a9022a6e711a255219d81e7d610769aee4c",
+          "consumers": [
+            {
+              "reference_rva": 1626000,
+              "reference_function_rva": 1626000,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1626000,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "event_gcmessages_common.proto",
+          "table_rva": 55875008,
+          "descriptor_rva": 47299360,
+          "file_name_rva": 47300096,
+          "descriptor_size_bytes": 728,
+          "descriptor_sha256": "c76172d218f7b0132d93076656afa1f6a6d4af66f42d46c8cd036e14ad32789a",
+          "consumers": [
+            {
+              "reference_rva": 1626064,
+              "reference_function_rva": 1626064,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1626064,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "event_gcmessages_server.proto",
+          "table_rva": 55875264,
+          "descriptor_rva": 47301072,
+          "file_name_rva": 47301104,
+          "descriptor_size_bytes": 31,
+          "descriptor_sha256": "61a6786edff9859b577f8fd9d8a4b4207e3e2cf92a77dab37f0e666fd48b02fd",
+          "consumers": [
+            {
+              "reference_rva": 1626096,
+              "reference_function_rva": 1626096,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1626096,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "gcsystemmsgs.proto",
+          "table_rva": 55876880,
+          "descriptor_rva": 47308848,
+          "file_name_rva": 47309568,
+          "descriptor_size_bytes": 716,
+          "descriptor_sha256": "7683165f55055001fb38e103c18cb0a6ac07ed7b940bab34f5727951e8ddafcb",
+          "consumers": [
+            {
+              "reference_rva": 1627392,
+              "reference_function_rva": 1627392,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1627392,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "network_connection.proto",
+          "table_rva": 55878016,
+          "descriptor_rva": 47319584,
+          "file_name_rva": 47329784,
+          "descriptor_size_bytes": 10188,
+          "descriptor_sha256": "cb841819ae68c344961bfbe3b6d768a8d7c1d2f28f511d5bc31721d04c62b662",
+          "consumers": [
+            {
+              "reference_rva": 1627456,
+              "reference_function_rva": 1627456,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1627456,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "networkbasetypes.proto",
+          "table_rva": 55878112,
+          "descriptor_rva": 47354768,
+          "file_name_rva": 47359568,
+          "descriptor_size_bytes": 4768,
+          "descriptor_sha256": "311eb995df6831ba0887d8ff0b73a4bdb8309a587ae0297f59684ac491d46dae",
+          "consumers": [
+            {
+              "reference_rva": 1627488,
+              "reference_function_rva": 1627488,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1627488,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "netmessages.proto",
+          "table_rva": 55878208,
+          "descriptor_rva": 47369696,
+          "file_name_rva": 47381976,
+          "descriptor_size_bytes": 12118,
+          "descriptor_sha256": "d8ba70908b18752f4fe7e409876e34c27fd3d1a9cae9bba714e484176efc54f3",
+          "consumers": [
+            {
+              "reference_rva": 1627424,
+              "reference_function_rva": 1627424,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1627424,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "prediction_events.proto",
+          "table_rva": 55878624,
+          "descriptor_rva": 47382224,
+          "file_name_rva": 47382728,
+          "descriptor_size_bytes": 495,
+          "descriptor_sha256": "5ac4d264c70b2d3fed69022ce93d379dfa645d2ba2b3db88d594ae683c3a79a9",
+          "consumers": [
+            {
+              "reference_rva": 1627520,
+              "reference_function_rva": 1627520,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1627520,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "gcsdk_gcmessages.proto",
+          "table_rva": 55878720,
+          "descriptor_rva": 47388592,
+          "file_name_rva": 47398184,
+          "descriptor_size_bytes": 9419,
+          "descriptor_sha256": "eefed5da04670e8cd6d65c5a2b7ed9a924dcce88a17553701a7ea9d13babee9e",
+          "consumers": [
+            {
+              "reference_rva": 1627360,
+              "reference_function_rva": 1627360,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1627360,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "source2_steam_stats.proto",
+          "table_rva": 55888576,
+          "descriptor_rva": 47449840,
+          "file_name_rva": 47455544,
+          "descriptor_size_bytes": 5702,
+          "descriptor_sha256": "e835a64c3505a48b24c79a05e947e2e3845baa63ada586ca248922f8f228e09a",
+          "consumers": [
+            {
+              "reference_rva": 1630880,
+              "reference_function_rva": 1630880,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1630880,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "te.proto",
+          "table_rva": 55888672,
+          "descriptor_rva": 47457120,
+          "file_name_rva": 47461352,
+          "descriptor_size_bytes": 4223,
+          "descriptor_sha256": "9671ab75391359e9e449a190efdd1026d87775831732ff0fd6f0415daf264856",
+          "consumers": [
+            {
+              "reference_rva": 1630976,
+              "reference_function_rva": 1630976,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1630976,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "valveextensions.proto",
+          "table_rva": 55888848,
+          "descriptor_rva": 47478640,
+          "file_name_rva": 47479824,
+          "descriptor_size_bytes": 1173,
+          "descriptor_sha256": "5ac96dd48498625b3b3ddec53d6e45c541cffb8e850ec19fcfdecec715331120",
+          "consumers": [
+            {
+              "reference_rva": 1631040,
+              "reference_function_rva": 1631040,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1631040,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "steammessages_int.proto",
+          "table_rva": 55889184,
+          "descriptor_rva": 47486800,
+          "file_name_rva": 47495784,
+          "descriptor_size_bytes": 8969,
+          "descriptor_sha256": "accfae4abcb819057a3a27ff275899d54f6e2def72d522c947a4ec4647284003",
+          "consumers": [
+            {
+              "reference_rva": 1630944,
+              "reference_function_rva": 1630944,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1630944,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "steammessages.proto",
+          "table_rva": 55889760,
+          "descriptor_rva": 47440304,
+          "file_name_rva": 47442584,
+          "descriptor_size_bytes": 2270,
+          "descriptor_sha256": "57326a2b8e36b921c6fd8f3faa619385c6138662df78d231b86ec2f944e8b628",
+          "consumers": [
+            {
+              "reference_rva": 1630912,
+              "reference_function_rva": 1630912,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1630912,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "usermessages.proto",
+          "table_rva": 55889856,
+          "descriptor_rva": 47419440,
+          "file_name_rva": 47439520,
+          "descriptor_size_bytes": 19907,
+          "descriptor_sha256": "99e67c53ceca12fc30c3c240ba9f7db2e30071866c43d82a8a85ff42589af270",
+          "consumers": [
+            {
+              "reference_rva": 1631008,
+              "reference_function_rva": 1631008,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                1631008,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "google/protobuf/descriptor.proto",
+          "table_rva": 56192368,
+          "descriptor_rva": 48708976,
+          "file_name_rva": 48715488,
+          "descriptor_size_bytes": 6154,
+          "descriptor_sha256": "11748966496ea645bcf3336f1139a4f76b530992fca8ed291a74159e50ce359d",
+          "consumers": [
+            {
+              "reference_rva": 2062224,
+              "reference_function_rva": 2062224,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                2062224,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "steammessages_steamlearn.steamworkssdk.proto",
+          "table_rva": 56257472,
+          "descriptor_rva": 48959856,
+          "file_name_rva": 48972168,
+          "descriptor_size_bytes": 12296,
+          "descriptor_sha256": "43ba5d7cd21928493eb1a3b7f25c7d90344a8d3d72e64ad7636a05b1adbdcd33",
+          "consumers": [
+            {
+              "reference_rva": 2070896,
+              "reference_function_rva": 2070896,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                2070896,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "steammessages_unified_base.steamworkssdk.proto",
+          "table_rva": 56261264,
+          "descriptor_rva": 48976848,
+          "file_name_rva": 48977472,
+          "descriptor_size_bytes": 610,
+          "descriptor_sha256": "1db5213ef27525b95c67db47a3e3859296dba3bcf1a9e3f6b474faf9d5c64730",
+          "consumers": [
+            {
+              "reference_rva": 2071440,
+              "reference_function_rva": 2071440,
+              "consumer_function_rva": 33924576,
+              "length_load_rva": 33924671,
+              "pointer_load_rva": 33924674,
+              "parse_call_rva": 33924678,
+              "parser_function_rva": 34384480,
+              "call_path_rvas": [
+                2071440,
+                33923104,
+                33924576
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "library_name": "networksystem.dll",
+      "library_sha256": "47d25a7f4f325510614e85089f205336c6d3129369c5e8e5881dc709de94ec0c",
+      "layout": "MsvcProtobufX64",
+      "descriptors": [
+        {
+          "file_name": "google/protobuf/descriptor.proto",
+          "table_rva": 2556144,
+          "descriptor_rva": 2135648,
+          "file_name_rva": 2142160,
+          "descriptor_size_bytes": 6154,
+          "descriptor_sha256": "11748966496ea645bcf3336f1139a4f76b530992fca8ed291a74159e50ce359d",
+          "consumers": [
+            {
+              "reference_rva": 22384,
+              "reference_function_rva": 22384,
+              "consumer_function_rva": 1145088,
+              "length_load_rva": 1145183,
+              "pointer_load_rva": 1145186,
+              "parse_call_rva": 1145190,
+              "parser_function_rva": 1564672,
+              "call_path_rvas": [
+                22384,
+                1143616,
+                1145088
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "networksystem_protomessages.proto",
+          "table_rva": 2569648,
+          "descriptor_rva": 2227216,
+          "file_name_rva": 2226088,
+          "descriptor_size_bytes": 260,
+          "descriptor_sha256": "01ee452431746582e4de3098a0407dc683adfc92a13ef45eed63bf929e6f15ad",
+          "consumers": [
+            {
+              "reference_rva": 5584,
+              "reference_function_rva": 5584,
+              "consumer_function_rva": 1145088,
+              "length_load_rva": 1145183,
+              "pointer_load_rva": 1145186,
+              "parse_call_rva": 1145190,
+              "parser_function_rva": 1564672,
+              "call_path_rvas": [
+                5584,
+                1143616,
+                1145088
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "netmessages.proto",
+          "table_rva": 2569744,
+          "descriptor_rva": 2232848,
+          "file_name_rva": 2227480,
+          "descriptor_size_bytes": 12118,
+          "descriptor_sha256": "d8ba70908b18752f4fe7e409876e34c27fd3d1a9cae9bba714e484176efc54f3",
+          "consumers": [
+            {
+              "reference_rva": 6880,
+              "reference_function_rva": 6880,
+              "consumer_function_rva": 1145088,
+              "length_load_rva": 1145183,
+              "pointer_load_rva": 1145186,
+              "parse_call_rva": 1145190,
+              "parser_function_rva": 1564672,
+              "call_path_rvas": [
+                6880,
+                1143616,
+                1145088
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "network_connection.proto",
+          "table_rva": 2569840,
+          "descriptor_rva": 2258192,
+          "file_name_rva": 2268384,
+          "descriptor_size_bytes": 10188,
+          "descriptor_sha256": "cb841819ae68c344961bfbe3b6d768a8d7c1d2f28f511d5bc31721d04c62b662",
+          "consumers": [
+            {
+              "reference_rva": 6912,
+              "reference_function_rva": 6912,
+              "consumer_function_rva": 1145088,
+              "length_load_rva": 1145183,
+              "pointer_load_rva": 1145186,
+              "parse_call_rva": 1145190,
+              "parser_function_rva": 1564672,
+              "call_path_rvas": [
+                6912,
+                1143616,
+                1145088
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "networkbasetypes.proto",
+          "table_rva": 2569936,
+          "descriptor_rva": 2272896,
+          "file_name_rva": 2268416,
+          "descriptor_size_bytes": 4768,
+          "descriptor_sha256": "311eb995df6831ba0887d8ff0b73a4bdb8309a587ae0297f59684ac491d46dae",
+          "consumers": [
+            {
+              "reference_rva": 7568,
+              "reference_function_rva": 7568,
+              "consumer_function_rva": 1145088,
+              "length_load_rva": 1145183,
+              "pointer_load_rva": 1145186,
+              "parse_call_rva": 1145190,
+              "parser_function_rva": 1564672,
+              "call_path_rvas": [
+                7568,
+                1143616,
+                1145088
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "source2_steam_stats.proto",
+          "table_rva": 2570032,
+          "descriptor_rva": 2280448,
+          "file_name_rva": 2280128,
+          "descriptor_size_bytes": 5702,
+          "descriptor_sha256": "e835a64c3505a48b24c79a05e947e2e3845baa63ada586ca248922f8f228e09a",
+          "consumers": [
+            {
+              "reference_rva": 7904,
+              "reference_function_rva": 7904,
+              "consumer_function_rva": 1145088,
+              "length_load_rva": 1145183,
+              "pointer_load_rva": 1145186,
+              "parse_call_rva": 1145190,
+              "parser_function_rva": 1564672,
+              "call_path_rvas": [
+                7904,
+                1143616,
+                1145088
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "valveextensions.proto",
+          "table_rva": 2570128,
+          "descriptor_rva": 2290528,
+          "file_name_rva": 2290480,
+          "descriptor_size_bytes": 1173,
+          "descriptor_sha256": "5ac96dd48498625b3b3ddec53d6e45c541cffb8e850ec19fcfdecec715331120",
+          "consumers": [
+            {
+              "reference_rva": 7936,
+              "reference_function_rva": 7936,
+              "consumer_function_rva": 1145088,
+              "length_load_rva": 1145183,
+              "pointer_load_rva": 1145186,
+              "parse_call_rva": 1145190,
+              "parser_function_rva": 1564672,
+              "call_path_rvas": [
+                7936,
+                1143616,
+                1145088
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "library_name": "engine2.dll",
+      "library_sha256": "5349c2731489931aa37bbb3af9ba1cce7e2d8724bcb6c1a1b5b01db751839ee4",
+      "layout": "MsvcProtobufX64",
+      "descriptors": [
+        {
+          "file_name": "google/protobuf/descriptor.proto",
+          "table_rva": 5955824,
+          "descriptor_rva": 4693472,
+          "file_name_rva": 4699984,
+          "descriptor_size_bytes": 6154,
+          "descriptor_sha256": "11748966496ea645bcf3336f1139a4f76b530992fca8ed291a74159e50ce359d",
+          "consumers": [
+            {
+              "reference_rva": 110864,
+              "reference_function_rva": 110864,
+              "consumer_function_rva": 2489984,
+              "length_load_rva": 2490079,
+              "pointer_load_rva": 2490082,
+              "parse_call_rva": 2490086,
+              "parser_function_rva": 2685824,
+              "call_path_rvas": [
+                110864,
+                2488816,
+                2489984
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "connectionless_netmessages.proto",
+          "table_rva": 5988304,
+          "descriptor_rva": 5252384,
+          "file_name_rva": 5252032,
+          "descriptor_size_bytes": 614,
+          "descriptor_sha256": "5cf70807bf68b3ad73a487ff8732dbc713a52df0ad5a05c29b759b4c59f4f4c2",
+          "consumers": [
+            {
+              "reference_rva": 64800,
+              "reference_function_rva": 64800,
+              "consumer_function_rva": 2489984,
+              "length_load_rva": 2490079,
+              "pointer_load_rva": 2490082,
+              "parse_call_rva": 2490086,
+              "parser_function_rva": 2685824,
+              "call_path_rvas": [
+                64800,
+                2488816,
+                2489984
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "demo.proto",
+          "table_rva": 5988400,
+          "descriptor_rva": 5259472,
+          "file_name_rva": 5255760,
+          "descriptor_size_bytes": 2924,
+          "descriptor_sha256": "0646be11f53d840a1c47ee0d79300aff6f8a29b3a5f40cf5fd209f63612613dc",
+          "consumers": [
+            {
+              "reference_rva": 65280,
+              "reference_function_rva": 65280,
+              "consumer_function_rva": 2489984,
+              "length_load_rva": 2490079,
+              "pointer_load_rva": 2490082,
+              "parse_call_rva": 2490086,
+              "parser_function_rva": 2685824,
+              "call_path_rvas": [
+                65280,
+                2488816,
+                2489984
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "engine_gcmessages.proto",
+          "table_rva": 5988496,
+          "descriptor_rva": 5262704,
+          "file_name_rva": 5263000,
+          "descriptor_size_bytes": 283,
+          "descriptor_sha256": "5016aa18f8f8b7a10f77aac4280d4f5501d81f4ded20dc899272d7c5409d872e",
+          "consumers": [
+            {
+              "reference_rva": 65328,
+              "reference_function_rva": 65328,
+              "consumer_function_rva": 2489984,
+              "length_load_rva": 2490079,
+              "pointer_load_rva": 2490082,
+              "parse_call_rva": 2490086,
+              "parser_function_rva": 2685824,
+              "call_path_rvas": [
+                65328,
+                2488816,
+                2489984
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "netmessages.proto",
+          "table_rva": 5988592,
+          "descriptor_rva": 5268720,
+          "file_name_rva": 5264320,
+          "descriptor_size_bytes": 12118,
+          "descriptor_sha256": "d8ba70908b18752f4fe7e409876e34c27fd3d1a9cae9bba714e484176efc54f3",
+          "consumers": [
+            {
+              "reference_rva": 66592,
+              "reference_function_rva": 66592,
+              "consumer_function_rva": 2489984,
+              "length_load_rva": 2490079,
+              "pointer_load_rva": 2490082,
+              "parse_call_rva": 2490086,
+              "parser_function_rva": 2685824,
+              "call_path_rvas": [
+                66592,
+                2488816,
+                2489984
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "network_connection.proto",
+          "table_rva": 5988688,
+          "descriptor_rva": 5293920,
+          "file_name_rva": 5293872,
+          "descriptor_size_bytes": 10188,
+          "descriptor_sha256": "cb841819ae68c344961bfbe3b6d768a8d7c1d2f28f511d5bc31721d04c62b662",
+          "consumers": [
+            {
+              "reference_rva": 66624,
+              "reference_function_rva": 66624,
+              "consumer_function_rva": 2489984,
+              "length_load_rva": 2490079,
+              "pointer_load_rva": 2490082,
+              "parse_call_rva": 2490086,
+              "parser_function_rva": 2685824,
+              "call_path_rvas": [
+                66624,
+                2488816,
+                2489984
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "networkbasetypes.proto",
+          "table_rva": 5988784,
+          "descriptor_rva": 5308576,
+          "file_name_rva": 5314488,
+          "descriptor_size_bytes": 4768,
+          "descriptor_sha256": "311eb995df6831ba0887d8ff0b73a4bdb8309a587ae0297f59684ac491d46dae",
+          "consumers": [
+            {
+              "reference_rva": 67280,
+              "reference_function_rva": 67280,
+              "consumer_function_rva": 2489984,
+              "length_load_rva": 2490079,
+              "pointer_load_rva": 2490082,
+              "parse_call_rva": 2490086,
+              "parser_function_rva": 2685824,
+              "call_path_rvas": [
+                67280,
+                2488816,
+                2489984
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "networksystem_protomessages.proto",
+          "table_rva": 5988880,
+          "descriptor_rva": 5316208,
+          "file_name_rva": 5315808,
+          "descriptor_size_bytes": 260,
+          "descriptor_sha256": "01ee452431746582e4de3098a0407dc683adfc92a13ef45eed63bf929e6f15ad",
+          "consumers": [
+            {
+              "reference_rva": 67440,
+              "reference_function_rva": 67440,
+              "consumer_function_rva": 2489984,
+              "length_load_rva": 2490079,
+              "pointer_load_rva": 2490082,
+              "parse_call_rva": 2490086,
+              "parser_function_rva": 2685824,
+              "call_path_rvas": [
+                67440,
+                2488816,
+                2489984
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "source2_steam_stats.proto",
+          "table_rva": 5988976,
+          "descriptor_rva": 5317536,
+          "file_name_rva": 5317208,
+          "descriptor_size_bytes": 5702,
+          "descriptor_sha256": "e835a64c3505a48b24c79a05e947e2e3845baa63ada586ca248922f8f228e09a",
+          "consumers": [
+            {
+              "reference_rva": 67728,
+              "reference_function_rva": 67728,
+              "consumer_function_rva": 2489984,
+              "length_load_rva": 2490079,
+              "pointer_load_rva": 2490082,
+              "parse_call_rva": 2490086,
+              "parser_function_rva": 2685824,
+              "call_path_rvas": [
+                67728,
+                2488816,
+                2489984
+              ]
+            }
+          ]
+        },
+        {
+          "file_name": "valveextensions.proto",
+          "table_rva": 5989072,
+          "descriptor_rva": 5327616,
+          "file_name_rva": 5327568,
+          "descriptor_size_bytes": 1173,
+          "descriptor_sha256": "5ac96dd48498625b3b3ddec53d6e45c541cffb8e850ec19fcfdecec715331120",
+          "consumers": [
+            {
+              "reference_rva": 67760,
+              "reference_function_rva": 67760,
+              "consumer_function_rva": 2489984,
+              "length_load_rva": 2490079,
+              "pointer_load_rva": 2490082,
+              "parse_call_rva": 2490086,
+              "parser_function_rva": 2685824,
+              "call_path_rvas": [
+                67760,
+                2488816,
+                2489984
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

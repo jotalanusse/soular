@@ -1,0 +1,62 @@
+[package]
+name = "soular-app"
+description = "Desktop application for Deadlock (Source 2) demos: replay analysis, scoreboards and versioned hero stats."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[features]
+frame-bench = ["dep:gpui", "dep:gpui-wgpu"]
+history-bench = []
+
+[dependencies]
+async-channel.workspace = true
+chrono.workspace = true
+diesel.workspace = true
+diesel_migrations.workspace = true
+directories.workspace = true
+gpui = { workspace = true, optional = true, features = ["test-support", "bench-support"] }
+gpui-kit.workspace = true
+gpui-wgpu = { workspace = true, optional = true, features = ["test-support"] }
+image.workspace = true
+keyvalues-parser.workspace = true
+libsqlite3-sys.workspace = true
+nvml-wrapper.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+smbios-lib.workspace = true
+soular-analysis.workspace = true
+soular-demo.workspace = true
+soular-game-data = { workspace = true, features = ["generated"] }
+soular-ids.workspace = true
+soular-release.workspace = true
+soular-replay-file.workspace = true
+steamlocate.workspace = true
+sysinfo.workspace = true
+tempfile.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+ureq.workspace = true
+uuid.workspace = true
+
+[build-dependencies]
+image = { workspace = true, features = ["gif", "jpeg", "png", "webp"] }
+soular-game-data.workspace = true
+soular-ids.workspace = true
+soular-release.workspace = true
+soular-store.workspace = true
+usvg.workspace = true
+
+[dev-dependencies]
+gpui = { workspace = true, features = ["test-support", "bench-support"] }
+gpui-kit = { workspace = true, features = ["test-support"] }
+gpui-wgpu = { workspace = true, features = ["test-support"] }
+prost.workspace = true
+soular-corpus.workspace = true
+soular-match-summary.workspace = true
+soular-test-support.workspace = true
+
+[lints]
+workspace = true

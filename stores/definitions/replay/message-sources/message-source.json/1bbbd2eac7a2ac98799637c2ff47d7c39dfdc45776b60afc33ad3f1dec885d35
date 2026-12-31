@@ -1,0 +1,1015 @@
+{
+  "library_name": "networksystem.dll",
+  "library_sha256": "983125264f5a553e8775ce55f36878b6fe881a77f46e90feb0b12e9c6240f01a",
+  "layout": "MsvcNetMessageProtobufX64",
+  "family_sha256": "31e1206184ea11922ad8176d2c4a72da5fbaaad5cf9a405ddbd4a0be2042d463",
+  "family_source_sha256": "86eefc584d5fd7fb17e8ee59d35061b47efc7cbe8c8ecee6b27490625fe241ed",
+  "transport": {
+    "qualification_source_sha256": "3c98f68d10fed0bd519ee03cf9ac0a15783e5eb25fcd7b86c8d4a541a8d891b9",
+    "type_descriptor_rva": 2712448,
+    "vtable_rva": 2332728,
+    "reader_slot": 3,
+    "reader_rva": 927408,
+    "writer_slot": 4,
+    "writer_rva": 928560,
+    "parse_helper_rva": 1251744,
+    "serialize_helper_rva": 1252672
+  },
+  "candidates": [
+    {
+      "message_id": 0,
+      "template_name": ".?AV?$CNetMessagePB@$0A@VCNETMsg_NOP@@$0L@$00$0A@@@",
+      "declared_payload_type": "CNETMsg_NOP",
+      "template_arguments": [
+        {
+          "Integer": 0
+        },
+        {
+          "Type": "CNETMsg_NOP"
+        },
+        {
+          "Integer": 11
+        },
+        {
+          "Integer": 1
+        },
+        {
+          "Integer": 0
+        }
+      ],
+      "rtti": {
+        "type_descriptor_rva": 2712336,
+        "name_rva": 2712352,
+        "hierarchy_rvas": [
+          2397616
+        ],
+        "base_type_names": [
+          ".?AV?$CNetMessagePB@$0A@VCNETMsg_NOP@@$0L@$00$0A@@@",
+          ".?AVCNetMessage@@",
+          ".?AVCNETMsg_NOP@@",
+          ".?AVZeroFieldsBase@internal@protobuf@google@@",
+          ".?AVMessage@protobuf@google@@",
+          ".?AVMessageLite@protobuf@google@@"
+        ],
+        "subobjects": [
+          {
+            "locator_rva": 2397536,
+            "offset_bytes": 0,
+            "constructor_displacement_bytes": 0,
+            "vtable_rva": 2332656,
+            "functions": [
+              936208,
+              820320,
+              820320,
+              937168,
+              937328,
+              41552
+            ]
+          },
+          {
+            "locator_rva": 2397416,
+            "offset_bytes": 48,
+            "constructor_displacement_bytes": 0,
+            "vtable_rva": 2333040,
+            "functions": [
+              945776,
+              1260512,
+              179488,
+              1188688,
+              41568,
+              1260560,
+              1258160,
+              1188672,
+              41584,
+              1188816,
+              41344,
+              1189136,
+              1261760,
+              1263232,
+              41600,
+              193392,
+              193376
+            ]
+          }
+        ]
+      },
+      "id_getter": {
+        "vtable_slot": 5,
+        "function_rva": 41552,
+        "jump_chain_rvas": [
+          41552
+        ],
+        "value": 0
+      },
+      "registrations": [
+        {
+          "function_rva": 937168,
+          "call_rva": 937286,
+          "interface_vtable_offset_bytes": 160,
+          "message_id": 0,
+          "factory_rva": 937536
+        }
+      ],
+      "payload": {
+        "Protobuf": {
+          "type_name": "CNETMsg_NOP",
+          "file_name": "networkbasetypes.proto",
+          "descriptor_sha256": "311eb995df6831ba0887d8ff0b73a4bdb8309a587ae0297f59684ac491d46dae",
+          "descriptor_table_rva": 2569936,
+          "message_indices": [
+            9
+          ],
+          "postorder_index": 10,
+          "factory_rvas": [
+            937536
+          ],
+          "primary_vtable_rva": 2332656,
+          "protobuf_vtable_rva": 2333040,
+          "protobuf_offset_bytes": 48,
+          "proto_getter_rva": 820320,
+          "const_proto_getter_rva": 820320,
+          "type_name_getter_rva": 1260512,
+          "metadata_getter_rva": 193392,
+          "metadata_helper_rva": 1148288,
+          "metadata_consumer_rva": 1148560,
+          "metadata_postorder_rva": 1150240,
+          "metadata_tls_directory_rva": 2354688,
+          "metadata_tls_index_rva": 2760732,
+          "metadata_tls_offset_bytes": 80,
+          "metadata_array_rva": 2765392,
+          "metadata_count": 28
+        }
+      }
+    },
+    {
+      "message_id": 3,
+      "template_name": ".?AV?$CNetMessagePB@$02VCNETMsg_SplitScreenUser@@$0L@$00$0A@@@",
+      "declared_payload_type": "CNETMsg_SplitScreenUser",
+      "template_arguments": [
+        {
+          "Integer": 3
+        },
+        {
+          "Type": "CNETMsg_SplitScreenUser"
+        },
+        {
+          "Integer": 11
+        },
+        {
+          "Integer": 1
+        },
+        {
+          "Integer": 0
+        }
+      ],
+      "rtti": {
+        "type_descriptor_rva": 2711376,
+        "name_rva": 2711392,
+        "hierarchy_rvas": [
+          2396304
+        ],
+        "base_type_names": [
+          ".?AV?$CNetMessagePB@$02VCNETMsg_SplitScreenUser@@$0L@$00$0A@@@",
+          ".?AVCNetMessage@@",
+          ".?AVCNETMsg_SplitScreenUser@@",
+          ".?AVMessage@protobuf@google@@",
+          ".?AVMessageLite@protobuf@google@@"
+        ],
+        "subobjects": [
+          {
+            "locator_rva": 2393960,
+            "offset_bytes": 0,
+            "constructor_displacement_bytes": 0,
+            "vtable_rva": 2315888,
+            "functions": [
+              817936,
+              820320,
+              820320,
+              822544,
+              822704,
+              821808
+            ]
+          },
+          {
+            "locator_rva": 2396840,
+            "offset_bytes": 48,
+            "constructor_displacement_bytes": 0,
+            "vtable_rva": 2317832,
+            "functions": [
+              851492,
+              1260512,
+              179504,
+              42272,
+              41568,
+              1260560,
+              1258160,
+              70624,
+              41696,
+              42304,
+              41344,
+              70448,
+              1261760,
+              1263232,
+              42256,
+              193472,
+              193456
+            ]
+          }
+        ]
+      },
+      "id_getter": {
+        "vtable_slot": 5,
+        "function_rva": 821808,
+        "jump_chain_rvas": [
+          821808
+        ],
+        "value": 3
+      },
+      "registrations": [
+        {
+          "function_rva": 822544,
+          "call_rva": 822665,
+          "interface_vtable_offset_bytes": 160,
+          "message_id": 3,
+          "factory_rva": 835888
+        }
+      ],
+      "payload": {
+        "Protobuf": {
+          "type_name": "CNETMsg_SplitScreenUser",
+          "file_name": "networkbasetypes.proto",
+          "descriptor_sha256": "311eb995df6831ba0887d8ff0b73a4bdb8309a587ae0297f59684ac491d46dae",
+          "descriptor_table_rva": 2569936,
+          "message_indices": [
+            10
+          ],
+          "postorder_index": 11,
+          "factory_rvas": [
+            835888
+          ],
+          "primary_vtable_rva": 2315888,
+          "protobuf_vtable_rva": 2317832,
+          "protobuf_offset_bytes": 48,
+          "proto_getter_rva": 820320,
+          "const_proto_getter_rva": 820320,
+          "type_name_getter_rva": 1260512,
+          "metadata_getter_rva": 193472,
+          "metadata_helper_rva": 1148288,
+          "metadata_consumer_rva": 1148560,
+          "metadata_postorder_rva": 1150240,
+          "metadata_tls_directory_rva": 2354688,
+          "metadata_tls_index_rva": 2760732,
+          "metadata_tls_offset_bytes": 80,
+          "metadata_array_rva": 2765392,
+          "metadata_count": 28
+        }
+      }
+    },
+    {
+      "message_id": 35,
+      "template_name": ".?AV?$CNetMessagePB@$0CD@VCCLCMsg_RconServerDetails@@$0A@$00$0A@@@",
+      "declared_payload_type": "CCLCMsg_RconServerDetails",
+      "template_arguments": [
+        {
+          "Integer": 35
+        },
+        {
+          "Type": "CCLCMsg_RconServerDetails"
+        },
+        {
+          "Integer": 0
+        },
+        {
+          "Integer": 1
+        },
+        {
+          "Integer": 0
+        }
+      ],
+      "rtti": {
+        "type_descriptor_rva": 2712720,
+        "name_rva": 2712736,
+        "hierarchy_rvas": [
+          2399328
+        ],
+        "base_type_names": [
+          ".?AV?$CNetMessagePB@$0CD@VCCLCMsg_RconServerDetails@@$0A@$00$0A@@@",
+          ".?AVCNetMessage@@",
+          ".?AVCCLCMsg_RconServerDetails@@",
+          ".?AVMessage@protobuf@google@@",
+          ".?AVMessageLite@protobuf@google@@"
+        ],
+        "subobjects": [
+          {
+            "locator_rva": 2399024,
+            "offset_bytes": 0,
+            "constructor_displacement_bytes": 0,
+            "vtable_rva": 2336320,
+            "functions": [
+              1035904,
+              820320,
+              820320,
+              1049408,
+              1049568,
+              1046816
+            ]
+          },
+          {
+            "locator_rva": 2398960,
+            "offset_bytes": 48,
+            "constructor_displacement_bytes": 0,
+            "vtable_rva": 2336400,
+            "functions": [
+              1086260,
+              1260512,
+              46480,
+              70752,
+              41568,
+              1260560,
+              1258160,
+              71296,
+              41696,
+              70816,
+              41344,
+              71184,
+              1261760,
+              1263232,
+              42256,
+              73168,
+              73152
+            ]
+          }
+        ]
+      },
+      "id_getter": {
+        "vtable_slot": 5,
+        "function_rva": 1046816,
+        "jump_chain_rvas": [
+          1046816
+        ],
+        "value": 35
+      },
+      "registrations": [
+        {
+          "function_rva": 1049408,
+          "call_rva": 1049526,
+          "interface_vtable_offset_bytes": 160,
+          "message_id": 35,
+          "factory_rva": 1059616
+        }
+      ],
+      "payload": {
+        "Protobuf": {
+          "type_name": "CCLCMsg_RconServerDetails",
+          "file_name": "netmessages.proto",
+          "descriptor_sha256": "d8ba70908b18752f4fe7e409876e34c27fd3d1a9cae9bba714e484176efc54f3",
+          "descriptor_table_rva": 2569744,
+          "message_indices": [
+            13
+          ],
+          "postorder_index": 13,
+          "factory_rvas": [
+            1059616
+          ],
+          "primary_vtable_rva": 2336320,
+          "protobuf_vtable_rva": 2336400,
+          "protobuf_offset_bytes": 48,
+          "proto_getter_rva": 820320,
+          "const_proto_getter_rva": 820320,
+          "type_name_getter_rva": 1260512,
+          "metadata_getter_rva": 73168,
+          "metadata_helper_rva": 1148288,
+          "metadata_consumer_rva": 1148560,
+          "metadata_postorder_rva": 1150240,
+          "metadata_tls_directory_rva": 2354688,
+          "metadata_tls_index_rva": 2760732,
+          "metadata_tls_offset_bytes": 80,
+          "metadata_array_rva": 2764144,
+          "metadata_count": 77
+        }
+      }
+    },
+    {
+      "message_id": 1073741824,
+      "template_name": ".?AV?$CNetMessagePB@$0EAAAAAAA@VNetMessagePacketStart@@$0L@$00$0A@@@",
+      "declared_payload_type": "NetMessagePacketStart",
+      "template_arguments": [
+        {
+          "Integer": 1073741824
+        },
+        {
+          "Type": "NetMessagePacketStart"
+        },
+        {
+          "Integer": 11
+        },
+        {
+          "Integer": 1
+        },
+        {
+          "Integer": 0
+        }
+      ],
+      "rtti": {
+        "type_descriptor_rva": 2711664,
+        "name_rva": 2711680,
+        "hierarchy_rvas": [
+          2394680
+        ],
+        "base_type_names": [
+          ".?AV?$CNetMessagePB@$0EAAAAAAA@VNetMessagePacketStart@@$0L@$00$0A@@@",
+          ".?AVCNetMessage@@",
+          ".?AVNetMessagePacketStart@@",
+          ".?AVZeroFieldsBase@internal@protobuf@google@@",
+          ".?AVMessage@protobuf@google@@",
+          ".?AVMessageLite@protobuf@google@@"
+        ],
+        "subobjects": [
+          {
+            "locator_rva": 2395504,
+            "offset_bytes": 48,
+            "constructor_displacement_bytes": 0,
+            "vtable_rva": 2317216,
+            "functions": [
+              851516,
+              1260512,
+              41744,
+              1188688,
+              41568,
+              1260560,
+              1258160,
+              1188672,
+              41584,
+              1188816,
+              41344,
+              1189136,
+              1261760,
+              1263232,
+              41600,
+              44240,
+              44224
+            ]
+          },
+          {
+            "locator_rva": 2396120,
+            "offset_bytes": 0,
+            "constructor_displacement_bytes": 0,
+            "vtable_rva": 2317632,
+            "functions": [
+              794176,
+              820320,
+              820320,
+              830144,
+              830304,
+              820336
+            ]
+          }
+        ]
+      },
+      "id_getter": {
+        "vtable_slot": 5,
+        "function_rva": 820336,
+        "jump_chain_rvas": [
+          820336
+        ],
+        "value": 1073741824
+      },
+      "registrations": [
+        {
+          "function_rva": 830144,
+          "call_rva": 830265,
+          "interface_vtable_offset_bytes": 160,
+          "message_id": 1073741824,
+          "factory_rva": 835600
+        }
+      ],
+      "payload": {
+        "Protobuf": {
+          "type_name": "NetMessagePacketStart",
+          "file_name": "networksystem_protomessages.proto",
+          "descriptor_sha256": "01ee452431746582e4de3098a0407dc683adfc92a13ef45eed63bf929e6f15ad",
+          "descriptor_table_rva": 2569648,
+          "message_indices": [
+            3
+          ],
+          "postorder_index": 3,
+          "factory_rvas": [
+            835600
+          ],
+          "primary_vtable_rva": 2317632,
+          "protobuf_vtable_rva": 2317216,
+          "protobuf_offset_bytes": 48,
+          "proto_getter_rva": 820320,
+          "const_proto_getter_rva": 820320,
+          "type_name_getter_rva": 1260512,
+          "metadata_getter_rva": 44240,
+          "metadata_helper_rva": 1148288,
+          "metadata_consumer_rva": 1148560,
+          "metadata_postorder_rva": 1150240,
+          "metadata_tls_directory_rva": 2354688,
+          "metadata_tls_index_rva": 2760732,
+          "metadata_tls_offset_bytes": 80,
+          "metadata_array_rva": 2763968,
+          "metadata_count": 5
+        }
+      }
+    },
+    {
+      "message_id": 1073741825,
+      "template_name": ".?AV?$CNetMessagePB@$0EAAAAAAB@VNetMessagePacketEnd@@$0L@$00$0A@@@",
+      "declared_payload_type": "NetMessagePacketEnd",
+      "template_arguments": [
+        {
+          "Integer": 1073741825
+        },
+        {
+          "Type": "NetMessagePacketEnd"
+        },
+        {
+          "Integer": 11
+        },
+        {
+          "Integer": 1
+        },
+        {
+          "Integer": 0
+        }
+      ],
+      "rtti": {
+        "type_descriptor_rva": 2711792,
+        "name_rva": 2711808,
+        "hierarchy_rvas": [
+          2395952
+        ],
+        "base_type_names": [
+          ".?AV?$CNetMessagePB@$0EAAAAAAB@VNetMessagePacketEnd@@$0L@$00$0A@@@",
+          ".?AVCNetMessage@@",
+          ".?AVNetMessagePacketEnd@@",
+          ".?AVZeroFieldsBase@internal@protobuf@google@@",
+          ".?AVMessage@protobuf@google@@",
+          ".?AVMessageLite@protobuf@google@@"
+        ],
+        "subobjects": [
+          {
+            "locator_rva": 2395464,
+            "offset_bytes": 48,
+            "constructor_displacement_bytes": 0,
+            "vtable_rva": 2315744,
+            "functions": [
+              851504,
+              1260512,
+              41760,
+              1188688,
+              41568,
+              1260560,
+              1258160,
+              1188672,
+              41584,
+              1188816,
+              41344,
+              1189136,
+              1261760,
+              1263232,
+              41600,
+              44320,
+              44304
+            ]
+          },
+          {
+            "locator_rva": 2394784,
+            "offset_bytes": 0,
+            "constructor_displacement_bytes": 0,
+            "vtable_rva": 2325344,
+            "functions": [
+              794272,
+              820320,
+              820320,
+              830512,
+              830672,
+              820304
+            ]
+          }
+        ]
+      },
+      "id_getter": {
+        "vtable_slot": 5,
+        "function_rva": 820304,
+        "jump_chain_rvas": [
+          820304
+        ],
+        "value": 1073741825
+      },
+      "registrations": [
+        {
+          "function_rva": 830512,
+          "call_rva": 830633,
+          "interface_vtable_offset_bytes": 160,
+          "message_id": 1073741825,
+          "factory_rva": 835472
+        }
+      ],
+      "payload": {
+        "Protobuf": {
+          "type_name": "NetMessagePacketEnd",
+          "file_name": "networksystem_protomessages.proto",
+          "descriptor_sha256": "01ee452431746582e4de3098a0407dc683adfc92a13ef45eed63bf929e6f15ad",
+          "descriptor_table_rva": 2569648,
+          "message_indices": [
+            4
+          ],
+          "postorder_index": 4,
+          "factory_rvas": [
+            835472
+          ],
+          "primary_vtable_rva": 2325344,
+          "protobuf_vtable_rva": 2315744,
+          "protobuf_offset_bytes": 48,
+          "proto_getter_rva": 820320,
+          "const_proto_getter_rva": 820320,
+          "type_name_getter_rva": 1260512,
+          "metadata_getter_rva": 44320,
+          "metadata_helper_rva": 1148288,
+          "metadata_consumer_rva": 1148560,
+          "metadata_postorder_rva": 1150240,
+          "metadata_tls_directory_rva": 2354688,
+          "metadata_tls_index_rva": 2760732,
+          "metadata_tls_offset_bytes": 80,
+          "metadata_array_rva": 2763968,
+          "metadata_count": 5
+        }
+      }
+    },
+    {
+      "message_id": 4294967295,
+      "template_name": ".?AV?$CNetMessagePB@$0?0VNetMessageConnectionClosed@@$0L@$00$0A@@@",
+      "declared_payload_type": "NetMessageConnectionClosed",
+      "template_arguments": [
+        {
+          "Integer": -1
+        },
+        {
+          "Type": "NetMessageConnectionClosed"
+        },
+        {
+          "Integer": 11
+        },
+        {
+          "Integer": 1
+        },
+        {
+          "Integer": 0
+        }
+      ],
+      "rtti": {
+        "type_descriptor_rva": 2711920,
+        "name_rva": 2711936,
+        "hierarchy_rvas": [
+          2394416
+        ],
+        "base_type_names": [
+          ".?AV?$CNetMessagePB@$0?0VNetMessageConnectionClosed@@$0L@$00$0A@@@",
+          ".?AVCNetMessage@@",
+          ".?AVNetMessageConnectionClosed@@",
+          ".?AVMessage@protobuf@google@@",
+          ".?AVMessageLite@protobuf@google@@"
+        ],
+        "subobjects": [
+          {
+            "locator_rva": 2396800,
+            "offset_bytes": 0,
+            "constructor_displacement_bytes": 0,
+            "vtable_rva": 2316872,
+            "functions": [
+              772224,
+              820320,
+              820320,
+              829248,
+              829408,
+              820352
+            ]
+          },
+          {
+            "locator_rva": 2395032,
+            "offset_bytes": 48,
+            "constructor_displacement_bytes": 0,
+            "vtable_rva": 2317072,
+            "functions": [
+              851528,
+              1260512,
+              41712,
+              43040,
+              41568,
+              1260560,
+              1258160,
+              43808,
+              41696,
+              43104,
+              41344,
+              43584,
+              1261760,
+              1263232,
+              42256,
+              44080,
+              43920
+            ]
+          }
+        ]
+      },
+      "id_getter": {
+        "vtable_slot": 5,
+        "function_rva": 820352,
+        "jump_chain_rvas": [
+          820352
+        ],
+        "value": 4294967295
+      },
+      "registrations": [
+        {
+          "function_rva": 829248,
+          "call_rva": 829369,
+          "interface_vtable_offset_bytes": 160,
+          "message_id": 4294967295,
+          "factory_rva": 831808
+        }
+      ],
+      "payload": {
+        "Protobuf": {
+          "type_name": "NetMessageConnectionClosed",
+          "file_name": "networksystem_protomessages.proto",
+          "descriptor_sha256": "01ee452431746582e4de3098a0407dc683adfc92a13ef45eed63bf929e6f15ad",
+          "descriptor_table_rva": 2569648,
+          "message_indices": [
+            1
+          ],
+          "postorder_index": 1,
+          "factory_rvas": [
+            831808
+          ],
+          "primary_vtable_rva": 2316872,
+          "protobuf_vtable_rva": 2317072,
+          "protobuf_offset_bytes": 48,
+          "proto_getter_rva": 820320,
+          "const_proto_getter_rva": 820320,
+          "type_name_getter_rva": 1260512,
+          "metadata_getter_rva": 44080,
+          "metadata_helper_rva": 1148288,
+          "metadata_consumer_rva": 1148560,
+          "metadata_postorder_rva": 1150240,
+          "metadata_tls_directory_rva": 2354688,
+          "metadata_tls_index_rva": 2760732,
+          "metadata_tls_offset_bytes": 80,
+          "metadata_array_rva": 2763968,
+          "metadata_count": 5
+        }
+      }
+    },
+    {
+      "message_id": 4294967295,
+      "template_name": ".?AV?$CNetMessagePB@$0?0VNetMessageConnectionCrashed@@$0L@$00$0A@@@",
+      "declared_payload_type": "NetMessageConnectionCrashed",
+      "template_arguments": [
+        {
+          "Integer": -1
+        },
+        {
+          "Type": "NetMessageConnectionCrashed"
+        },
+        {
+          "Integer": 11
+        },
+        {
+          "Integer": 1
+        },
+        {
+          "Integer": 0
+        }
+      ],
+      "rtti": {
+        "type_descriptor_rva": 2712112,
+        "name_rva": 2712128,
+        "hierarchy_rvas": [
+          2396096
+        ],
+        "base_type_names": [
+          ".?AV?$CNetMessagePB@$0?0VNetMessageConnectionCrashed@@$0L@$00$0A@@@",
+          ".?AVCNetMessage@@",
+          ".?AVNetMessageConnectionCrashed@@",
+          ".?AVMessage@protobuf@google@@",
+          ".?AVMessageLite@protobuf@google@@"
+        ],
+        "subobjects": [
+          {
+            "locator_rva": 2395976,
+            "offset_bytes": 48,
+            "constructor_displacement_bytes": 0,
+            "vtable_rva": 2315944,
+            "functions": [
+              851540,
+              1260512,
+              41728,
+              43040,
+              41568,
+              1260560,
+              1258160,
+              43808,
+              41696,
+              43104,
+              41344,
+              43584,
+              1261760,
+              1263232,
+              42256,
+              44160,
+              44144
+            ]
+          },
+          {
+            "locator_rva": 2396448,
+            "offset_bytes": 0,
+            "constructor_displacement_bytes": 0,
+            "vtable_rva": 2316088,
+            "functions": [
+              790352,
+              820320,
+              820320,
+              829696,
+              829856,
+              820352
+            ]
+          }
+        ]
+      },
+      "id_getter": {
+        "vtable_slot": 5,
+        "function_rva": 820352,
+        "jump_chain_rvas": [
+          820352
+        ],
+        "value": 4294967295
+      },
+      "registrations": [
+        {
+          "function_rva": 829696,
+          "call_rva": 829817,
+          "interface_vtable_offset_bytes": 160,
+          "message_id": 4294967295,
+          "factory_rva": 835728
+        }
+      ],
+      "payload": {
+        "Protobuf": {
+          "type_name": "NetMessageConnectionCrashed",
+          "file_name": "networksystem_protomessages.proto",
+          "descriptor_sha256": "01ee452431746582e4de3098a0407dc683adfc92a13ef45eed63bf929e6f15ad",
+          "descriptor_table_rva": 2569648,
+          "message_indices": [
+            2
+          ],
+          "postorder_index": 2,
+          "factory_rvas": [
+            835728
+          ],
+          "primary_vtable_rva": 2316088,
+          "protobuf_vtable_rva": 2315944,
+          "protobuf_offset_bytes": 48,
+          "proto_getter_rva": 820320,
+          "const_proto_getter_rva": 820320,
+          "type_name_getter_rva": 1260512,
+          "metadata_getter_rva": 44160,
+          "metadata_helper_rva": 1148288,
+          "metadata_consumer_rva": 1148560,
+          "metadata_postorder_rva": 1150240,
+          "metadata_tls_directory_rva": 2354688,
+          "metadata_tls_index_rva": 2760732,
+          "metadata_tls_offset_bytes": 80,
+          "metadata_array_rva": 2763968,
+          "metadata_count": 5
+        }
+      }
+    },
+    {
+      "message_id": 4294967295,
+      "template_name": ".?AV?$CNetMessagePB@$0?0VNetMessageSplitscreenUserChanged@@$0L@$00$0A@@@",
+      "declared_payload_type": "NetMessageSplitscreenUserChanged",
+      "template_arguments": [
+        {
+          "Integer": -1
+        },
+        {
+          "Type": "NetMessageSplitscreenUserChanged"
+        },
+        {
+          "Integer": 11
+        },
+        {
+          "Integer": 1
+        },
+        {
+          "Integer": 0
+        }
+      ],
+      "rtti": {
+        "type_descriptor_rva": 2711456,
+        "name_rva": 2711472,
+        "hierarchy_rvas": [
+          2396528
+        ],
+        "base_type_names": [
+          ".?AV?$CNetMessagePB@$0?0VNetMessageSplitscreenUserChanged@@$0L@$00$0A@@@",
+          ".?AVCNetMessage@@",
+          ".?AVNetMessageSplitscreenUserChanged@@",
+          ".?AVMessage@protobuf@google@@",
+          ".?AVMessageLite@protobuf@google@@"
+        ],
+        "subobjects": [
+          {
+            "locator_rva": 2393920,
+            "offset_bytes": 0,
+            "constructor_displacement_bytes": 0,
+            "vtable_rva": 2317360,
+            "functions": [
+              817760,
+              820320,
+              820320,
+              828864,
+              829024,
+              820352
+            ]
+          },
+          {
+            "locator_rva": 2393696,
+            "offset_bytes": 48,
+            "constructor_displacement_bytes": 0,
+            "vtable_rva": 2317432,
+            "functions": [
+              851480,
+              1260512,
+              41680,
+              42272,
+              41568,
+              1260560,
+              1258160,
+              42864,
+              41696,
+              42304,
+              41344,
+              42688,
+              1261760,
+              1263232,
+              42256,
+              42976,
+              42912
+            ]
+          }
+        ]
+      },
+      "id_getter": {
+        "vtable_slot": 5,
+        "function_rva": 820352,
+        "jump_chain_rvas": [
+          820352
+        ],
+        "value": 4294967295
+      },
+      "registrations": [
+        {
+          "function_rva": 828864,
+          "call_rva": 828985,
+          "interface_vtable_offset_bytes": 160,
+          "message_id": 4294967295,
+          "factory_rva": 831968
+        }
+      ],
+      "payload": {
+        "Protobuf": {
+          "type_name": "NetMessageSplitscreenUserChanged",
+          "file_name": "networksystem_protomessages.proto",
+          "descriptor_sha256": "01ee452431746582e4de3098a0407dc683adfc92a13ef45eed63bf929e6f15ad",
+          "descriptor_table_rva": 2569648,
+          "message_indices": [
+            0
+          ],
+          "postorder_index": 0,
+          "factory_rvas": [
+            831968
+          ],
+          "primary_vtable_rva": 2317360,
+          "protobuf_vtable_rva": 2317432,
+          "protobuf_offset_bytes": 48,
+          "proto_getter_rva": 820320,
+          "const_proto_getter_rva": 820320,
+          "type_name_getter_rva": 1260512,
+          "metadata_getter_rva": 42976,
+          "metadata_helper_rva": 1148288,
+          "metadata_consumer_rva": 1148560,
+          "metadata_postorder_rva": 1150240,
+          "metadata_tls_directory_rva": 2354688,
+          "metadata_tls_index_rva": 2760732,
+          "metadata_tls_offset_bytes": 80,
+          "metadata_array_rva": 2763968,
+          "metadata_count": 5
+        }
+      }
+    }
+  ]
+}

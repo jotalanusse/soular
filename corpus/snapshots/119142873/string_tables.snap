@@ -1,0 +1,147 @@
+---
+source: crates/inspect/tests/inspect/snapshots.rs
+description: soular-inspect string-tables 119142873.dem
+---
+{
+  "data": {
+    "items": [
+      {
+        "created_row_count": 1,
+        "message_count": 1,
+        "row_count": 1,
+        "table_id": 0,
+        "table_name": "genericprecache",
+        "total_value_size_bytes": 1,
+        "updated_row_count": 0
+      },
+      {
+        "created_row_count": 210,
+        "message_count": 73,
+        "row_count": 210,
+        "table_id": 1,
+        "table_name": "instancebaseline",
+        "total_value_size_bytes": 38745,
+        "updated_row_count": 0
+      },
+      {
+        "created_row_count": 64,
+        "message_count": 7,
+        "row_count": 64,
+        "table_id": 2,
+        "table_name": "userinfo",
+        "total_value_size_bytes": 42,
+        "updated_row_count": 16
+      },
+      {
+        "created_row_count": 1,
+        "message_count": 1,
+        "row_count": 1,
+        "table_id": 3,
+        "table_name": "server_query_info",
+        "total_value_size_bytes": 4,
+        "updated_row_count": 0
+      },
+      {
+        "created_row_count": 775,
+        "message_count": 103,
+        "row_count": 775,
+        "table_id": 4,
+        "table_name": "EntityNames",
+        "total_value_size_bytes": 0,
+        "updated_row_count": 0
+      },
+      {
+        "created_row_count": 5,
+        "message_count": 1,
+        "row_count": 5,
+        "table_id": 5,
+        "table_name": "EffectDispatch",
+        "total_value_size_bytes": 0,
+        "updated_row_count": 0
+      },
+      {
+        "created_row_count": 0,
+        "message_count": 0,
+        "row_count": 0,
+        "table_id": 6,
+        "table_name": "VguiScreen",
+        "total_value_size_bytes": 0,
+        "updated_row_count": 0
+      },
+      {
+        "created_row_count": 0,
+        "message_count": 0,
+        "row_count": 0,
+        "table_id": 7,
+        "table_name": "InfoPanel",
+        "total_value_size_bytes": 0,
+        "updated_row_count": 0
+      },
+      {
+        "created_row_count": 1,
+        "message_count": 1,
+        "row_count": 1,
+        "table_id": 8,
+        "table_name": "Scenes",
+        "total_value_size_bytes": 0,
+        "updated_row_count": 0
+      },
+      {
+        "created_row_count": 14,
+        "message_count": 1,
+        "row_count": 14,
+        "table_id": 9,
+        "table_name": "AnimTaskTypes",
+        "total_value_size_bytes": 0,
+        "updated_row_count": 0
+      },
+      {
+        "created_row_count": 83,
+        "message_count": 18,
+        "row_count": 83,
+        "table_id": 10,
+        "table_name": "AnimAssetData",
+        "total_value_size_bytes": 260767,
+        "updated_row_count": 0
+      },
+      {
+        "created_row_count": 1839,
+        "message_count": 131534,
+        "row_count": 1839,
+        "table_id": 11,
+        "table_name": "ActiveModifiers",
+        "total_value_size_bytes": 58270,
+        "updated_row_count": 429398
+      },
+      {
+        "created_row_count": 0,
+        "message_count": 0,
+        "row_count": 0,
+        "table_id": 12,
+        "table_name": "ResponseKeys",
+        "total_value_size_bytes": 0,
+        "updated_row_count": 0
+      },
+      {
+        "created_row_count": 119,
+        "message_count": 99,
+        "row_count": 119,
+        "table_id": 13,
+        "table_name": "CombatLogNames",
+        "total_value_size_bytes": 0,
+        "updated_row_count": 0
+      }
+    ],
+    "last_tick": 168419,
+    "limit": 100,
+    "offset": 0,
+    "returned": 14,
+    "row_change_count": 432526,
+    "seen_slot_count": 13,
+    "total_matching": 14,
+    "view": "summary"
+  },
+  "game_version": 6794,
+  "soular_version": "[soular_version]",
+  "subcommand": "string-tables"
+}

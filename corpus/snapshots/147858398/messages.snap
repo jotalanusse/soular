@@ -1,0 +1,473 @@
+---
+source: crates/inspect/tests/inspect/snapshots.rs
+description: soular-inspect messages 147858398.dem
+---
+{
+  "data": {
+    "distinct_message_id_count": 57,
+    "message_count": 2899530,
+    "messages": [
+      {
+        "family": "net",
+        "message_count": 117346,
+        "message_id": 4,
+        "size_bytes": 1514078,
+        "type_name": "CNETMsg_Tick",
+        "value_name": "net_Tick"
+      },
+      {
+        "family": "net",
+        "message_count": 1,
+        "message_id": 6,
+        "size_bytes": 151,
+        "type_name": "CNETMsg_SetConVar",
+        "value_name": "net_SetConVar"
+      },
+      {
+        "family": "net",
+        "message_count": 3,
+        "message_id": 7,
+        "size_bytes": 18,
+        "type_name": "CNETMsg_SignonState",
+        "value_name": "net_SignonState"
+      },
+      {
+        "family": "net",
+        "message_count": 8,
+        "message_id": 8,
+        "size_bytes": 41132,
+        "type_name": "CNETMsg_SpawnGroup_Load",
+        "value_name": "net_SpawnGroup_Load"
+      },
+      {
+        "family": "net",
+        "message_count": 2,
+        "message_id": 9,
+        "size_bytes": 188,
+        "type_name": "CNETMsg_SpawnGroup_ManifestUpdate",
+        "value_name": "net_SpawnGroup_ManifestUpdate"
+      },
+      {
+        "family": "net",
+        "message_count": 4,
+        "message_id": 11,
+        "size_bytes": 28,
+        "type_name": "CNETMsg_SpawnGroup_SetCreationTick",
+        "value_name": "net_SpawnGroup_SetCreationTick"
+      },
+      {
+        "family": "server",
+        "message_count": 1,
+        "message_id": 40,
+        "size_bytes": 22338,
+        "type_name": "CSVCMsg_ServerInfo",
+        "value_name": "svc_ServerInfo"
+      },
+      {
+        "family": "server",
+        "message_count": 1,
+        "message_id": 42,
+        "size_bytes": 2,
+        "type_name": "CSVCMsg_ClassInfo",
+        "value_name": "svc_ClassInfo"
+      },
+      {
+        "family": "server",
+        "message_count": 14,
+        "message_id": 44,
+        "size_bytes": 77133,
+        "type_name": "CSVCMsg_CreateStringTable",
+        "value_name": "svc_CreateStringTable"
+      },
+      {
+        "family": "server",
+        "message_count": 90810,
+        "message_id": 45,
+        "size_bytes": 11513884,
+        "type_name": "CSVCMsg_UpdateStringTable",
+        "value_name": "svc_UpdateStringTable"
+      },
+      {
+        "family": "server",
+        "message_count": 1,
+        "message_id": 46,
+        "size_bytes": 16,
+        "type_name": "CSVCMsg_VoiceInit",
+        "value_name": "svc_VoiceInit"
+      },
+      {
+        "family": "server",
+        "message_count": 1,
+        "message_id": 51,
+        "size_bytes": 7,
+        "type_name": "CSVCMsg_ClearAllStringTables",
+        "value_name": "svc_ClearAllStringTables"
+      },
+      {
+        "family": "server",
+        "message_count": 117345,
+        "message_id": 55,
+        "size_bytes": 161724667,
+        "type_name": "CSVCMsg_PacketEntities",
+        "value_name": "svc_PacketEntities"
+      },
+      {
+        "family": "server",
+        "message_count": 1383537,
+        "message_id": 76,
+        "size_bytes": 76372825,
+        "type_name": "CSVCMsg_UserCommands",
+        "value_name": "svc_UserCmds"
+      },
+      {
+        "family": "user_message",
+        "message_count": 661825,
+        "message_id": 145,
+        "size_bytes": 16109633,
+        "type_name": "CUserMsg_ParticleManager",
+        "value_name": "UM_ParticleManager"
+      },
+      {
+        "family": "user_message",
+        "message_count": 1077,
+        "message_id": 166,
+        "size_bytes": 77420,
+        "type_name": "CUserMessage_PlayResponseConditional",
+        "value_name": "UM_PlayResponseConditional"
+      },
+      {
+        "family": "game_event",
+        "message_count": 1,
+        "message_id": 205,
+        "size_bytes": 11056,
+        "type_name": "CMsgSource1LegacyGameEventList",
+        "value_name": "GE_Source1LegacyGameEventList"
+      },
+      {
+        "family": "game_event",
+        "message_count": 97,
+        "message_id": 207,
+        "size_bytes": 17552,
+        "type_name": "CMsgSource1LegacyGameEvent",
+        "value_name": "GE_Source1LegacyGameEvent"
+      },
+      {
+        "family": "game_event",
+        "message_count": 125541,
+        "message_id": 208,
+        "size_bytes": 8784340,
+        "type_name": "CMsgSosStartSoundEvent",
+        "value_name": "GE_SosStartSoundEvent"
+      },
+      {
+        "family": "game_event",
+        "message_count": 4348,
+        "message_id": 209,
+        "size_bytes": 17065,
+        "type_name": "CMsgSosStopSoundEvent",
+        "value_name": "GE_SosStopSoundEvent"
+      },
+      {
+        "family": "game_event",
+        "message_count": 8304,
+        "message_id": 210,
+        "size_bytes": 300104,
+        "type_name": "CMsgSosSetSoundEventParams",
+        "value_name": "GE_SosSetSoundEventParams"
+      },
+      {
+        "family": "game_event",
+        "message_count": 836,
+        "message_id": 212,
+        "size_bytes": 5852,
+        "type_name": "CMsgSosStopSoundEventHash",
+        "value_name": "GE_SosStopSoundEventHash"
+      },
+      {
+        "family": "game_event",
+        "message_count": 2,
+        "message_id": 213,
+        "size_bytes": 46,
+        "type_name": "CMsgClothStiffenAnimEvent",
+        "value_name": "GE_ClothStiffenAnimEvent"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 52001,
+        "message_id": 300,
+        "size_bytes": 5946350,
+        "type_name": "CCitadelUserMessage_Damage",
+        "value_name": "k_EUserMsg_Damage"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 319,
+        "message_id": 303,
+        "size_bytes": 19757,
+        "type_name": "CCitadelUserMsg_MapPing",
+        "value_name": "k_EUserMsg_MapPing"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 63059,
+        "message_id": 308,
+        "size_bytes": 1943729,
+        "type_name": "CCitadelUserMsg_TriggerDamageFlash",
+        "value_name": "k_EUserMsg_TriggerDamageFlash"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 293,
+        "message_id": 309,
+        "size_bytes": 2909,
+        "type_name": "CCitadelUserMsg_AbilitiesChanged",
+        "value_name": "k_EUserMsg_AbilitiesChanged"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 44,
+        "message_id": 312,
+        "size_bytes": 2745,
+        "type_name": "CCitadelUserMsg_PingWheel",
+        "value_name": "k_EUserMsg_ChatWheel"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 15,
+        "message_id": 314,
+        "size_bytes": 305,
+        "type_name": "CCitadelUserMsg_ChatMsg",
+        "value_name": "k_EUserMsg_ChatMsg"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 1,
+        "message_id": 316,
+        "size_bytes": 174330,
+        "type_name": "CCitadelUserMsg_PostMatchDetails",
+        "value_name": "k_EUserMsg_PostMatchDetails"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 12,
+        "message_id": 317,
+        "size_bytes": 64,
+        "type_name": null,
+        "value_name": "k_EUserMsg_ChatEvent"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 91,
+        "message_id": 319,
+        "size_bytes": 2393,
+        "type_name": "CCitadelUserMsg_HeroKilled",
+        "value_name": "k_EUserMsg_HeroKilled"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 147166,
+        "message_id": 326,
+        "size_bytes": 2698391,
+        "type_name": "CCitadelUserMsg_CameraController",
+        "value_name": "k_EUserMsg_CameraController"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 107,
+        "message_id": 332,
+        "size_bytes": 3103,
+        "type_name": "CCitadelUserMsg_PostProcessingAnim",
+        "value_name": "k_EUserMsg_PostProcessingAnim"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 470,
+        "message_id": 338,
+        "size_bytes": 8697,
+        "type_name": "CCitadelUserMsg_AbilityNotify",
+        "value_name": "k_EUserMsg_AbilityNotify"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 57588,
+        "message_id": 340,
+        "size_bytes": 6489924,
+        "type_name": "CCitadelUserMsg_ParticipantStartSoundEvent",
+        "value_name": "k_EUserMsg_ParticipantStartSoundEvent"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 111,
+        "message_id": 341,
+        "size_bytes": 853,
+        "type_name": "CCitadelUserMsg_ParticipantStopSoundEvent",
+        "value_name": "k_EUserMsg_ParticipantStopSoundEvent"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 23413,
+        "message_id": 345,
+        "size_bytes": 599001,
+        "type_name": "CCitadelUserMsg_CurrencyChanged",
+        "value_name": "k_EUserMsg_CurrencyChanged"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 1,
+        "message_id": 346,
+        "size_bytes": 2,
+        "type_name": "CCitadelUserMessage_GameOver",
+        "value_name": "k_EUserMsg_GameOver"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 21,
+        "message_id": 347,
+        "size_bytes": 989,
+        "type_name": "CCitadelUserMsg_BossKilled",
+        "value_name": "k_EUserMsg_BossKilled"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 204,
+        "message_id": 348,
+        "size_bytes": 1790,
+        "type_name": "CCitadelUserMsg_BossDamaged",
+        "value_name": "k_EUserMsg_BossDamaged"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 2,
+        "message_id": 349,
+        "size_bytes": 0,
+        "type_name": "CCitadelUserMsg_MidBossSpawned",
+        "value_name": "k_EUserMsg_MidBossSpawned"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 13,
+        "message_id": 350,
+        "size_bytes": 129,
+        "type_name": "CCitadelUserMsg_RejuvStatus",
+        "value_name": "k_EUserMsg_RejuvStatus"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 131,
+        "message_id": 351,
+        "size_bytes": 1092,
+        "type_name": "CCitadelUserMsg_KillStreak",
+        "value_name": "k_EUserMsg_KillStreak"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 14,
+        "message_id": 352,
+        "size_bytes": 182,
+        "type_name": "CCitadelUserMsg_TeamMsg",
+        "value_name": "k_EUserMsg_TeamMsg"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 93,
+        "message_id": 353,
+        "size_bytes": 1107,
+        "type_name": "CCitadelUserMsg_PlayerRespawned",
+        "value_name": "k_EUserMsg_PlayerRespawned"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 4,
+        "message_id": 356,
+        "size_bytes": 16,
+        "type_name": "CCitadelUserMsg_FlexSlotUnlocked",
+        "value_name": "k_EUserMsg_FlexSlotUnlocked"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 12,
+        "message_id": 358,
+        "size_bytes": 24,
+        "type_name": "CCitadelUserMsg_MusicQueue",
+        "value_name": "k_EUserMsg_MusicQueue"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 228,
+        "message_id": 360,
+        "size_bytes": 2588,
+        "type_name": "CCitadelUserMessage_ItemPurchaseNotification",
+        "value_name": "k_EUserMsg_ItemPurchaseNotification"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 3,
+        "message_id": 363,
+        "size_bytes": 174,
+        "type_name": "CCitadelUserMsg_HudGameAnnouncement",
+        "value_name": "k_EUserMsg_HudGameAnnouncement"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 2146,
+        "message_id": 365,
+        "size_bytes": 73412,
+        "type_name": "CCitadelUserMessage_ImportantAbilityUsed",
+        "value_name": "k_EUserMsg_ImportantAbilityUsed"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 37,
+        "message_id": 369,
+        "size_bytes": 407,
+        "type_name": "CCitadelUserMsg_PlayerTyping",
+        "value_name": "k_EUserMsg_PlayerTyping"
+      },
+      {
+        "family": "citadel_user_message",
+        "message_count": 31,
+        "message_id": 372,
+        "size_bytes": 395,
+        "type_name": "CCitadelUserMsg_SoulBagPickup",
+        "value_name": "k_EUserMsg_SoulBagPickup"
+      },
+      {
+        "family": "temp_entity",
+        "message_count": 398,
+        "message_id": 400,
+        "size_bytes": 51342,
+        "type_name": "CMsgTEEffectDispatch",
+        "value_name": "TE_EffectDispatchId"
+      },
+      {
+        "family": "citadel_game_event",
+        "message_count": 37414,
+        "message_id": 450,
+        "size_bytes": 3850818,
+        "type_name": "CMsgFireBullets",
+        "value_name": "GE_FireBullets"
+      },
+      {
+        "family": "citadel_game_event",
+        "message_count": 49,
+        "message_id": 466,
+        "size_bytes": 392,
+        "type_name": "CMsgRemoveBullet",
+        "value_name": "GE_RemoveBullet"
+      },
+      {
+        "family": "citadel_entity_message",
+        "message_count": 2934,
+        "message_id": 500,
+        "size_bytes": 125213,
+        "type_name": "CCitadelEntityMsg_BreakablePropSpawnDebris",
+        "value_name": "k_EEntityMsg_BreakablePropSpawnDebris"
+      }
+    ],
+    "total_size_bytes": 298592158,
+    "unknown_message_ids": []
+  },
+  "game_version": 6895,
+  "soular_version": "[soular_version]",
+  "subcommand": "messages"
+}

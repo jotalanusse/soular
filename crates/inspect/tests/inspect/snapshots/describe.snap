@@ -1,0 +1,2611 @@
+---
+source: crates/inspect/tests/inspect/cli.rs
+---
+{
+  "data": {
+    "envelope_fields": [
+      "data",
+      "game_version",
+      "soular_version",
+      "subcommand"
+    ],
+    "error_codes": [
+      {
+        "code": "INVALID_USAGE",
+        "exit_code": 2,
+        "meaning": "The command line is invalid"
+      },
+      {
+        "code": "MANIFEST_UNREADABLE",
+        "exit_code": 1,
+        "meaning": "The corpus manifest could not be read"
+      },
+      {
+        "code": "INVALID_MANIFEST",
+        "exit_code": 1,
+        "meaning": "The corpus manifest does not parse or breaks a rule, such as a duplicate entry"
+      },
+      {
+        "code": "DEMO_UNREADABLE",
+        "exit_code": 1,
+        "meaning": "A demo file could not be opened or read"
+      },
+      {
+        "code": "INVALID_DEMO",
+        "exit_code": 1,
+        "meaning": "A demo file is malformed"
+      },
+      {
+        "code": "UNSUPPORTED_GAME_VERSION",
+        "exit_code": 1,
+        "meaning": "The demo's game version has no imported proto set; import that game version"
+      },
+      {
+        "code": "UNKNOWN_TABLE",
+        "exit_code": 1,
+        "meaning": "The demo has no string table with the requested name"
+      },
+      {
+        "code": "UNKNOWN_CLASS",
+        "exit_code": 1,
+        "meaning": "The demo has no entity class with the requested name"
+      },
+      {
+        "code": "UNKNOWN_ENTITY",
+        "exit_code": 1,
+        "meaning": "No entity has the requested index at the requested tick"
+      },
+      {
+        "code": "UNKNOWN_MESSAGE_TYPE",
+        "exit_code": 1,
+        "meaning": "No message id has the requested message type"
+      },
+      {
+        "code": "UNQUALIFIED_MESSAGE_TYPE",
+        "exit_code": 1,
+        "meaning": "The native message association does not uniquely qualify the requested type"
+      },
+      {
+        "code": "OUTPUT_UNWRITABLE",
+        "exit_code": 1,
+        "meaning": "The output could not be serialized or written"
+      },
+      {
+        "code": "INTERNAL_ERROR",
+        "exit_code": 1,
+        "meaning": "A bug in soular-inspect; the demo is not at fault"
+      }
+    ],
+    "error_envelope_fields": [
+      "error.code",
+      "error.message"
+    ],
+    "exit_codes": [
+      {
+        "exit_code": 0,
+        "meaning": "The command succeeded"
+      },
+      {
+        "exit_code": 1,
+        "meaning": "The command failed; the error code says why"
+      },
+      {
+        "exit_code": 2,
+        "meaning": "The command line is invalid"
+      },
+      {
+        "exit_code": 3,
+        "meaning": "A check ran and found a problem"
+      }
+    ],
+    "formats": [
+      "human",
+      "json",
+      "ndjson"
+    ],
+    "global_arguments": [
+      {
+        "default_values": [
+          "human"
+        ],
+        "environment_variable": null,
+        "flag": "--format",
+        "has_value": true,
+        "help": "Output format: human tables, one JSON document, or one JSON object per item and then one summary object (ndjson)",
+        "is_positional": false,
+        "is_required": false,
+        "name": "format",
+        "possible_values": [
+          {
+            "help": null,
+            "name": "human"
+          },
+          {
+            "help": null,
+            "name": "json"
+          },
+          {
+            "help": null,
+            "name": "ndjson"
+          }
+        ],
+        "required_by": [],
+        "value_delimiter": null,
+        "value_name": "FORMAT"
+      }
+    ],
+    "ndjson_envelope_fields": [
+      "data",
+      "game_version",
+      "record",
+      "soular_version",
+      "subcommand"
+    ],
+    "soular_version": "0.1.0",
+    "subcommands": [
+      {
+        "about": "Show the demo file header: game version, server, duration",
+        "arguments": [
+          {
+            "default_values": [],
+            "environment_variable": null,
+            "flag": null,
+            "has_value": true,
+            "help": "Demo file (.dem or .dem.zst) to read",
+            "is_positional": true,
+            "is_required": true,
+            "name": "demo",
+            "possible_values": [],
+            "required_by": [],
+            "value_delimiter": null,
+            "value_name": "DEMO"
+          }
+        ],
+        "name": "header",
+        "ndjson_item_field": null,
+        "output_schema": {
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "properties": {
+            "client_name": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "demo_version_guid": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "demo_version_name": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "engine_build_number": {
+              "format": "int32",
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "estimated_ticks_per_second": {
+              "format": "double",
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "file_info_offset_bytes": {
+              "format": "uint64",
+              "minimum": 0,
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "full_packets_version": {
+              "format": "int32",
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "game_directory": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "game_name": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "game_version": {
+              "format": "uint32",
+              "minimum": 0,
+              "type": "integer"
+            },
+            "map_name": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "patch_version": {
+              "format": "int32",
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "playback_duration_seconds": {
+              "format": "float",
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "playback_frame_count": {
+              "format": "uint",
+              "minimum": 0,
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "playback_tick_count": {
+              "format": "uint",
+              "minimum": 0,
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "proto_set": {
+              "type": "string"
+            },
+            "proto_set_sha256": {
+              "type": "string"
+            },
+            "server_info_game_version": {
+              "format": "uint32",
+              "minimum": 0,
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "server_name": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "server_start_tick": {
+              "format": "uint32",
+              "minimum": 0,
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "spawn_groups_offset_bytes": {
+              "format": "uint64",
+              "minimum": 0,
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "tick_interval_seconds": {
+              "format": "float",
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "ticks_per_second": {
+              "format": "double",
+              "type": [
+                "number",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "game_version",
+            "proto_set",
+            "proto_set_sha256"
+          ],
+          "title": "HeaderOutput",
+          "type": "object"
+        }
+      },
+      {
+        "about": "Show the outer command stream: counts, sizes, compression",
+        "arguments": [
+          {
+            "default_values": [],
+            "environment_variable": null,
+            "flag": null,
+            "has_value": true,
+            "help": "Demo file (.dem or .dem.zst) to read",
+            "is_positional": true,
+            "is_required": true,
+            "name": "demo",
+            "possible_values": [],
+            "required_by": [],
+            "value_delimiter": null,
+            "value_name": "DEMO"
+          }
+        ],
+        "name": "commands",
+        "ndjson_item_field": "command_kinds",
+        "output_schema": {
+          "$defs": {
+            "FullPacketPositionOutput": {
+              "properties": {
+                "offset_bytes": {
+                  "format": "uint64",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "tick": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "tick",
+                "offset_bytes"
+              ],
+              "type": "object"
+            },
+            "FullPacketsOutput": {
+              "properties": {
+                "distinct_tick_intervals": {
+                  "items": {
+                    "format": "uint32",
+                    "minimum": 0,
+                    "type": "integer"
+                  },
+                  "type": "array"
+                },
+                "full_packet_count": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "positions": {
+                  "items": {
+                    "$ref": "#/$defs/FullPacketPositionOutput"
+                  },
+                  "type": "array"
+                }
+              },
+              "required": [
+                "full_packet_count",
+                "distinct_tick_intervals",
+                "positions"
+              ],
+              "type": "object"
+            },
+            "KindOutput": {
+              "properties": {
+                "command_id": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "compressed_frame_count": {
+                  "format": "uint64",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "frame_count": {
+                  "format": "uint64",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "kind": {
+                  "type": "string"
+                },
+                "total_encoded_size_bytes": {
+                  "format": "uint64",
+                  "minimum": 0,
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "kind",
+                "command_id",
+                "frame_count",
+                "compressed_frame_count",
+                "total_encoded_size_bytes"
+              ],
+              "type": "object"
+            }
+          },
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "properties": {
+            "command_kinds": {
+              "items": {
+                "$ref": "#/$defs/KindOutput"
+              },
+              "type": "array"
+            },
+            "distinct_tick_count": {
+              "format": "uint64",
+              "minimum": 0,
+              "type": "integer"
+            },
+            "end": {
+              "type": "string"
+            },
+            "first_tick": {
+              "format": "uint32",
+              "minimum": 0,
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "frame_count": {
+              "format": "uint64",
+              "minimum": 0,
+              "type": "integer"
+            },
+            "full_packets": {
+              "$ref": "#/$defs/FullPacketsOutput"
+            },
+            "last_tick": {
+              "format": "uint32",
+              "minimum": 0,
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "signon_frame_count": {
+              "format": "uint64",
+              "minimum": 0,
+              "type": "integer"
+            }
+          },
+          "required": [
+            "frame_count",
+            "signon_frame_count",
+            "distinct_tick_count",
+            "end",
+            "command_kinds",
+            "full_packets"
+          ],
+          "title": "CommandsOutput",
+          "type": "object"
+        }
+      },
+      {
+        "about": "Count packet messages by type: id, name, family, count and bytes",
+        "arguments": [
+          {
+            "default_values": [],
+            "environment_variable": null,
+            "flag": null,
+            "has_value": true,
+            "help": "Demo file (.dem or .dem.zst) to read",
+            "is_positional": true,
+            "is_required": true,
+            "name": "demo",
+            "possible_values": [],
+            "required_by": [],
+            "value_delimiter": null,
+            "value_name": "DEMO"
+          }
+        ],
+        "name": "messages",
+        "ndjson_item_field": "messages",
+        "output_schema": {
+          "$defs": {
+            "MessageCountOutput": {
+              "properties": {
+                "family": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "message_count": {
+                  "format": "uint64",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "message_id": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "size_bytes": {
+                  "format": "uint64",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "type_name": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "value_name": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              },
+              "required": [
+                "message_id",
+                "message_count",
+                "size_bytes"
+              ],
+              "type": "object"
+            }
+          },
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "properties": {
+            "distinct_message_id_count": {
+              "format": "uint",
+              "minimum": 0,
+              "type": "integer"
+            },
+            "message_count": {
+              "format": "uint64",
+              "minimum": 0,
+              "type": "integer"
+            },
+            "messages": {
+              "items": {
+                "$ref": "#/$defs/MessageCountOutput"
+              },
+              "type": "array"
+            },
+            "total_size_bytes": {
+              "format": "uint64",
+              "minimum": 0,
+              "type": "integer"
+            },
+            "unknown_message_ids": {
+              "items": {
+                "format": "uint32",
+                "minimum": 0,
+                "type": "integer"
+              },
+              "type": "array"
+            }
+          },
+          "required": [
+            "message_count",
+            "total_size_bytes",
+            "distinct_message_id_count",
+            "unknown_message_ids",
+            "messages"
+          ],
+          "title": "MessagesOutput",
+          "type": "object"
+        }
+      },
+      {
+        "about": "Decode packet messages one by one, in Valve's types (see messages for counts)",
+        "arguments": [
+          {
+            "default_values": [],
+            "environment_variable": null,
+            "flag": null,
+            "has_value": true,
+            "help": "Demo file (.dem or .dem.zst) to read",
+            "is_positional": true,
+            "is_required": true,
+            "name": "demo",
+            "possible_values": [],
+            "required_by": [],
+            "value_delimiter": null,
+            "value_name": "DEMO"
+          },
+          {
+            "default_values": [],
+            "environment_variable": null,
+            "flag": "--type-name",
+            "has_value": true,
+            "help": "Message types to show, by Valve's names, comma separated, such as CCitadelUserMsg_HeroKilled. Default: server info, chat, damage, hero kills, currency changes, item purchases, post-match details and legacy game events",
+            "is_positional": false,
+            "is_required": false,
+            "name": "type_name",
+            "possible_values": [],
+            "required_by": [],
+            "value_delimiter": ",",
+            "value_name": "TYPE_NAME"
+          },
+          {
+            "default_values": [
+              "100"
+            ],
+            "environment_variable": null,
+            "flag": "--limit",
+            "has_value": true,
+            "help": "Show at most this many items; 0 prints only the counts",
+            "is_positional": false,
+            "is_required": false,
+            "name": "limit",
+            "possible_values": [],
+            "required_by": [],
+            "value_delimiter": null,
+            "value_name": "LIMIT"
+          },
+          {
+            "default_values": [
+              "0"
+            ],
+            "environment_variable": null,
+            "flag": "--offset",
+            "has_value": true,
+            "help": "Number of matching items to skip before showing",
+            "is_positional": false,
+            "is_required": false,
+            "name": "offset",
+            "possible_values": [],
+            "required_by": [],
+            "value_delimiter": null,
+            "value_name": "OFFSET"
+          }
+        ],
+        "name": "events",
+        "ndjson_item_field": "items",
+        "output_schema": {
+          "$defs": {
+            "EventOutput": {
+              "description": "One message: its source wire id, Valve's type name and its protobuf fields.\nLegacy game events have `name`, `event_id` and `keys` instead, with the names from\nthe demo's event list. A post-match details message has its bytes decoded into\n`match_details` (a `CMsgMatchMetaDataContents`), `null` when they do not decode.",
+              "properties": {
+                "fields": true,
+                "message_id": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "tick": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "type_name": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "message_id",
+                "type_name",
+                "fields"
+              ],
+              "type": "object"
+            }
+          },
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "properties": {
+            "items": {
+              "items": {
+                "$ref": "#/$defs/EventOutput"
+              },
+              "type": "array"
+            },
+            "limit": {
+              "format": "uint",
+              "minimum": 0,
+              "type": "integer"
+            },
+            "offset": {
+              "format": "uint",
+              "minimum": 0,
+              "type": "integer"
+            },
+            "returned": {
+              "format": "uint",
+              "minimum": 0,
+              "type": "integer"
+            },
+            "total_matching": {
+              "format": "uint",
+              "minimum": 0,
+              "type": "integer"
+            },
+            "type_names": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            }
+          },
+          "required": [
+            "type_names",
+            "offset",
+            "limit",
+            "returned",
+            "total_matching",
+            "items"
+          ],
+          "title": "EventsOutput",
+          "type": "object"
+        }
+      },
+      {
+        "about": "Show string tables, their changes, players and modifiers",
+        "arguments": [
+          {
+            "default_values": [],
+            "environment_variable": null,
+            "flag": null,
+            "has_value": true,
+            "help": "Demo file (.dem or .dem.zst) to read",
+            "is_positional": true,
+            "is_required": true,
+            "name": "demo",
+            "possible_values": [],
+            "required_by": [],
+            "value_delimiter": null,
+            "value_name": "DEMO"
+          },
+          {
+            "default_values": [
+              "summary"
+            ],
+            "environment_variable": null,
+            "flag": "--view",
+            "has_value": true,
+            "help": "What to show",
+            "is_positional": false,
+            "is_required": false,
+            "name": "view",
+            "possible_values": [
+              {
+                "help": "Every table with its row and write counts, and the number of players",
+                "name": "summary"
+              },
+              {
+                "help": "Rows of the table named by --table",
+                "name": "rows"
+              },
+              {
+                "help": "Every row write, with the previous and new value sizes",
+                "name": "changes"
+              },
+              {
+                "help": "Last player seen in each userinfo slot, with their last known details",
+                "name": "players"
+              },
+              {
+                "help": "Every modifier applied, refreshed or removed",
+                "name": "modifiers"
+              }
+            ],
+            "required_by": [],
+            "value_delimiter": null,
+            "value_name": "VIEW"
+          },
+          {
+            "default_values": [],
+            "environment_variable": null,
+            "flag": "--table",
+            "has_value": true,
+            "help": "Only this table, such as userinfo. Required by --view rows; filters --view changes",
+            "is_positional": false,
+            "is_required": false,
+            "name": "table",
+            "possible_values": [],
+            "required_by": [
+              {
+                "view": "rows"
+              }
+            ],
+            "value_delimiter": null,
+            "value_name": "TABLE"
+          },
+          {
+            "default_values": [],
+            "environment_variable": null,
+            "flag": "--tick",
+            "has_value": true,
+            "help": "Read up to the end of this game tick, included. Default: the whole demo",
+            "is_positional": false,
+            "is_required": false,
+            "name": "tick",
+            "possible_values": [],
+            "required_by": [],
+            "value_delimiter": null,
+            "value_name": "TICK"
+          },
+          {
+            "default_values": [
+              "100"
+            ],
+            "environment_variable": null,
+            "flag": "--limit",
+            "has_value": true,
+            "help": "Show at most this many items; 0 prints only the counts",
+            "is_positional": false,
+            "is_required": false,
+            "name": "limit",
+            "possible_values": [],
+            "required_by": [],
+            "value_delimiter": null,
+            "value_name": "LIMIT"
+          },
+          {
+            "default_values": [
+              "0"
+            ],
+            "environment_variable": null,
+            "flag": "--offset",
+            "has_value": true,
+            "help": "Number of matching items to skip before showing",
+            "is_positional": false,
+            "is_required": false,
+            "name": "offset",
+            "possible_values": [],
+            "required_by": [],
+            "value_delimiter": null,
+            "value_name": "OFFSET"
+          }
+        ],
+        "name": "string-tables",
+        "ndjson_item_field": "items",
+        "output_schema": {
+          "$defs": {
+            "ModifierChangeOutput": {
+              "properties": {
+                "ability_subclass": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "caster_entity_index": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "change_kind": {
+                  "type": "string"
+                },
+                "creation_game_time_seconds": {
+                  "format": "float",
+                  "type": "number"
+                },
+                "duration_seconds": {
+                  "format": "float",
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "parent_entity_index": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "row_index": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "serial_number": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "stack_count": {
+                  "format": "int32",
+                  "type": "integer"
+                },
+                "subclass": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "tick": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                }
+              },
+              "required": [
+                "change_kind",
+                "row_index",
+                "serial_number",
+                "subclass",
+                "ability_subclass",
+                "stack_count",
+                "creation_game_time_seconds"
+              ],
+              "type": "object"
+            },
+            "PlayerOutput": {
+              "properties": {
+                "account_id": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "is_bot": {
+                  "type": "boolean"
+                },
+                "is_present_at_last_tick": {
+                  "type": "boolean"
+                },
+                "is_source_tv": {
+                  "type": "boolean"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "player_slot": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "steam_id": {
+                  "format": "uint64",
+                  "minimum": 0,
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "user_id": {
+                  "format": "int32",
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                }
+              },
+              "required": [
+                "player_slot",
+                "name",
+                "is_bot",
+                "is_source_tv",
+                "is_present_at_last_tick"
+              ],
+              "type": "object"
+            },
+            "RowChangeOutput": {
+              "properties": {
+                "change_kind": {
+                  "type": "string"
+                },
+                "is_unchanged": {
+                  "type": "boolean"
+                },
+                "key": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "previous_key": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "previous_value_size_bytes": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "row_index": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "table_name": {
+                  "type": "string"
+                },
+                "tick": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "value_size_bytes": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                }
+              },
+              "required": [
+                "table_name",
+                "row_index",
+                "change_kind",
+                "is_unchanged"
+              ],
+              "type": "object"
+            },
+            "RowOutput": {
+              "properties": {
+                "key": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "row_index": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "value_size_bytes": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                }
+              },
+              "required": [
+                "row_index"
+              ],
+              "type": "object"
+            },
+            "TableSummaryOutput": {
+              "properties": {
+                "created_row_count": {
+                  "format": "uint64",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "message_count": {
+                  "format": "uint64",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "row_count": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "table_id": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "table_name": {
+                  "type": "string"
+                },
+                "total_value_size_bytes": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "updated_row_count": {
+                  "format": "uint64",
+                  "minimum": 0,
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "table_id",
+                "table_name",
+                "row_count",
+                "message_count",
+                "created_row_count",
+                "updated_row_count",
+                "total_value_size_bytes"
+              ],
+              "type": "object"
+            }
+          },
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "oneOf": [
+            {
+              "properties": {
+                "items": {
+                  "items": {
+                    "$ref": "#/$defs/TableSummaryOutput"
+                  },
+                  "type": "array"
+                },
+                "limit": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "offset": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "returned": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "row_change_count": {
+                  "format": "uint64",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "seen_slot_count": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "total_matching": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "view": {
+                  "const": "summary",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "view",
+                "row_change_count",
+                "seen_slot_count",
+                "offset",
+                "limit",
+                "returned",
+                "total_matching",
+                "items"
+              ],
+              "type": "object"
+            },
+            {
+              "properties": {
+                "items": {
+                  "items": {
+                    "$ref": "#/$defs/RowOutput"
+                  },
+                  "type": "array"
+                },
+                "limit": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "offset": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "returned": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "table_name": {
+                  "type": "string"
+                },
+                "total_matching": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "view": {
+                  "const": "rows",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "view",
+                "table_name",
+                "offset",
+                "limit",
+                "returned",
+                "total_matching",
+                "items"
+              ],
+              "type": "object"
+            },
+            {
+              "properties": {
+                "items": {
+                  "items": {
+                    "$ref": "#/$defs/RowChangeOutput"
+                  },
+                  "type": "array"
+                },
+                "limit": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "offset": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "returned": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "table_name": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "total_matching": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "view": {
+                  "const": "changes",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "view",
+                "offset",
+                "limit",
+                "returned",
+                "total_matching",
+                "items"
+              ],
+              "type": "object"
+            },
+            {
+              "properties": {
+                "items": {
+                  "items": {
+                    "$ref": "#/$defs/PlayerOutput"
+                  },
+                  "type": "array"
+                },
+                "limit": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "offset": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "returned": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "total_matching": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "view": {
+                  "const": "players",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "view",
+                "offset",
+                "limit",
+                "returned",
+                "total_matching",
+                "items"
+              ],
+              "type": "object"
+            },
+            {
+              "properties": {
+                "items": {
+                  "items": {
+                    "$ref": "#/$defs/ModifierChangeOutput"
+                  },
+                  "type": "array"
+                },
+                "limit": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "offset": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "returned": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "total_matching": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "view": {
+                  "const": "modifiers",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "view",
+                "offset",
+                "limit",
+                "returned",
+                "total_matching",
+                "items"
+              ],
+              "type": "object"
+            }
+          ],
+          "properties": {
+            "last_tick": {
+              "format": "uint32",
+              "minimum": 0,
+              "type": [
+                "integer",
+                "null"
+              ]
+            }
+          },
+          "title": "StringTablesOutput",
+          "type": "object"
+        }
+      },
+      {
+        "about": "Show entity classes, fields and values",
+        "arguments": [
+          {
+            "default_values": [],
+            "environment_variable": null,
+            "flag": null,
+            "has_value": true,
+            "help": "Demo file (.dem or .dem.zst) to read",
+            "is_positional": true,
+            "is_required": true,
+            "name": "demo",
+            "possible_values": [],
+            "required_by": [],
+            "value_delimiter": null,
+            "value_name": "DEMO"
+          },
+          {
+            "default_values": [
+              "summary"
+            ],
+            "environment_variable": null,
+            "flag": "--view",
+            "has_value": true,
+            "help": "What to show",
+            "is_positional": false,
+            "is_required": false,
+            "name": "view",
+            "possible_values": [
+              {
+                "help": "Schema size, visible and dormant entities, and the most common classes",
+                "name": "summary"
+              },
+              {
+                "help": "Every class with its id, serializer, field count and live entities",
+                "name": "classes"
+              },
+              {
+                "help": "Every field of the class named by --class, nested fields included",
+                "name": "schema"
+              },
+              {
+                "help": "Entities at the end of the demo, or at --tick",
+                "name": "state"
+              },
+              {
+                "help": "Values of the entity named by --entity-index, at the end of the demo or at --tick; byte fields as their byte count, NaN floats as null",
+                "name": "values"
+              },
+              {
+                "help": "What each entity message changed: entity, kind and fields",
+                "name": "changes"
+              }
+            ],
+            "required_by": [],
+            "value_delimiter": null,
+            "value_name": "VIEW"
+          },
+          {
+            "default_values": [],
+            "environment_variable": null,
+            "flag": "--class",
+            "has_value": true,
+            "help": "Only this class, such as CCitadelPlayerPawn. Required by --view schema; filters every other view but summary, and decodes only this class",
+            "is_positional": false,
+            "is_required": false,
+            "name": "class",
+            "possible_values": [],
+            "required_by": [
+              {
+                "view": "schema"
+              }
+            ],
+            "value_delimiter": null,
+            "value_name": "CLASS"
+          },
+          {
+            "default_values": [],
+            "environment_variable": null,
+            "flag": "--entity-index",
+            "has_value": true,
+            "help": "Only this entity index. Required by --view values",
+            "is_positional": false,
+            "is_required": false,
+            "name": "entity_index",
+            "possible_values": [],
+            "required_by": [
+              {
+                "view": "values"
+              }
+            ],
+            "value_delimiter": null,
+            "value_name": "ENTITY_INDEX"
+          },
+          {
+            "default_values": [],
+            "environment_variable": null,
+            "flag": "--field",
+            "has_value": true,
+            "help": "Only fields whose name contains this text, such as m_vecOrigin",
+            "is_positional": false,
+            "is_required": false,
+            "name": "field",
+            "possible_values": [],
+            "required_by": [],
+            "value_delimiter": null,
+            "value_name": "TEXT"
+          },
+          {
+            "default_values": [],
+            "environment_variable": null,
+            "flag": "--tick",
+            "has_value": true,
+            "help": "Read up to the end of this game tick, included. Default: the whole demo",
+            "is_positional": false,
+            "is_required": false,
+            "name": "tick",
+            "possible_values": [],
+            "required_by": [],
+            "value_delimiter": null,
+            "value_name": "TICK"
+          },
+          {
+            "default_values": [
+              "100"
+            ],
+            "environment_variable": null,
+            "flag": "--limit",
+            "has_value": true,
+            "help": "Show at most this many items; 0 prints only the counts",
+            "is_positional": false,
+            "is_required": false,
+            "name": "limit",
+            "possible_values": [],
+            "required_by": [],
+            "value_delimiter": null,
+            "value_name": "LIMIT"
+          },
+          {
+            "default_values": [
+              "0"
+            ],
+            "environment_variable": null,
+            "flag": "--offset",
+            "has_value": true,
+            "help": "Number of matching items to skip before showing",
+            "is_positional": false,
+            "is_required": false,
+            "name": "offset",
+            "possible_values": [],
+            "required_by": [],
+            "value_delimiter": null,
+            "value_name": "OFFSET"
+          }
+        ],
+        "name": "entities",
+        "ndjson_item_field": "items",
+        "output_schema": {
+          "$defs": {
+            "ClassCountOutput": {
+              "properties": {
+                "class_name": {
+                  "type": "string"
+                },
+                "entity_count": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "class_name",
+                "entity_count"
+              ],
+              "type": "object"
+            },
+            "ClassOutput": {
+              "properties": {
+                "class_id": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "class_name": {
+                  "type": "string"
+                },
+                "is_decodable": {
+                  "type": "boolean"
+                },
+                "live_entity_count": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "serializer_version": {
+                  "format": "int32",
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "top_level_field_count": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "class_id",
+                "class_name",
+                "top_level_field_count",
+                "live_entity_count",
+                "is_decodable"
+              ],
+              "type": "object"
+            },
+            "EntityChangeOutput": {
+              "properties": {
+                "change_kind": {
+                  "type": "string"
+                },
+                "class_name": {
+                  "type": "string"
+                },
+                "entity_index": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "field_names": {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                "path_count": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "serial_number": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "tick": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                }
+              },
+              "required": [
+                "entity_index",
+                "serial_number",
+                "class_name",
+                "change_kind",
+                "path_count",
+                "field_names"
+              ],
+              "type": "object"
+            },
+            "EntityOutput": {
+              "properties": {
+                "class_name": {
+                  "type": "string"
+                },
+                "entity_index": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "is_decoded": {
+                  "type": "boolean"
+                },
+                "is_visible": {
+                  "type": "boolean"
+                },
+                "serial_number": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "entity_index",
+                "serial_number",
+                "class_name",
+                "is_visible",
+                "is_decoded"
+              ],
+              "type": "object"
+            },
+            "FieldOutput": {
+              "properties": {
+                "encoder": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "field_name": {
+                  "type": "string"
+                },
+                "field_type": {
+                  "type": "string"
+                },
+                "kind": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "field_name",
+                "field_type",
+                "kind"
+              ],
+              "type": "object"
+            },
+            "ValueOutput": {
+              "properties": {
+                "field_name": {
+                  "type": "string"
+                },
+                "value": true
+              },
+              "required": [
+                "field_name",
+                "value"
+              ],
+              "type": "object"
+            }
+          },
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "oneOf": [
+            {
+              "properties": {
+                "class_count": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "dormant_entity_count": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "items": {
+                  "items": {
+                    "$ref": "#/$defs/ClassCountOutput"
+                  },
+                  "type": "array"
+                },
+                "limit": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "offset": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "returned": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "serializer_count": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "total_matching": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "undecodable_class_count": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "used_class_count": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "view": {
+                  "const": "summary",
+                  "type": "string"
+                },
+                "visible_entity_count": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "view",
+                "serializer_count",
+                "class_count",
+                "undecodable_class_count",
+                "visible_entity_count",
+                "dormant_entity_count",
+                "used_class_count",
+                "offset",
+                "limit",
+                "returned",
+                "total_matching",
+                "items"
+              ],
+              "type": "object"
+            },
+            {
+              "properties": {
+                "items": {
+                  "items": {
+                    "$ref": "#/$defs/ClassOutput"
+                  },
+                  "type": "array"
+                },
+                "limit": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "offset": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "returned": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "total_matching": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "view": {
+                  "const": "classes",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "view",
+                "offset",
+                "limit",
+                "returned",
+                "total_matching",
+                "items"
+              ],
+              "type": "object"
+            },
+            {
+              "properties": {
+                "class_name": {
+                  "type": "string"
+                },
+                "items": {
+                  "items": {
+                    "$ref": "#/$defs/FieldOutput"
+                  },
+                  "type": "array"
+                },
+                "limit": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "offset": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "returned": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "serializer_name": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "serializer_version": {
+                  "format": "int32",
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "total_matching": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "view": {
+                  "const": "schema",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "view",
+                "class_name",
+                "offset",
+                "limit",
+                "returned",
+                "total_matching",
+                "items"
+              ],
+              "type": "object"
+            },
+            {
+              "properties": {
+                "items": {
+                  "items": {
+                    "$ref": "#/$defs/EntityOutput"
+                  },
+                  "type": "array"
+                },
+                "limit": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "offset": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "returned": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "total_matching": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "view": {
+                  "const": "state",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "view",
+                "offset",
+                "limit",
+                "returned",
+                "total_matching",
+                "items"
+              ],
+              "type": "object"
+            },
+            {
+              "properties": {
+                "class_name": {
+                  "type": "string"
+                },
+                "entity_index": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "is_visible": {
+                  "type": "boolean"
+                },
+                "items": {
+                  "items": {
+                    "$ref": "#/$defs/ValueOutput"
+                  },
+                  "type": "array"
+                },
+                "limit": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "offset": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "returned": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "serial_number": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "total_matching": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "view": {
+                  "const": "values",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "view",
+                "entity_index",
+                "class_name",
+                "serial_number",
+                "is_visible",
+                "offset",
+                "limit",
+                "returned",
+                "total_matching",
+                "items"
+              ],
+              "type": "object"
+            },
+            {
+              "properties": {
+                "items": {
+                  "items": {
+                    "$ref": "#/$defs/EntityChangeOutput"
+                  },
+                  "type": "array"
+                },
+                "limit": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "offset": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "returned": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "total_matching": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "view": {
+                  "const": "changes",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "view",
+                "offset",
+                "limit",
+                "returned",
+                "total_matching",
+                "items"
+              ],
+              "type": "object"
+            }
+          ],
+          "properties": {
+            "last_tick": {
+              "format": "uint32",
+              "minimum": 0,
+              "type": [
+                "integer",
+                "null"
+              ]
+            }
+          },
+          "title": "EntitiesOutput",
+          "type": "object"
+        }
+      },
+      {
+        "about": "List the demo corpus and check files against the manifest",
+        "arguments": [
+          {
+            "default_values": [],
+            "environment_variable": null,
+            "flag": "--manifest",
+            "has_value": true,
+            "help": "Path to the corpus manifest. Default: corpus/manifest.toml in the workspace",
+            "is_positional": false,
+            "is_required": false,
+            "name": "manifest",
+            "possible_values": [],
+            "required_by": [],
+            "value_delimiter": null,
+            "value_name": "PATH"
+          },
+          {
+            "default_values": [],
+            "environment_variable": "SOULAR_DEMOS_DIRECTORY",
+            "flag": "--demos-directory",
+            "has_value": true,
+            "help": "Directory that holds the demo files. Default: demos in the workspace",
+            "is_positional": false,
+            "is_required": false,
+            "name": "demos_directory",
+            "possible_values": [],
+            "required_by": [],
+            "value_delimiter": null,
+            "value_name": "DEMOS_DIRECTORY"
+          },
+          {
+            "default_values": [],
+            "environment_variable": null,
+            "flag": "--check-hashes",
+            "has_value": false,
+            "help": "Read every present demo in full and compare its SHA-256 with the manifest",
+            "is_positional": false,
+            "is_required": false,
+            "name": "check_hashes",
+            "required_by": [],
+            "value_delimiter": null,
+            "value_name": null
+          },
+          {
+            "default_values": [],
+            "environment_variable": "SOULAR_JOBS",
+            "flag": "--jobs",
+            "has_value": true,
+            "help": "Demos hashed at once, or a negative number of available threads to leave free [default: every available thread]",
+            "is_positional": false,
+            "is_required": false,
+            "name": "jobs",
+            "possible_values": [],
+            "required_by": [],
+            "value_delimiter": null,
+            "value_name": "COUNT"
+          },
+          {
+            "default_values": [],
+            "environment_variable": "SOULAR_MEMORY_LIMIT",
+            "flag": "--memory-limit",
+            "has_value": true,
+            "help": "Memory the hashes running at once may be estimated to use: bytes with optional K, M, G or T suffix, or percentage of the available memory [default: memory available at the start]",
+            "is_positional": false,
+            "is_required": false,
+            "name": "memory_limit",
+            "possible_values": [],
+            "required_by": [],
+            "value_delimiter": null,
+            "value_name": "SIZE"
+          },
+          {
+            "default_values": [
+              "100"
+            ],
+            "environment_variable": null,
+            "flag": "--limit",
+            "has_value": true,
+            "help": "Show at most this many items; 0 prints only the counts",
+            "is_positional": false,
+            "is_required": false,
+            "name": "limit",
+            "possible_values": [],
+            "required_by": [],
+            "value_delimiter": null,
+            "value_name": "LIMIT"
+          },
+          {
+            "default_values": [
+              "0"
+            ],
+            "environment_variable": null,
+            "flag": "--offset",
+            "has_value": true,
+            "help": "Number of matching items to skip before showing",
+            "is_positional": false,
+            "is_required": false,
+            "name": "offset",
+            "possible_values": [],
+            "required_by": [],
+            "value_delimiter": null,
+            "value_name": "OFFSET"
+          }
+        ],
+        "name": "corpus",
+        "ndjson_item_field": "items",
+        "output_schema": {
+          "$defs": {
+            "DemoOutput": {
+              "properties": {
+                "actual_sha256": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "actual_size_bytes": {
+                  "format": "uint64",
+                  "minimum": 0,
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "file_name": {
+                  "type": "string"
+                },
+                "game_version": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "hash_check": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "match_id": {
+                  "format": "uint64",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "size_bytes": {
+                  "format": "uint64",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "snapshots": {
+                  "type": "string"
+                },
+                "status": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "file_name",
+                "match_id",
+                "game_version",
+                "size_bytes",
+                "snapshots",
+                "status"
+              ],
+              "type": "object"
+            },
+            "GameVersionOutput": {
+              "properties": {
+                "demo_count": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "game_version": {
+                  "format": "uint32",
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "tracked_demo_count": {
+                  "format": "uint",
+                  "minimum": 0,
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "game_version",
+                "demo_count",
+                "tracked_demo_count"
+              ],
+              "type": "object"
+            }
+          },
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "properties": {
+            "demo_count": {
+              "format": "uint",
+              "minimum": 0,
+              "type": "integer"
+            },
+            "game_versions": {
+              "items": {
+                "$ref": "#/$defs/GameVersionOutput"
+              },
+              "type": "array"
+            },
+            "has_checked_hashes": {
+              "type": "boolean"
+            },
+            "hash_mismatch_demo_count": {
+              "format": "uint",
+              "minimum": 0,
+              "type": "integer"
+            },
+            "items": {
+              "items": {
+                "$ref": "#/$defs/DemoOutput"
+              },
+              "type": "array"
+            },
+            "limit": {
+              "format": "uint",
+              "minimum": 0,
+              "type": "integer"
+            },
+            "missing_demo_count": {
+              "format": "uint",
+              "minimum": 0,
+              "type": "integer"
+            },
+            "offset": {
+              "format": "uint",
+              "minimum": 0,
+              "type": "integer"
+            },
+            "present_demo_count": {
+              "format": "uint",
+              "minimum": 0,
+              "type": "integer"
+            },
+            "returned": {
+              "format": "uint",
+              "minimum": 0,
+              "type": "integer"
+            },
+            "size_mismatch_demo_count": {
+              "format": "uint",
+              "minimum": 0,
+              "type": "integer"
+            },
+            "total_matching": {
+              "format": "uint",
+              "minimum": 0,
+              "type": "integer"
+            },
+            "tracked_demo_count": {
+              "format": "uint",
+              "minimum": 0,
+              "type": "integer"
+            }
+          },
+          "required": [
+            "demo_count",
+            "present_demo_count",
+            "missing_demo_count",
+            "size_mismatch_demo_count",
+            "tracked_demo_count",
+            "has_checked_hashes",
+            "hash_mismatch_demo_count",
+            "game_versions",
+            "offset",
+            "limit",
+            "returned",
+            "total_matching",
+            "items"
+          ],
+          "title": "CorpusOutput",
+          "type": "object"
+        }
+      },
+      {
+        "about": "Describe every subcommand, argument, output shape, exit code and error code",
+        "arguments": [],
+        "name": "describe",
+        "ndjson_item_field": "subcommands",
+        "output_schema": {
+          "$defs": {
+            "ArgumentDescription": {
+              "description": "`possible_values` is absent when the argument takes no value.",
+              "properties": {
+                "default_values": {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                "environment_variable": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "flag": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "has_value": {
+                  "type": "boolean"
+                },
+                "help": {
+                  "type": "string"
+                },
+                "is_positional": {
+                  "type": "boolean"
+                },
+                "is_required": {
+                  "type": "boolean"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "possible_values": {
+                  "items": {
+                    "$ref": "#/$defs/PossibleValueDescription"
+                  },
+                  "type": [
+                    "array",
+                    "null"
+                  ]
+                },
+                "required_by": {
+                  "items": {
+                    "$ref": "#/$defs/RequirementDescription"
+                  },
+                  "type": "array"
+                },
+                "value_delimiter": {
+                  "maxLength": 1,
+                  "minLength": 1,
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "value_name": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              },
+              "required": [
+                "name",
+                "is_positional",
+                "is_required",
+                "required_by",
+                "has_value",
+                "help",
+                "default_values"
+              ],
+              "type": "object"
+            },
+            "ErrorCodeDescription": {
+              "properties": {
+                "code": {
+                  "type": "string"
+                },
+                "exit_code": {
+                  "format": "uint8",
+                  "maximum": 255,
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "meaning": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "code",
+                "exit_code",
+                "meaning"
+              ],
+              "type": "object"
+            },
+            "ExitCodeDescription": {
+              "properties": {
+                "exit_code": {
+                  "format": "uint8",
+                  "maximum": 255,
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "meaning": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "exit_code",
+                "meaning"
+              ],
+              "type": "object"
+            },
+            "PossibleValueDescription": {
+              "properties": {
+                "help": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "name": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "name"
+              ],
+              "type": "object"
+            },
+            "RequirementDescription": {
+              "description": "A `--view` value that requires the argument.",
+              "properties": {
+                "view": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "view"
+              ],
+              "type": "object"
+            },
+            "SubcommandDescription": {
+              "description": "`ndjson_item_field` names the list field of `output_schema` that NDJSON writes one element per\nline; the last line holds the other fields.",
+              "properties": {
+                "about": {
+                  "type": "string"
+                },
+                "arguments": {
+                  "items": {
+                    "$ref": "#/$defs/ArgumentDescription"
+                  },
+                  "type": "array"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "ndjson_item_field": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "output_schema": true
+              },
+              "required": [
+                "name",
+                "about",
+                "arguments"
+              ],
+              "type": "object"
+            }
+          },
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "properties": {
+            "envelope_fields": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "error_codes": {
+              "items": {
+                "$ref": "#/$defs/ErrorCodeDescription"
+              },
+              "type": "array"
+            },
+            "error_envelope_fields": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "exit_codes": {
+              "items": {
+                "$ref": "#/$defs/ExitCodeDescription"
+              },
+              "type": "array"
+            },
+            "formats": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "global_arguments": {
+              "items": {
+                "$ref": "#/$defs/ArgumentDescription"
+              },
+              "type": "array"
+            },
+            "ndjson_envelope_fields": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "soular_version": {
+              "type": "string"
+            },
+            "subcommands": {
+              "items": {
+                "$ref": "#/$defs/SubcommandDescription"
+              },
+              "type": "array"
+            },
+            "tool": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "tool",
+            "soular_version",
+            "formats",
+            "envelope_fields",
+            "ndjson_envelope_fields",
+            "error_envelope_fields",
+            "global_arguments",
+            "subcommands",
+            "exit_codes",
+            "error_codes"
+          ],
+          "title": "DescribeOutput",
+          "type": "object"
+        }
+      }
+    ],
+    "tool": "soular-inspect"
+  },
+  "game_version": null,
+  "soular_version": "0.1.0",
+  "subcommand": "describe"
+}

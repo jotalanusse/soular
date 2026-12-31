@@ -1,0 +1,26 @@
+{
+  "name": "melee_base",
+  "kind": "EAbilityType_Melee",
+  "item_tier": null,
+  "properties": {
+    "MeleeAttackLength": {
+      "base": {
+        "meters": 5.0
+      },
+      "scaling": {
+        "single_stat": {
+          "stat": "EMeleeRange",
+          "coefficients": {
+            "normal": null,
+            "street_brawl": null
+          }
+        }
+      }
+    },
+    "MeleeHalfAngle": {
+      "base": {
+        "number": 30.0
+      }
+    }
+  }
+}

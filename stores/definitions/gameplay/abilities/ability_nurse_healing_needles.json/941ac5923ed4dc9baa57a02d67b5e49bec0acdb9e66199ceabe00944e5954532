@@ -1,0 +1,344 @@
+{
+  "name": "ability_nurse_healing_needles",
+  "kind": "EAbilityType_Signature",
+  "item_tier": null,
+  "properties": {
+    "AbilityCastDelay": {
+      "base": {
+        "number": 0.1
+      },
+      "disabled": {
+        "number": 0.0
+      }
+    },
+    "AbilityCastRange": {
+      "base": {
+        "number": 0.0
+      },
+      "scaling": {
+        "single_stat": {
+          "stat": "ETechRange",
+          "coefficients": {
+            "normal": null,
+            "street_brawl": null
+          }
+        }
+      }
+    },
+    "AbilityChannelTime": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": 0.0
+      },
+      "scaling": {
+        "other": {
+          "class": "scale_function_multi_stats",
+          "source": {
+            "type": "tagged",
+            "value": {
+              "flag": 5,
+              "value": {
+                "type": "object",
+                "value": {
+                  "_class": {
+                    "type": "string",
+                    "value": "scale_function_multi_stats"
+                  },
+                  "_my_subclass_name": {
+                    "type": "string",
+                    "value": "scale_duration"
+                  },
+                  "m_vecScalingStats": {
+                    "type": "array",
+                    "value": [
+                      {
+                        "type": "string",
+                        "value": "EChannelDuration"
+                      },
+                      {
+                        "type": "string",
+                        "value": "ETechDuration"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "AbilityCharges": {
+      "base": {
+        "number": 1.0
+      },
+      "disabled": {
+        "number": -1.0
+      },
+      "scaling": {
+        "other": {
+          "class": "scale_function_ability_charges",
+          "source": {
+            "type": "tagged",
+            "value": {
+              "flag": 5,
+              "value": {
+                "type": "object",
+                "value": {
+                  "_class": {
+                    "type": "string",
+                    "value": "scale_function_ability_charges"
+                  },
+                  "_my_subclass_name": {
+                    "type": "string",
+                    "value": "AbilityCharges_scale_function"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "AbilityChargesConditionally": {
+      "base": {
+        "number": 1.0
+      }
+    },
+    "AbilityChargesInitial": {
+      "base": {
+        "number": 1.0
+      }
+    },
+    "AbilityCooldown": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": 0.0
+      },
+      "scaling": {
+        "single_stat": {
+          "stat": "ETechCooldown",
+          "coefficients": {
+            "normal": null,
+            "street_brawl": null
+          }
+        }
+      }
+    },
+    "AbilityCooldownBetweenCharge": {
+      "base": {
+        "number": -1.0
+      },
+      "disabled": {
+        "number": -2.0
+      },
+      "scaling": {
+        "other": {
+          "class": "scale_function_ability_recharge_time",
+          "source": {
+            "type": "tagged",
+            "value": {
+              "flag": 5,
+              "value": {
+                "type": "object",
+                "value": {
+                  "_class": {
+                    "type": "string",
+                    "value": "scale_function_ability_recharge_time"
+                  },
+                  "_my_subclass_name": {
+                    "type": "string",
+                    "value": "scale_function_ability_recharge_time"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "AbilityDuration": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": 0.0
+      },
+      "scaling": {
+        "single_stat": {
+          "stat": "ETechDuration",
+          "coefficients": {
+            "normal": null,
+            "street_brawl": null
+          }
+        }
+      }
+    },
+    "AbilityPostCastDuration": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": 0.0
+      }
+    },
+    "AbilityResourceCost": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": 0.0
+      }
+    },
+    "AbilityUnitTargetLimit": {
+      "base": {
+        "number": 1.0
+      }
+    },
+    "BuffDuration": {
+      "base": {
+        "number": 0.0
+      }
+    },
+    "BuffExtendMaxDurationPercent": {
+      "base": {
+        "number": 200.0
+      }
+    },
+    "BuffExtendPercentPerShot": {
+      "base": {
+        "number": 0.0
+      }
+    },
+    "BuildUpDuration": {
+      "base": {
+        "number": 5.0
+      }
+    },
+    "BuildUpPerShot": {
+      "base": {
+        "number": 0.0
+      }
+    },
+    "ChannelMoveSpeed": {
+      "base": {
+        "number": -1.0
+      }
+    },
+    "ChargeGenPctScale": {
+      "base": {
+        "number": 100.0
+      },
+      "scaling": {
+        "single_stat": {
+          "stat": "ETechCooldown",
+          "coefficients": {
+            "normal": -1.0,
+            "street_brawl": null
+          }
+        }
+      }
+    },
+    "ChargeHitCooldown": {
+      "base": {
+        "number": 0.15
+      }
+    },
+    "ChargePercentPerAbilityHit": {
+      "base": {
+        "number": 1.26
+      }
+    },
+    "ChargePercentPerBulletHit": {
+      "base": {
+        "number": 1.26
+      }
+    },
+    "ChargePercentPerHeadshot": {
+      "base": {
+        "number": 2.52
+      }
+    },
+    "ChargePercentPerHeavyMelee": {
+      "base": {
+        "number": 15.12
+      }
+    },
+    "ChargePercentPerLightMelee": {
+      "base": {
+        "number": 7.56
+      }
+    },
+    "ChargePercentPerSecondPerLeech": {
+      "base": {
+        "number": 0.15
+      }
+    },
+    "HeadshotHealBonusPercent": {
+      "base": {
+        "number": 15.0
+      }
+    },
+    "HealMaxHealthPercentPerShot": {
+      "base": {
+        "number": 0.0
+      }
+    },
+    "HealRegen": {
+      "base": {
+        "number": 25.0
+      },
+      "scaling": {
+        "healing_spirit": {
+          "normal": 0.2,
+          "street_brawl": null
+        }
+      }
+    },
+    "NonHeroChargeScalePercent": {
+      "base": {
+        "number": 35.0
+      }
+    },
+    "SecondaryShotHealPercent": {
+      "base": {
+        "number": 50.0
+      }
+    },
+    "StaminaRestorePerHit": {
+      "base": {
+        "number": 0.0
+      }
+    },
+    "SwapEndDelay": {
+      "base": {
+        "number": 1.8
+      }
+    },
+    "SwapInDelay": {
+      "base": {
+        "number": 1.3
+      }
+    },
+    "TechPower": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": 0.0
+      }
+    },
+    "WeaponPower": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": 0.0
+      }
+    }
+  }
+}

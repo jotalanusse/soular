@@ -1,0 +1,41 @@
+
+usercmd.protovalveextensions.protonetworkbasetypes.proto"Z
+CInButtonStatePB
+buttonstate1 (
+buttonstate2 (
+buttonstate3 (:¿‰"®
+CSubtickMoveStep
+button (
+pressed (
+when (
+analog_forward_delta (
+analog_left_delta (
+pitch_delta (
+	yaw_delta	 (:¿‰":
+CBaseUserCmdExecutionNotes
+ignored_reason (	:¿‰"ü
+CBaseUserCmdPB
+legacy_command_number (
+client_tick ($
+prediction_offset_ticks_x256 (%
+
+buttons_pb (2.CInButtonStatePB
+
+viewangles (2.CMsgQAngle
+forwardmove (
+leftmove (
+upmove (
+impulse (
+weaponselect	 (
+random_seed
+ (
+mousedx (
+mousedy ($
+pawn_entity_handle (:16777215(
+subtick_moves (2.CSubtickMoveStep
+move_crc (%
+consumed_server_angle_changes (
+	cmd_flags (4
+execution_notes (2.CBaseUserCmdExecutionNotes:¿‰"5
+CUserCmdBasePB
+base (2.CBaseUserCmdPB:¿‰

@@ -1,0 +1,11 @@
+syntax = "proto2";
+
+enum EDemoCommands {
+	DEM_Error = -1;
+	DEM_Stop = 0;
+	DEM_Packet = 7;
+}
+
+message CDemoPacket {
+	optional bytes data = 3;
+}

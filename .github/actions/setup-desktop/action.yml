@@ -1,0 +1,26 @@
+name: Set Up Desktop
+description: Install native dependencies and use the Rust version pinned in the checkout
+runs:
+  using: composite
+  steps:
+    - name: Install Linux build dependencies
+      if: runner.os == 'Linux'
+      shell: bash
+      run: |
+        sudo apt-get update -q
+        sudo apt-get install -y --no-install-recommends build-essential pkg-config cmake clang libclang-dev \
+          libfontconfig1-dev libwayland-dev libxkbcommon-dev libxkbcommon-x11-dev libxcb-xkb-dev \
+          libxcb1-dev libx11-dev libssl-dev patchelf squashfs-tools desktop-file-utils
+    - name: Check the Rust toolchain and native target
+      shell: bash
+      run: |
+        rustup show active-toolchain
+        rustc -vV
+        if [[ -n "${SOULAR_TARGET:-}" ]]; then
+          rustc -vV | tr -d '\r' | grep -Fx "host: $SOULAR_TARGET"
+        fi
+    - name: Restore the Rust build cache
+      if: env.RELEASE_BUILD != 'true'
+      uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0
+      with:
+        shared-key: ${{ env.SOULAR_TARGET || github.job }}

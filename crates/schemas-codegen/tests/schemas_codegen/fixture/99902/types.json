@@ -1,0 +1,552 @@
+{
+  "enums": [
+    {
+      "name": "Class_T",
+      "integer_type": "uint32",
+      "values": [
+        {
+          "name": "CLASS_NONE",
+          "value": 0
+        },
+        {
+          "name": "CLASS_PLAYER",
+          "value": 1
+        },
+        {
+          "name": "CLASS_PLAYER_ALLY",
+          "value": 2
+        },
+        {
+          "name": "CLASS_MODIFIER_THINKER",
+          "value": 3
+        },
+        {
+          "name": "CLASS_TROOPER",
+          "value": 4
+        },
+        {
+          "name": "CLASS_TROOPER_BOSS",
+          "value": 5
+        },
+        {
+          "name": "CLASS_TROOPER_NEUTRAL",
+          "value": 6
+        },
+        {
+          "name": "CLASS_NEUTRAL_WEAKPOINT",
+          "value": 7
+        },
+        {
+          "name": "CLASS_SUPER_NEUTRAL",
+          "value": 8
+        },
+        {
+          "name": "CLASS_ITEM_SHOP",
+          "value": 9
+        },
+        {
+          "name": "CLASS_ABILITY_SHOP",
+          "value": 10
+        },
+        {
+          "name": "CLASS_CORRUPTED_ITEM_SHOP",
+          "value": 11
+        },
+        {
+          "name": "CLASS_MINI_MAP_MARKER",
+          "value": 12
+        },
+        {
+          "name": "CLASS_ABILITY",
+          "value": 13
+        },
+        {
+          "name": "CLASS_ABILITY_PROJECTILE",
+          "value": 14
+        },
+        {
+          "name": "CLASS_CRATE",
+          "value": 15
+        },
+        {
+          "name": "CLASS_CRATE_SPAWN",
+          "value": 16
+        },
+        {
+          "name": "CLASS_PICKUP_SPAWN",
+          "value": 17
+        },
+        {
+          "name": "CLASS_SPAWNED_DRONE",
+          "value": 18
+        },
+        {
+          "name": "CLASS_ROLLERMINE",
+          "value": 19
+        },
+        {
+          "name": "CLASS_PERCHED_PREDATOR_PROJECTILE",
+          "value": 20
+        },
+        {
+          "name": "CLASS_SENTRY",
+          "value": 21
+        },
+        {
+          "name": "CLASS_BASE_SENTRY",
+          "value": 22
+        },
+        {
+          "name": "CLASS_DISPENSER",
+          "value": 23
+        },
+        {
+          "name": "CLASS_SPY_DRONE",
+          "value": 24
+        },
+        {
+          "name": "CLASS_GOLD_ORB",
+          "value": 25
+        },
+        {
+          "name": "CLASS_ZIP_LINE_NODE",
+          "value": 26
+        },
+        {
+          "name": "CLASS_TUNNEL_NODE",
+          "value": 27
+        },
+        {
+          "name": "CLASS_DESTROYABLE_BUILDING",
+          "value": 28
+        },
+        {
+          "name": "CLASS_BOSS_TIER_2",
+          "value": 29
+        },
+        {
+          "name": "CLASS_BOSS_BARRACKS",
+          "value": 30
+        },
+        {
+          "name": "CLASS_BOSS_TIER_3",
+          "value": 31
+        },
+        {
+          "name": "CLASS_BOSS_TIER_3_DRONE",
+          "value": 32
+        },
+        {
+          "name": "CLASS_ANNOUNCER",
+          "value": 33
+        },
+        {
+          "name": "CLASS_WEAK_NEUTRAL_CAMP",
+          "value": 34
+        },
+        {
+          "name": "CLASS_MEDIUM_NEUTRAL_CAMP",
+          "value": 35
+        },
+        {
+          "name": "CLASS_STRONG_NEUTRAL_CAMP",
+          "value": 36
+        },
+        {
+          "name": "CLASS_VAULT_NEUTRAL_CAMP",
+          "value": 37
+        },
+        {
+          "name": "CLASS_SUPER_NEUTRAL_CAMP",
+          "value": 38
+        },
+        {
+          "name": "CLASS_EXPLOSIVE_BARREL",
+          "value": 39
+        },
+        {
+          "name": "CLASS_BULLET_TIME_WARP",
+          "value": 40
+        },
+        {
+          "name": "CLASS_BREAKABLE_PROP_PICKUP",
+          "value": 41
+        },
+        {
+          "name": "CLASS_NEUTRAL_BUG",
+          "value": 42
+        },
+        {
+          "name": "CLASS_ITEM_PICKUP",
+          "value": 43
+        },
+        {
+          "name": "CLASS_GOLDEN_IDOL_PICKUP",
+          "value": 44
+        },
+        {
+          "name": "CLASS_KOTH_SPAWNER",
+          "value": 45
+        },
+        {
+          "name": "CLASS_HERO_CLONE",
+          "value": 46
+        },
+        {
+          "name": "CLASS_TRIGGER_HURT",
+          "value": 47
+        },
+        {
+          "name": "CLASS_DRONE_DISPENSER",
+          "value": 48
+        },
+        {
+          "name": "CLASS_HERO_MINION",
+          "value": 49
+        },
+        {
+          "name": "CLASS_RESPONDABLE_REQUEST_PING",
+          "value": 50
+        },
+        {
+          "name": "CLASS_PING_LOCATION_TRIGGER",
+          "value": 51
+        },
+        {
+          "name": "CLASS_DIRECTOR_CAMERA",
+          "value": 52
+        },
+        {
+          "name": "CLASS_BREAKABLE_PROP",
+          "value": 53
+        },
+        {
+          "name": "CLASS_TRIGGER_IDOL_RETURN",
+          "value": 54
+        },
+        {
+          "name": "CLASS_TRIGGER_SHOP_TUNNEL",
+          "value": 55
+        },
+        {
+          "name": "CLASS_TRIGGER_MAP_DISTRICT",
+          "value": 56
+        },
+        {
+          "name": "CLASS_TRIGGER_TELEPORT",
+          "value": 57
+        },
+        {
+          "name": "CLASS_TRIGGER_MODIFIER",
+          "value": 58
+        },
+        {
+          "name": "CLASS_TRIGGER_OBSCURED_VOLUME",
+          "value": 59
+        },
+        {
+          "name": "CLASS_TRIGGER_INVIS_VOLUME",
+          "value": 60
+        },
+        {
+          "name": "CLASS_TRIGGER_ZIPLINE_CAPTURE",
+          "value": 61
+        },
+        {
+          "name": "CLASS_TRIGGER_CATAPULT",
+          "value": 62
+        },
+        {
+          "name": "CLASS_TRIGGER_CLIMB_ROPE",
+          "value": 63
+        },
+        {
+          "name": "CLASS_TRIGGER_SECURE_SOULS",
+          "value": 64
+        },
+        {
+          "name": "CLASS_ICEPATH_SHARD",
+          "value": 65
+        },
+        {
+          "name": "CLASS_GUIDED_ARROW",
+          "value": 66
+        },
+        {
+          "name": "CLASS_PING_LOCATION",
+          "value": 67
+        },
+        {
+          "name": "CLASS_DUSTSTORM_PROJECTILE",
+          "value": 68
+        },
+        {
+          "name": "CLASS_CYCLONE_PROJECTILE",
+          "value": 69
+        },
+        {
+          "name": "CLASS_FIELD_SENTRY",
+          "value": 70
+        },
+        {
+          "name": "CLASS_ZAP_TRIGGER",
+          "value": 71
+        },
+        {
+          "name": "CLASS_VISCOUS_CUBE",
+          "value": 72
+        },
+        {
+          "name": "CLASS_FISSURE_WALL_SEGMENT",
+          "value": 73
+        },
+        {
+          "name": "CLASS_NANO_STATUE",
+          "value": 74
+        },
+        {
+          "name": "CLASS_TRAPPER_SPIDER",
+          "value": 75
+        },
+        {
+          "name": "CLASS_TRAPPER_WEBWALL",
+          "value": 76
+        },
+        {
+          "name": "CLASS_IMMOBILIZE_TRAP_PROJECTILE",
+          "value": 77
+        },
+        {
+          "name": "CLASS_MAGICIAN_TURRET",
+          "value": 78
+        },
+        {
+          "name": "CLASS_MID_STAIRS",
+          "value": 79
+        },
+        {
+          "name": "CLASS_PROP_MIDBOSS_INDICATOR",
+          "value": 80
+        },
+        {
+          "name": "CLASS_VAMPIREBAT_BATSWARM",
+          "value": 81
+        },
+        {
+          "name": "CLASS_VAMPIREBAT_BATSWARM_EXTRA",
+          "value": 82
+        },
+        {
+          "name": "CLASS_TRIGGER_HIDEOUT",
+          "value": 83
+        },
+        {
+          "name": "CLASS_SWAN_FEATHERBOOMERANG",
+          "value": 84
+        },
+        {
+          "name": "CLASS_BULLET_REDIRECT_VOLUME",
+          "value": 85
+        },
+        {
+          "name": "CLASS_PROJECTILE_TOUCH_VOLUME",
+          "value": 86
+        },
+        {
+          "name": "CLASS_BOOKWORM_KNIGHTCHARGE",
+          "value": 87
+        },
+        {
+          "name": "CLASS_DOORMAN_DOORWAY",
+          "value": 88
+        },
+        {
+          "name": "CLASS_HIDEOUT_INTERACTABLE_PROP",
+          "value": 89
+        },
+        {
+          "name": "CLASS_HIDEOUT_INTERACTABLE_TRIGGER",
+          "value": 90
+        },
+        {
+          "name": "CLASS_CAPTURE_POINT",
+          "value": 91
+        },
+        {
+          "name": "CLASS_KOTH_CAPTURE_POINT",
+          "value": 92
+        },
+        {
+          "name": "CLASS_ESCORT",
+          "value": 93
+        },
+        {
+          "name": "CLASS_NPC_FLYING_PIGEON",
+          "value": 94
+        },
+        {
+          "name": "CLASS_NPC_HIDEOUT_CAT",
+          "value": 95
+        },
+        {
+          "name": "CLASS_HIDEOUT_BALL",
+          "value": 96
+        },
+        {
+          "name": "CLASS_PRIEST_BEARTRAP_PROJECTILE",
+          "value": 97
+        },
+        {
+          "name": "CLASS_SHIELD",
+          "value": 98
+        },
+        {
+          "name": "CLASS_NECRO_SKELE",
+          "value": 99
+        },
+        {
+          "name": "CLASS_NECRO_HAUNTINGSKULL",
+          "value": 100
+        },
+        {
+          "name": "CLASS_NECRO_GRAVESTONE",
+          "value": 101
+        },
+        {
+          "name": "CLASS_TRIGGER_NO_PORTALS",
+          "value": 102
+        },
+        {
+          "name": "CLASS_FAMILIAR_SHIELD",
+          "value": 103
+        },
+        {
+          "name": "CLASS_TEAM_REVEAL_HERO_CARD",
+          "value": 104
+        },
+        {
+          "name": "CLASS_FAMILIAR_HELPINGHAND",
+          "value": 105
+        },
+        {
+          "name": "CLASS_MATCH_INTRO_HERO_CARD",
+          "value": 106
+        },
+        {
+          "name": "CLASS_SMALL_DEPLOYABLE",
+          "value": 107
+        },
+        {
+          "name": "CLASS_PLAYER_SPRAY",
+          "value": 108
+        },
+        {
+          "name": "CLASS_CHESSPIECE_QUEEN",
+          "value": 109
+        },
+        {
+          "name": "CLASS_CHESSPIECE_BISHOP",
+          "value": 110
+        },
+        {
+          "name": "CLASS_SOLDIER",
+          "value": 111
+        },
+        {
+          "name": "CLASS_ARTIST_TRANSFORMINGPROJECTILE",
+          "value": 112
+        },
+        {
+          "name": "CLASS_ARTIST_TIGER",
+          "value": 113
+        },
+        {
+          "name": "CLASS_ARTIST_STROKEBLOCKER",
+          "value": 114
+        },
+        {
+          "name": "CLASS_NURSE_REVIVAL_TARGET",
+          "value": 115
+        },
+        {
+          "name": "CLASS_RANKED_BADGE_PROP",
+          "value": 116
+        },
+        {
+          "name": "CLASS_LOCAL_PLAYER_RANKED_BADGE_PROP",
+          "value": 117
+        },
+        {
+          "name": "CLASS_RATKING_STANDARD",
+          "value": 118
+        },
+        {
+          "name": "CLASS_RATKING_RAT",
+          "value": 119
+        },
+        {
+          "name": "CLASS_RATKING_SEWER",
+          "value": 120
+        },
+        {
+          "name": "NUM_CLASSIFY_CLASSES",
+          "value": 121
+        }
+      ]
+    },
+    {
+      "name": "EFlexSlotTypes_t",
+      "integer_type": "uint16",
+      "values": [
+        {
+          "name": "EFlexSlot_Invalid",
+          "value": 0
+        },
+        {
+          "name": "EFlexSlot_Slot01",
+          "value": 1
+        },
+        {
+          "name": "EFlexSlot_Slot02",
+          "value": 2
+        },
+        {
+          "name": "EFlexSlot_Slot03",
+          "value": 4
+        },
+        {
+          "name": "EFlexSlot_Slot04",
+          "value": 8
+        },
+        {
+          "name": "EFlexSlot_Slot05",
+          "value": 16
+        }
+      ]
+    },
+    {
+      "name": "EMinimapHeight",
+      "integer_type": "uint8",
+      "values": [
+        {
+          "name": "NORMAL",
+          "value": 0
+        },
+        {
+          "name": "UP",
+          "value": 1
+        },
+        {
+          "name": "DOWN",
+          "value": 2
+        }
+      ]
+    }
+  ],
+  "wrappers": [
+    {
+      "name": "GameTick_t",
+      "value_type": "int32"
+    }
+  ]
+}

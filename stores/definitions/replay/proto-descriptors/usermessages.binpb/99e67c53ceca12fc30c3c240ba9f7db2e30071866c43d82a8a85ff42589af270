@@ -1,0 +1,704 @@
+
+usermessages.protonetworkbasetypes.proto"3
+CUserMessageAchievementEvent
+achievement ("‰
+#CUserMessageCloseCaptionPlaceholder
+string (	
+duration (
+from_player (+
+	ent_index (:-1B¢CEntityIndexª-1"/
+CUserMessageCurrentTimescale
+current ("y
+CUserMessageDesiredTimescale
+desired (
+acceleration (
+minblendrate (
+blenddeltamultiplier ("U
+CUserMessageFade
+duration (
+	hold_time (
+flags (
+color ("\
+CUserMessageShake
+command (
+	amplitude (
+	frequency (
+duration ("Y
+CUserMessageShakeDir!
+shake (2.CUserMessageShake
+	direction (2.CMsgVector"a
+CUserMessageWaterShake
+command (
+	amplitude (
+	frequency (
+duration ("z
+CUserMessageScreenTilt
+command (
+ease_in_out (
+angle (2.CMsgVector
+duration (
+time ("u
+CUserMessageSayText-
+playerindex (:-1B¢CEntityIndexª-1
+text (	
+chat (
+textallchat ("½
+CUserMessageSayText2-
+entityindex (:-1B¢CEntityIndexª-1
+chat (
+messagename (	
+param1 (	
+param2 (	
+param3 (	
+param4 (	
+textallchat ("|
+CUserMessageHudMsg
+channel (	
+x (	
+y (
+color1 (
+color2 (
+effect (
+message (	"&
+CUserMessageHudText
+message (	"2
+CUserMessageTextMsg
+dest (
+param (	"
+CUserMessageGameTitle"
+CUserMessageResetHUD"8
+CUserMessageSendAudio
+	soundname (	
+stop ("–
+CUserMessageAudioParameter*
+parameter_type (B¢CUtlStringToken*
+name_hash_code (B¢CUtlStringToken
+value (
+	int_value ("W
+CUserMessageVoiceMask
+gamerules_masks (
+	ban_masks (
+
+mod_enable ("
+CUserMessageRequestState"@
+CUserMessageRumble
+index (
+data (
+flags ("K
+CUserMessageSayTextChannel
+player (
+channel (
+text (	"«
+CUserMessageColoredText
+color (
+text (	
+reset (4
+context_player_slot (:-1B¢CPlayerSlotª-1
+context_value (
+context_team_id ("*
+CUserMessageItemPickup
+itemname (	")
+CUserMessageAmmoDenied
+ammo_id ("e
+CUserMessageShowMenu
+
+validslots (
+displaytime (
+needmore (
+
+menustring (	"K
+CUserMessageCreditsMsg
+rolltype (2
+.eRollType
+logo_length (";
+CEntityMessagePlayJingle
+
+entity_msg (2.CEntityMsg"T
+CEntityMessageScreenOverlay
+start_effect (
+
+entity_msg (2.CEntityMsg"]
+CEntityMessagePropagateForce
+impulse (2.CMsgVector
+
+entity_msg (2.CEntityMsg"Ó
+CEntityMessageDoSpark
+origin (2.CMsgVector-
+entityindex (:-1B¢CEntityIndexª-1
+radius (
+color (
+beams (
+thick (
+duration (
+
+entity_msg (2.CEntityMsg"g
+CEntityMessageFixAngle
+relative (
+angle (2.CMsgQAngle
+
+entity_msg (2.CEntityMsg"‡
+CUserMessageCameraTransition
+camera_type (
+duration (O
+params_data_driven (23.CUserMessageCameraTransition.Transition_DataDriveno
+Transition_DataDriven
+filename (	2
+attach_ent_index (:-1B¢CEntityIndexª-1
+duration ("ûA
+CUserMsg_ParticleManager
+type (2.PARTICLE_MESSAGE
+index (N
+release_particle_index (2..CUserMsg_ParticleManager.ReleaseParticleIndexA
+create_particle (2(.CUserMsg_ParticleManager.CreateParticleC
+destroy_particle (2).CUserMsg_ParticleManager.DestroyParticleV
+destroy_particle_involving (22.CUserMsg_ParticleManager.DestroyParticleInvolvingJ
+update_particle (21.CUserMsg_ParticleManager.UpdateParticle_OBSOLETEQ
+update_particle_fwd (24.CUserMsg_ParticleManager.UpdateParticleFwd_OBSOLETEW
+update_particle_orient	 (27.CUserMsg_ParticleManager.UpdateParticleOrient_OBSOLETER
+update_particle_fallback
+ (20.CUserMsg_ParticleManager.UpdateParticleFallbackN
+update_particle_offset (2..CUserMsg_ParticleManager.UpdateParticleOffsetH
+update_particle_ent (2+.CUserMsg_ParticleManager.UpdateParticleEntW
+update_particle_should_draw (22.CUserMsg_ParticleManager.UpdateParticleShouldDrawU
+update_particle_set_frozen (21.CUserMsg_ParticleManager.UpdateParticleSetFrozen_
+change_control_point_attachment (26.CUserMsg_ParticleManager.ChangeControlPointAttachmentN
+update_entity_position (2..CUserMsg_ParticleManager.UpdateEntityPositionW
+set_particle_fow_properties (22.CUserMsg_ParticleManager.SetParticleFoWPropertiesD
+set_particle_text (2).CUserMsg_ParticleManager.SetParticleTextZ
+set_particle_should_check_fow (23.CUserMsg_ParticleManager.SetParticleShouldCheckFoWO
+set_control_point_model (2..CUserMsg_ParticleManager.SetControlPointModelU
+set_control_point_snapshot (21.CUserMsg_ParticleManager.SetControlPointSnapshotL
+set_texture_attribute (2-.CUserMsg_ParticleManager.SetTextureAttributeZ
+set_scene_object_generic_flag (23.CUserMsg_ParticleManager.SetSceneObjectGenericFlag]
+set_scene_object_tint_and_desat (24.CUserMsg_ParticleManager.SetSceneObjectTintAndDesatN
+destroy_particle_named (2..CUserMsg_ParticleManager.DestroyParticleNamedK
+particle_skip_to_time (2,.CUserMsg_ParticleManager.ParticleSkipToTimeH
+particle_can_freeze (2+.CUserMsg_ParticleManager.ParticleCanFreezeW
+set_named_value_context (26.CUserMsg_ParticleManager.SetParticleNamedValueContextT
+update_particle_transform (21.CUserMsg_ParticleManager.UpdateParticleTransformg
+#particle_freeze_transition_override (2:.CUserMsg_ParticleManager.ParticleFreezeTransitionOverrideT
+freeze_particle_involving  (21.CUserMsg_ParticleManager.FreezeParticleInvolving]
+add_modellist_override_element! (25.CUserMsg_ParticleManager.AddModellistOverrideElementR
+clear_modellist_override" (20.CUserMsg_ParticleManager.ClearModellistOverrideF
+create_physics_sim# (2*.CUserMsg_ParticleManager.CreatePhysicsSimH
+destroy_physics_sim$ (2+.CUserMsg_ParticleManager.DestroyPhysicsSim5
+	set_vdata% (2".CUserMsg_ParticleManager.SetVDataL
+set_material_override& (2-.CUserMsg_ParticleManager.SetMaterialOverride1
+add_fan' (2 .CUserMsg_ParticleManager.AddFan7
+
+update_fan( (2#.CUserMsg_ParticleManager.UpdateFanW
+set_particle_cluster_growth) (22.CUserMsg_ParticleManager.SetParticleClusterGrowth7
+
+remove_fan* (2#.CUserMsg_ParticleManager.RemoveFanD
+create_smoke_grid+ (2).CUserMsg_ParticleManager.CreateSmokeGridJ
+set_override_texture, (2,.CUserMsg_ParticleManager.SetOverrideTexture
+ReleaseParticleIndexŠ
+CreateParticle
+particle_name_index (
+attach_type (E
+entity_handle (:16777215B$¢CEHandleNetworkableIntª16777215S
+entity_handle_for_modifiers (:16777215B$¢CEHandleNetworkableIntª16777215
+apply_voice_ban_rules (
+team_behavior (#
+control_point_configuration (	
+cluster (
+endcap_time	 ()
+aggregation_position
+ (2.CMsgVector.
+DestroyParticle
+destroy_immediately (~
+DestroyParticleInvolving
+destroy_immediately (E
+entity_handle (:16777215B$¢CEHandleNetworkableIntª16777215¬
+DestroyParticleNamed
+particle_name_index (E
+entity_handle (:16777215B$¢CEHandleNetworkableIntª16777215
+destroy_immediately (
+play_endcap (O
+UpdateParticle_OBSOLETE
+control_point (
+position (2.CMsgVectorQ
+UpdateParticleFwd_OBSOLETE
+control_point (
+forward (2.CMsgVector¯
+UpdateParticleOrient_OBSOLETE
+control_point (
+forward (2.CMsgVector%
+deprecated_right (2.CMsgVector
+up (2.CMsgVector
+left (2.CMsgVector•
+UpdateParticleTransform
+control_point (
+position (2.CMsgVector$
+orientation (2.CMsgQuaternion
+interpolation_interval (N
+UpdateParticleFallback
+control_point (
+position (2.CMsgVectort
+UpdateParticleOffset
+control_point ("
+origin_offset (2.CMsgVector!
+angle_offset (2.CMsgQAngle§
+UpdateParticleEnt
+control_point (E
+entity_handle (:16777215B$¢CEHandleNetworkableIntª16777215
+attach_type (
+
+attachment (&
+fallback_position (2.CMsgVector
+include_wearables ($
+offset_position (2.CMsgVector"
+offset_angles (2.CMsgQAngleJ
+UpdateParticleSetFrozen
+
+set_frozen (
+transition_duration (/
+UpdateParticleShouldDraw
+should_draw (•
+ChangeControlPointAttachment
+attachment_old (
+attachment_new (E
+entity_handle (:16777215B$¢CEHandleNetworkableIntª16777215|
+UpdateEntityPositionE
+entity_handle (:16777215B$¢CEHandleNetworkableIntª16777215
+position (2.CMsgVectore
+SetParticleFoWProperties
+fow_control_point (
+fow_control_point2 (
+
+fow_radius (.
+SetParticleShouldCheckFoW
+	check_fow (A
+SetControlPointModel
+control_point (
+
+model_name (	G
+SetControlPointSnapshot
+control_point (
+snapshot_name (	1
+SetParticleText
+text (	
+localize (C
+SetTextureAttribute
+attribute_name (	
+texture_name (	*
+SetOverrideTexture
+texture_name (	/
+SetSceneObjectGenericFlag
+
+flag_value (9
+SetSceneObjectTintAndDesat
+tint (
+desat (*
+ParticleSkipToTime
+skip_to_time ('
+ParticleCanFreeze
+
+can_freeze (F
+ ParticleFreezeTransitionOverride"
+freeze_transition_override (‘
+FreezeParticleInvolving
+
+set_frozen (
+transition_duration (E
+entity_handle (:16777215B$¢CEHandleNetworkableIntª16777215]
+AddModellistOverrideElement
+
+model_name (	
+spawn_probability (
+groupid ()
+ClearModellistOverride
+groupid (Ž
+SetParticleNamedValueContext^
+float_values (2H.CUserMsg_ParticleManager.SetParticleNamedValueContext.FloatContextValue`
+vector_values (2I.CUserMsg_ParticleManager.SetParticleNamedValueContext.VectorContextValuef
+transform_values (2L.CUserMsg_ParticleManager.SetParticleNamedValueContext.TransformContextValue]
+ehandle_values (2E.CUserMsg_ParticleManager.SetParticleNamedValueContext.EHandleContext;
+FloatContextValue
+value_name_hash (
+value (I
+VectorContextValue
+value_name_hash (
+value (2.CMsgVectoro
+TransformContextValue
+value_name_hash (
+angles (2.CMsgQAngle 
+translation (2.CMsgVectorl
+EHandleContext
+value_name_hash (A
+	ent_index (:16777215B$¢CEHandleNetworkableIntª16777215l
+CreatePhysicsSim
+prop_group_name (	#
+use_high_quality_simulation (
+max_particle_count (
+DestroyPhysicsSim%
+CreateSmokeGrid
+
+vdata_name (	
+SetVData
+
+vdata_name (	F
+SetMaterialOverride
+material_name (	
+include_children (‰
+AddFan
+active ( 
+bounds_mins (2.CMsgVector 
+bounds_maxs (2.CMsgVector
+
+fan_origin (2.CMsgVector&
+fan_origin_offset (2.CMsgVector"
+fan_direction (2.CMsgVector
+force (
+fan_force_curve (	
+falloff	 (
+pull_towards_point
+ (
+curve_min_dist (
+curve_max_dist (
+fan_type (
+cone_start_radius (
+cone_end_radius (
+cone_length (E
+entity_handle (:16777215B$¢CEHandleNetworkableIntª16777215
+attachment_name (	ä
+	UpdateFan
+active (
+
+fan_origin (2.CMsgVector&
+fan_origin_offset (2.CMsgVector"
+fan_direction (2.CMsgVector
+fan_ramp_ratio ( 
+bounds_mins (2.CMsgVector 
+bounds_maxs (2.CMsgVector
+	RemoveFanI
+SetParticleClusterGrowth
+duration (
+origin (2.CMsgVector*dÉ:€µ€ "%
+CUserMsg_HudError
+order_id ("<
+CUserMsg_CustomGameEvent
+
+event_name (	
+data ("
+CUserMessageHapticsManagerPulse
+hand_id (
+effect_amplitude (
+effect_frequency (
+effect_duration ("|
+ CUserMessageHapticsManagerEffect
+hand_id (1
+effect_name_hash_code (B¢CUtlStringToken
+effect_scale ("E
+CUserMessageAnimStateGraphState
+entity_index (
+data ("_
+CUserMessageUpdateCssClasses
+target_world_panel (
+css_classes (	
+is_add ("1
+CUserMessageServerFrameTime
+
+frame_time ("4
+ CUserMessageLagCompensationError
+distance ("G
+CUserMessageRequestDllStatus
+
+dll_action (	
+full_report ("j
+CUserMessageRequestUtilAction
+util1 (
+util2 (
+util3 (
+util4 (
+util5 ("ø
+CUserMessage_UtilMsg_Response
+crc (
+
+item_count (
+crc2 (
+item_count2 (
+crc_part (
+	crc_part2 (
+client_timestamp (
+platform (>
+itemdetails	 (2).CUserMessage_UtilMsg_Response.ItemDetail
+	itemgroup
+ (
+total_count (
+total_count2 (D
+
+ItemDetail
+index (
+hash (
+crc (
+name (	"¡
+CUserMessage_DllStatus
+file_report (	
+command_line (	
+total_files (
+
+process_id (
+	osversion (
+client_time (9
+diagnostics (2$.CUserMessage_DllStatus.CVDiagnostic0
+modules (2.CUserMessage_DllStatus.CModuleQ
+CVDiagnostic
+
+id (
+extended (
+value (
+string_value (	K
+CModule
+	base_addr (
+name (	
+size (
+	timestamp ("R
+CUserMessageRequestInventory
+	inventory (
+offset (
+options ("÷
+CUserMessage_Inventory_Response
+crc (
+
+item_count (
+	osversion (
+	perf_time (
+client_timestamp (
+platform (E
+inventories	 (20.CUserMessage_Inventory_Response.InventoryDetailF
+inventories2
+ (20.CUserMessage_Inventory_Response.InventoryDetailF
+inventories3 (20.CUserMessage_Inventory_Response.InventoryDetail
+inv_type (
+build_version (
+instance (
+
+start_time (º
+InventoryDetail
+index (
+primary (
+offset (
+first (
+base (
+name (	
+	base_name (	
+base_detail (
+	base_time	 (
+	base_hash
+ ("¸
+CUserMessageRequestDiagnostic>
+diagnostics (2).CUserMessageRequestDiagnostic.DiagnosticÖ
+
+Diagnostic
+index (
+offset (
+param (
+length (
+type (
+base (
+range (
+extent (
+detail	 (
+name
+ (	
+alias (	
+	vardetail (
+context ("À
+ CUserMessage_Diagnostic_ResponseA
+diagnostics (2,.CUserMessage_Diagnostic_Response.Diagnostic
+build_version (
+instance (
+
+start_time (
+	osversion (
+platform (ö
+
+Diagnostic
+index (
+offset (
+param (
+length (
+detail (
+base (
+range (
+type (
+name
+ (	
+alias (	
+backup (
+context (
+control (
+augment (
+placebo ("l
+CUserMessage_ExtraUserData
+item (
+value1 (
+value2 (
+detail1 (
+detail2 ("á
+ CUserMessage_NotifyResponseFound+
+	ent_index (:-1B¢CEntityIndexª-1
+	rule_name (	
+response_value (	
+response_concept (	<
+criteria (2*.CUserMessage_NotifyResponseFound.Criteria
+int_criteria_names (B
+int_criteria_values (B 
+float_criteria_names (B
+float_criteria_values	 (!
+symbol_criteria_names
+ (B"
+symbol_criteria_values (B
+speak_result (.
+Criteria
+name_symbol (
+value (	"Õ
+$CUserMessage_PlayResponseConditional+
+	ent_index (:-1B¢CEntityIndexª-1$
+player_slots (B¢CPlayerSlot
+response (	
+
+ent_origin (2.CMsgVector
+	pre_delay (
+mix_priority (")
+CUserMessage_UsageReport
+usage (	"è
+ CUserMessage_RemoteServerCommand<
+ecommand (2*.CUserMessage_RemoteServerCommand.ECommand
+convar (	
+value (	
+command_str (	
+command_args (	"<
+ECommand
+ECommandChangeConVar
+ECommandRunCommand"±
+ CUserMessageRemoteServerResponseH
+command_result (20.CUserMessageRemoteServerResponse.ECommandResult
+request (	
+results (	" 
+ECommandResult
+EResultSuccess
+EResultServerDoesntAllow!
+EResultClientNotAuthenticated
+EResultClientNotAllowed
+EResultCommandNotAllowed*É	
+EBaseUserMessages
+UM_AchievementEvente
+UM_CurrentTimescaleh
+UM_DesiredTimescalei
+UM_Fadej
+UM_GameTitlek
+	UM_HudMsgn
+
+UM_HudTexto
+UM_ColoredTextq
+UM_RequestStater
+UM_ResetHUDs
+	UM_Rumblet
+
+UM_SayTextu
+UM_SayText2v
+UM_SayTextChannelw
+UM_Shakex
+UM_ShakeDiry
+UM_WaterShakez
+
+UM_TextMsg|
+UM_ScreenTilt}
+UM_VoiceMask€
+UM_SendAudio‚
+UM_ItemPickupƒ
+UM_AmmoDenied„
+UM_ShowMenu†
+UM_CreditsMsg‡
+UM_CloseCaptionPlaceholderŽ
+UM_CameraTransition
+UM_AudioParameter
+UM_ParticleManager‘
+UM_HudError’
+UM_CustomGameEvent”
+UM_AnimGraphUpdate•
+UM_HapticsManagerPulse–
+UM_HapticsManagerEffect—
+UM_UpdateCssClasses™
+UM_ServerFrameTimeš
+UM_LagCompensationError›
+UM_RequestDllStatusœ
+UM_RequestUtilAction
+UM_UtilActionResponsež
+UM_DllStatusResponseŸ
+UM_RequestInventory 
+UM_InventoryResponse¡
+UM_RequestDiagnostic¢
+UM_DiagnosticResponse£
+UM_ExtraUserData¤
+UM_NotifyResponseFound¥
+UM_PlayResponseConditional¦
+UM_UserSentBugBug§
+UM_UsageReport¨
+UM_RemoteServerCommand©
+UM_RemoteServerResponseª
+UM_MAX_BASEÈ*{
+EBaseEntityMessages
+EM_PlayJingleˆ
+EM_ScreenOverlay‰
+EM_PropagateForce‹
+
+EM_DoSparkŒ
+EM_FixAngle*o
+	eRollType
+	ROLL_NONEÿÿÿÿÿÿÿÿÿ
+
+ROLL_STATS 
+ROLL_CREDITS
+ROLL_LATE_JOIN_LOGO
+ROLL_OUTTRO*Ó
+PARTICLE_MESSAGE&
+"GAME_PARTICLE_MANAGER_EVENT_CREATE &
+"GAME_PARTICLE_MANAGER_EVENT_UPDATE.
+*GAME_PARTICLE_MANAGER_EVENT_UPDATE_FORWARD2
+.GAME_PARTICLE_MANAGER_EVENT_UPDATE_ORIENTATION/
++GAME_PARTICLE_MANAGER_EVENT_UPDATE_FALLBACK*
+&GAME_PARTICLE_MANAGER_EVENT_UPDATE_ENT-
+)GAME_PARTICLE_MANAGER_EVENT_UPDATE_OFFSET'
+#GAME_PARTICLE_MANAGER_EVENT_DESTROY1
+-GAME_PARTICLE_MANAGER_EVENT_DESTROY_INVOLVING'
+#GAME_PARTICLE_MANAGER_EVENT_RELEASE	'
+#GAME_PARTICLE_MANAGER_EVENT_LATENCY
++
+'GAME_PARTICLE_MANAGER_EVENT_SHOULD_DRAW&
+"GAME_PARTICLE_MANAGER_EVENT_FROZEN?
+;GAME_PARTICLE_MANAGER_EVENT_CHANGE_CONTROL_POINT_ATTACHMENT6
+2GAME_PARTICLE_MANAGER_EVENT_UPDATE_ENTITY_POSITION2
+.GAME_PARTICLE_MANAGER_EVENT_SET_FOW_PROPERTIES(
+$GAME_PARTICLE_MANAGER_EVENT_SET_TEXT4
+0GAME_PARTICLE_MANAGER_EVENT_SET_SHOULD_CHECK_FOW7
+3GAME_PARTICLE_MANAGER_EVENT_SET_CONTROL_POINT_MODEL:
+6GAME_PARTICLE_MANAGER_EVENT_SET_CONTROL_POINT_SNAPSHOT5
+1GAME_PARTICLE_MANAGER_EVENT_SET_TEXTURE_ATTRIBUTE=
+9GAME_PARTICLE_MANAGER_EVENT_SET_SCENE_OBJECT_GENERIC_FLAG?
+;GAME_PARTICLE_MANAGER_EVENT_SET_SCENE_OBJECT_TINT_AND_DESAT-
+)GAME_PARTICLE_MANAGER_EVENT_DESTROY_NAMED,
+(GAME_PARTICLE_MANAGER_EVENT_SKIP_TO_TIME*
+&GAME_PARTICLE_MANAGER_EVENT_CAN_FREEZE7
+3GAME_PARTICLE_MANAGER_EVENT_SET_NAMED_VALUE_CONTEXT0
+,GAME_PARTICLE_MANAGER_EVENT_UPDATE_TRANSFORM:
+6GAME_PARTICLE_MANAGER_EVENT_FREEZE_TRANSITION_OVERRIDE0
+,GAME_PARTICLE_MANAGER_EVENT_FREEZE_INVOLVING>
+:GAME_PARTICLE_MANAGER_EVENT_ADD_MODELLIST_OVERRIDE_ELEMENT8
+4GAME_PARTICLE_MANAGER_EVENT_CLEAR_MODELLIST_OVERRIDE2
+.GAME_PARTICLE_MANAGER_EVENT_CREATE_PHYSICS_SIM 3
+/GAME_PARTICLE_MANAGER_EVENT_DESTROY_PHYSICS_SIM!)
+%GAME_PARTICLE_MANAGER_EVENT_SET_VDATA"5
+1GAME_PARTICLE_MANAGER_EVENT_SET_MATERIAL_OVERRIDE#'
+#GAME_PARTICLE_MANAGER_EVENT_ADD_FAN$*
+&GAME_PARTICLE_MANAGER_EVENT_UPDATE_FAN%2
+.GAME_PARTICLE_MANAGER_EVENT_SET_CLUSTER_GROWTH&*
+&GAME_PARTICLE_MANAGER_EVENT_REMOVE_FAN'1
+-GAME_PARTICLE_MANAGER_EVENT_CREATE_SMOKE_GRID(4
+0GAME_PARTICLE_MANAGER_EVENT_SET_OVERRIDE_TEXTURE)*t
+EHapticPulseType
+VR_HAND_HAPTIC_PULSE_LIGHT 
+VR_HAND_HAPTIC_PULSE_MEDIUM
+VR_HAND_HAPTIC_PULSE_STRONGB’basetypes.h’entityhandle.h

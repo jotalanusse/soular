@@ -1,0 +1,123 @@
+name: Desktop Release
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: desktop-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  CARGO_INCREMENTAL: "0"
+  CARGO_PROFILE_DEV_DEBUG: "0"
+  CARGO_PROFILE_DEV_OPT_LEVEL: "0"
+
+jobs:
+  code-checks:
+    name: Code Checks
+    uses: ./.github/workflows/code-checks.yml
+
+  plan:
+    name: Plan desktop release
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      version: ${{ steps.plan.outputs.version }}
+      packages: ${{ steps.plan.outputs.packages }}
+      publish: >-
+        ${{ github.event_name == 'push' &&
+            github.repository == 'jotalanusse/soular' &&
+            !github.event.repository.private &&
+            vars.SOULAR_RELEASES_ENABLED == 'true' }}
+    steps:
+      - &checkout
+        name: Check out full version history
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Calculate the version and download names
+        id: plan
+        run: |
+          plan=$(cargo xtask release plan)
+          jq -r '"version=\(.version)", "packages=\(.packages)"' <<< "$plan" >> "$GITHUB_OUTPUT"
+
+  build-packages:
+    name: Build Packages
+    needs: plan
+    uses: ./.github/workflows/build-packages.yml
+    with:
+      version: ${{ needs.plan.outputs.version }}
+      packages: ${{ needs.plan.outputs.packages }}
+      release: ${{ needs.plan.outputs.publish == 'true' }}
+
+  verify:
+    name: Desktop readiness
+    needs: [code-checks, plan, build-packages]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Require every check and build to pass
+        if: >-
+          needs.code-checks.result != 'success' ||
+          needs.plan.result != 'success' ||
+          needs.build-packages.result != 'success'
+        run: exit 1
+
+      - *checkout
+      - name: Download native packages
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          pattern: soular-*-${{ needs.plan.outputs.version }}
+          merge-multiple: true
+          path: dist
+
+      - name: Verify all packages with a temporary key
+        run: cargo xtask release manifest --directory dist --dry-run
+
+  publish-api:
+    name: Publish API reference
+    needs: code-checks
+    if: needs.code-checks.outputs.api-ready == 'true'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    concurrency: github-pages
+    steps:
+      - name: Check the current main commit
+        id: main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq '"sha=\(.sha)"' >> "$GITHUB_OUTPUT"
+
+      - name: Deploy the checked Rust documentation
+        if: steps.main.outputs.sha == github.sha
+        id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346
+
+  publish-release:
+    name: Publish Release
+    needs: [plan, verify]
+    if: needs.plan.outputs.publish == 'true'
+    uses: ./.github/workflows/publish-release.yml
+    permissions:
+      contents: write
+    with:
+      version: ${{ needs.plan.outputs.version }}
+    secrets:
+      SOULAR_UPDATE_PRIVATE_KEY: ${{ secrets.SOULAR_UPDATE_PRIVATE_KEY }}

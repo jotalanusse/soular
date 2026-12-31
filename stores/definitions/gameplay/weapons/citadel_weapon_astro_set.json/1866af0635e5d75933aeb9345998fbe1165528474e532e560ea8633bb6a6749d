@@ -1,0 +1,441 @@
+{
+  "name": "citadel_weapon_astro_set",
+  "primary_profile": {
+    "m_AimingShootSpreadPenalty": {
+      "source": {
+        "type": "array",
+        "value": [
+          {
+            "type": "float64",
+            "value": 0
+          },
+          {
+            "type": "float64",
+            "value": 4602678819172646912
+          }
+        ]
+      }
+    },
+    "m_HorizontalRecoil": {
+      "source": {
+        "type": "object",
+        "value": {
+          "m_Range": {
+            "type": "array",
+            "value": [
+              {
+                "type": "float64",
+                "value": 0
+              },
+              {
+                "type": "float64",
+                "value": 0
+              }
+            ]
+          },
+          "m_flBurstExponent": {
+            "type": "float64",
+            "value": 0
+          }
+        }
+      }
+    },
+    "m_Spread": {
+      "number": 0.0
+    },
+    "m_StandingSpread": {
+      "number": 1.5
+    },
+    "m_VerticallRecoil": {
+      "source": {
+        "type": "object",
+        "value": {
+          "m_Range": {
+            "type": "array",
+            "value": [
+              {
+                "type": "float64",
+                "value": 4598175219545276416
+              },
+              {
+                "type": "float64",
+                "value": 4602678819172646912
+              }
+            ]
+          },
+          "m_flBurstConstant": {
+            "type": "float64",
+            "value": 0
+          },
+          "m_flBurstExponent": {
+            "type": "float64",
+            "value": 0
+          },
+          "m_flBurstSlope": {
+            "type": "float64",
+            "value": 0
+          }
+        }
+      }
+    },
+    "m_bBulletShouldUseVerlet": {
+      "boolean": true
+    },
+    "m_bCanZoom": {
+      "boolean": true
+    },
+    "m_flBulletDamage": {
+      "number": 19.7
+    },
+    "m_flBulletGravityScale": {
+      "number": 0.0
+    },
+    "m_flBulletInheritShooterVelocityScale": {
+      "number": 0.0
+    },
+    "m_flBulletLifetime": {
+      "number": 2.0
+    },
+    "m_flBulletRadius": {
+      "number": 5.0
+    },
+    "m_flBulletReflectAmount": {
+      "number": 1.0
+    },
+    "m_flBulletReflectScale": {
+      "number": 0.0
+    },
+    "m_flBulletSpeed": {
+      "number": 45500.0
+    },
+    "m_flBulletWhizDistance": {
+      "number": 80.0
+    },
+    "m_flCritBonusAgainstNPCs": {
+      "number": 0.0
+    },
+    "m_flCritBonusEnd": {
+      "number": 1.65
+    },
+    "m_flCritBonusEndRange": {
+      "number": 1500.0
+    },
+    "m_flCritBonusStart": {
+      "number": 1.65
+    },
+    "m_flCritBonusStartRange": {
+      "number": 500.0
+    },
+    "m_flCycleTime": {
+      "number": 0.4725
+    },
+    "m_flDamageFalloffBias": {
+      "number": 0.5
+    },
+    "m_flDamageFalloffEndRange": {
+      "number": 2264.0
+    },
+    "m_flDamageFalloffEndScale": {
+      "number": 0.1
+    },
+    "m_flDamageFalloffStartRange": {
+      "number": 787.0
+    },
+    "m_flDamageFalloffStartScale": {
+      "number": 1.0
+    },
+    "m_flDamageForce": {
+      "number": 50.0
+    },
+    "m_flHorizontalPunch": {
+      "number": 0.0
+    },
+    "m_flIntraBurstCycleTime": {
+      "number": 0.0
+    },
+    "m_flIronSightsTime": {
+      "number": 0.1
+    },
+    "m_flRange": {
+      "number": 7000.0
+    },
+    "m_flRecoilRecoveryDelayFactor": {
+      "number": 0.1
+    },
+    "m_flRecoilRecoverySpeed": {
+      "number": 5.0
+    },
+    "m_flRecoilShotIndexRecoveryTimeFactor": {
+      "number": 0.25
+    },
+    "m_flRecoilShotIndexRecoveryTimePerShot": {
+      "number": 0.2
+    },
+    "m_flRecoilSpeed": {
+      "number": 6.0
+    },
+    "m_flRecycleTime": {
+      "number": 1.0
+    },
+    "m_flReloadMoveSpeed": {
+      "text": "10000"
+    },
+    "m_flScatterYawScale": {
+      "number": 1.0
+    },
+    "m_flShootMoveSpeedPercent": {
+      "number": 0.75
+    },
+    "m_flShootSpreadPenaltyDecay": {
+      "number": 3.0
+    },
+    "m_flShootSpreadPenaltyDecayDelay": {
+      "number": 0.1
+    },
+    "m_flShootSpreadPenaltyPerShot": {
+      "number": 1.0
+    },
+    "m_flShootingUpSpreadPenalty": {
+      "number": 0.0
+    },
+    "m_flVerticalPunch": {
+      "number": 0.0
+    },
+    "m_flZoomFOV": {
+      "number": 35.0
+    },
+    "m_flZoomFOV_Relative": {
+      "number": -40.0
+    },
+    "m_flZoomMoveSpeedPercent": {
+      "number": 1.0
+    },
+    "m_iBullets": {
+      "number": 1.0
+    },
+    "m_iBurstShotCount": {
+      "number": 1.0
+    },
+    "m_iClipSize": {
+      "number": 10.0
+    },
+    "m_mapImpactEffects": {
+      "source": {
+        "type": "object",
+        "value": {
+          "concrete": {
+            "type": "object",
+            "value": {
+              "m_strDecal": {
+                "type": "string",
+                "value": "Impact.Concrete"
+              },
+              "m_strParticle": {
+                "type": "tagged",
+                "value": {
+                  "flag": 2,
+                  "value": {
+                    "type": "string",
+                    "value": "particles/impact_fx/impact_spark_spray_large.vpcf"
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "type": "object",
+            "value": {
+              "m_strDecal": {
+                "type": "string",
+                "value": "Impact.Concrete"
+              },
+              "m_strParticle": {
+                "type": "tagged",
+                "value": {
+                  "flag": 2,
+                  "value": {
+                    "type": "string",
+                    "value": "particles/impact_fx/impact_spark_spray_large.vpcf"
+                  }
+                }
+              },
+              "m_strSound": {
+                "type": "tagged",
+                "value": {
+                  "flag": 4,
+                  "value": {
+                    "type": "string",
+                    "value": "Default.BulletImpact"
+                  }
+                }
+              }
+            }
+          },
+          "dirt": {
+            "type": "object",
+            "value": {}
+          },
+          "flesh": {
+            "type": "object",
+            "value": {
+              "m_strDecal": {
+                "type": "string",
+                "value": ""
+              },
+              "m_strParticle": {
+                "type": "tagged",
+                "value": {
+                  "flag": 2,
+                  "value": {
+                    "type": "string",
+                    "value": "particles/blood_impact/blood_impact_red_01.vpcf"
+                  }
+                }
+              }
+            }
+          },
+          "leafy_tree": {
+            "type": "object",
+            "value": {}
+          },
+          "metal": {
+            "type": "object",
+            "value": {}
+          },
+          "metalvehicle": {
+            "type": "object",
+            "value": {}
+          },
+          "portals": {
+            "type": "object",
+            "value": {
+              "m_strDecal": {
+                "type": "string",
+                "value": "Impact.Concrete"
+              },
+              "m_strParticle": {
+                "type": "tagged",
+                "value": {
+                  "flag": 2,
+                  "value": {
+                    "type": "string",
+                    "value": "particles/impact_fx/impact_spark_spray_large.vpcf"
+                  }
+                }
+              },
+              "m_strSound": {
+                "type": "tagged",
+                "value": {
+                  "flag": 4,
+                  "value": {
+                    "type": "string",
+                    "value": ""
+                  }
+                }
+              }
+            }
+          },
+          "solidmetal": {
+            "type": "object",
+            "value": {
+              "m_strDecal": {
+                "type": "string",
+                "value": "Impact.Concrete"
+              },
+              "m_strParticle": {
+                "type": "tagged",
+                "value": {
+                  "flag": 2,
+                  "value": {
+                    "type": "string",
+                    "value": "particles/impact_fx/impact_spark_spray_large.vpcf"
+                  }
+                }
+              }
+            }
+          },
+          "wood": {
+            "type": "object",
+            "value": {
+              "m_strDecal": {
+                "type": "string",
+                "value": "Impact.Wood"
+              },
+              "m_strParticle": {
+                "type": "tagged",
+                "value": {
+                  "flag": 2,
+                  "value": {
+                    "type": "string",
+                    "value": "particles/impact_fx/impact_wood.vpcf"
+                  }
+                }
+              }
+            }
+          },
+          "wood_plank": {
+            "type": "object",
+            "value": {
+              "m_strDecal": {
+                "type": "string",
+                "value": "Impact.Wood"
+              },
+              "m_strParticle": {
+                "type": "tagged",
+                "value": {
+                  "flag": 2,
+                  "value": {
+                    "type": "string",
+                    "value": "particles/impact_fx/impact_wood.vpcf"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "m_reloadDuration": {
+      "number": 2.75
+    },
+    "m_strBulletImpactSound": {
+      "text": "Holliday.Wpn.Impact"
+    },
+    "m_strBulletWhizSound": {
+      "text": "Holliday.Wpn.Whizby"
+    },
+    "m_strFirstShotSound": {
+      "text": "Holliday.Wpn.Fire.First"
+    },
+    "m_strLocalPlayerBulletImpactHeavySound": {
+      "text": "Player.Bullet.Impact.Hero.Large"
+    },
+    "m_strLocalPlayerBulletImpactSound": {
+      "text": "Player.Bullet.Impact.Hero"
+    },
+    "m_strReloadEndSound": {
+      "text": ""
+    },
+    "m_strReloadSound": {
+      "text": "Holliday.Wpn.Reload.Start"
+    },
+    "m_strShootSound": {
+      "text": "Holliday.Wpn.Fire"
+    },
+    "m_strWeaponImpactEffect": {
+      "text": "particles/weapon_fx/default_tracer_impact.vpcf"
+    },
+    "m_strZoomInSound": {
+      "text": "Holliday.Wpn.ZoomIn"
+    },
+    "m_strZoomOutSound": {
+      "text": "Holliday.Wpn.ZoomOut"
+    },
+    "m_szBulletTravelTracerParticle": {
+      "text": "particles/weapon_fx/astro/astro_tracer.vpcf"
+    },
+    "m_szMuzzleFlashEffectName": {
+      "text": "particles/weapon_fx/astro/astro_muzzle_flash.vpcf"
+    }
+  }
+}

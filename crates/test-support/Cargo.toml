@@ -1,0 +1,13 @@
+[package]
+name = "soular-test-support"
+description = "Test helpers for Deadlock (Source 2) demos: a bit writer, a demo-file writer, byte varints, field path codes, Valve's class and message names, the corpus full-packet interval, a temporary directory, a one-byte reader, the missing-game switch and the game root, a test result type and the qualification report writer."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+tempfile.workspace = true
+
+[lints]
+workspace = true

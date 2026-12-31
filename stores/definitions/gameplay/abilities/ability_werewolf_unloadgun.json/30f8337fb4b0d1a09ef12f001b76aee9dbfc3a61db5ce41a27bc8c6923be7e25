@@ -1,0 +1,315 @@
+{
+  "name": "ability_werewolf_unloadgun",
+  "kind": "EAbilityType_Signature",
+  "item_tier": null,
+  "properties": {
+    "AbilityCastDelay": {
+      "base": {
+        "number": 0.45
+      },
+      "disabled": {
+        "number": 0.0
+      }
+    },
+    "AbilityCastRange": {
+      "base": {
+        "number": 1.0
+      },
+      "scaling": {
+        "single_stat": {
+          "stat": "ETechRange",
+          "coefficients": {
+            "normal": 0.0,
+            "street_brawl": null
+          }
+        }
+      }
+    },
+    "AbilityChannelTime": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": 0.0
+      },
+      "scaling": {
+        "other": {
+          "class": "",
+          "source": {
+            "type": "tagged",
+            "value": {
+              "flag": 5,
+              "value": {
+                "type": "object",
+                "value": {
+                  "_class": {
+                    "type": "string",
+                    "value": ""
+                  },
+                  "_my_subclass_name": {
+                    "type": "string",
+                    "value": "scale_duration"
+                  },
+                  "m_vecScalingStats": {
+                    "type": "array",
+                    "value": []
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "AbilityCharges": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": -1.0
+      },
+      "scaling": {
+        "other": {
+          "class": "scale_function_ability_charges",
+          "source": {
+            "type": "tagged",
+            "value": {
+              "flag": 5,
+              "value": {
+                "type": "object",
+                "value": {
+                  "_class": {
+                    "type": "string",
+                    "value": "scale_function_ability_charges"
+                  },
+                  "_my_subclass_name": {
+                    "type": "string",
+                    "value": "AbilityCharges_scale_function"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "AbilityCooldown": {
+      "base": {
+        "number": 25.0
+      },
+      "disabled": {
+        "number": 0.0
+      },
+      "scaling": {
+        "single_stat": {
+          "stat": "ETechCooldown",
+          "coefficients": {
+            "normal": null,
+            "street_brawl": null
+          }
+        }
+      }
+    },
+    "AbilityCooldownBetweenCharge": {
+      "base": {
+        "number": -1.0
+      },
+      "disabled": {
+        "number": -2.0
+      },
+      "scaling": {
+        "other": {
+          "class": "scale_function_ability_recharge_time",
+          "source": {
+            "type": "tagged",
+            "value": {
+              "flag": 5,
+              "value": {
+                "type": "object",
+                "value": {
+                  "_class": {
+                    "type": "string",
+                    "value": "scale_function_ability_recharge_time"
+                  },
+                  "_my_subclass_name": {
+                    "type": "string",
+                    "value": "scale_function_ability_recharge_time"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "AbilityDuration": {
+      "base": {
+        "number": 5.0
+      },
+      "disabled": {
+        "number": 0.0
+      },
+      "scaling": {
+        "single_stat": {
+          "stat": "ETechDuration",
+          "coefficients": {
+            "normal": null,
+            "street_brawl": null
+          }
+        }
+      }
+    },
+    "AbilityPostCastDuration": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": 0.0
+      }
+    },
+    "AbilityResourceCost": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": 0.0
+      }
+    },
+    "AbilityUnitTargetLimit": {
+      "base": {
+        "number": 1.0
+      }
+    },
+    "AccuracyPercentage": {
+      "base": {
+        "number": -30.0
+      }
+    },
+    "BaseAttackDamagePercent": {
+      "base": {
+        "number": 0.0
+      }
+    },
+    "BonusCurrentHealthDamagePercentage": {
+      "base": {
+        "number": 0.0
+      }
+    },
+    "BonusFireRate": {
+      "base": {
+        "number": 300.0
+      }
+    },
+    "BulletEffectiveness": {
+      "base": {
+        "number": 0.1
+      }
+    },
+    "BulletRadiusOverride": {
+      "base": {
+        "number": 7.0
+      }
+    },
+    "BulletSpread": {
+      "base": {
+        "number": -1.0
+      }
+    },
+    "BulletsOverride": {
+      "base": {
+        "number": 0.0
+      }
+    },
+    "ChannelMoveSpeed": {
+      "base": {
+        "number": 200.0
+      }
+    },
+    "CurrentHealthDamagePercentage": {
+      "base": {
+        "number": 2.5
+      }
+    },
+    "Damage": {
+      "base": {
+        "number": 40.0
+      }
+    },
+    "DebuffDuration": {
+      "base": {
+        "number": 3.0
+      }
+    },
+    "LingerDuration": {
+      "base": {
+        "number": 0.1
+      }
+    },
+    "MaxShots": {
+      "base": {
+        "number": 3.0
+      }
+    },
+    "MaxStacks": {
+      "base": {
+        "number": 0.0
+      }
+    },
+    "NonPlayerBonusWeaponPower": {
+      "base": {
+        "number": 100.0
+      }
+    },
+    "ProcChance": {
+      "base": {
+        "number": 100.0
+      }
+    },
+    "RecoilDelayFactor": {
+      "base": {
+        "number": 0.05
+      }
+    },
+    "RecoilRecoverySpeed": {
+      "base": {
+        "number": 0.1
+      }
+    },
+    "RecoilSpeed": {
+      "base": {
+        "number": 12.0
+      }
+    },
+    "RecoilStrength": {
+      "base": {
+        "number": 12.0
+      }
+    },
+    "SpreadPenaltyPerShot": {
+      "base": {
+        "number": 0.5
+      }
+    },
+    "StackDuration": {
+      "base": {
+        "number": 0.0
+      }
+    },
+    "TechPower": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": 0.0
+      }
+    },
+    "WeaponPower": {
+      "base": {
+        "number": 0.0
+      },
+      "disabled": {
+        "number": 0.0
+      }
+    }
+  }
+}

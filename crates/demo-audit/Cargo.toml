@@ -1,0 +1,24 @@
+[package]
+name = "soular-demo-audit"
+description = "Audit of Deadlock (Source 2) demos: the ledger of buffers, regions, references and diagnostics, and the reader that streams its batches."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+soular-bitstream.workspace = true
+soular-demo.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+prost.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+soular-corpus.workspace = true
+soular-replay-file.workspace = true
+soular-test-support.workspace = true
+
+[lints]
+workspace = true

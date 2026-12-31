@@ -1,0 +1,50 @@
+syntax = "proto2";
+
+enum NET_Messages {
+	net_NOP = 0;
+	net_Tick = 4;
+}
+
+enum SVC_Messages {
+	svc_ServerInfo = 40;
+	svc_FlattenedSerializer = 41;
+	svc_UserCmds = 42;
+	svc_UserCommands = 43;
+	svc_CreateStringTable = 44;
+	svc_UpdateStringTable = 45;
+	svc_ClearAllStringTables = 51;
+	svc_PacketEntities = 55;
+}
+
+message CNETMsg_NOP {
+}
+
+message CNETMsg_Tick {
+	optional uint32 tick = 1;
+	optional uint32 host_frametime = 2;
+}
+
+message CMsgVector {
+	optional float x = 1;
+	optional float y = 2;
+	optional float z = 3;
+}
+
+message CSVCMsg_ServerInfo {
+	optional int32 max_classes = 1;
+	optional string map_name = 2;
+	optional CMsgVector spawn_origin = 3;
+}
+
+message CSVCMsg_ClearAllStringTables {
+	optional string mapname = 1;
+}
+
+message CSVCMsg_PacketEntities {
+	optional int32 max_entries = 1;
+	optional bytes entity_data = 2;
+}
+
+message CSVCMsg_UserCommands {
+	optional uint32 command_number = 1;
+}

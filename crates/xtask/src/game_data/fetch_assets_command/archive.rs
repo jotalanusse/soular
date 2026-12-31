@@ -8,7 +8,9 @@ use soular_game_data::{AssetsManifest, StoredAsset, manifest_path, source_direct
 use soular_ids::{DepotManifestId, GameVersion, Sha256};
 use soular_store::Stores;
 
-use super::{AssetFile, DEPOT_ID, FIRST_FILES, INDEX, check_build, invalid, shard_paths};
+use super::{
+    AssetFile, DEPOT_ID, FIRST_FILES, INDEX, SEASONAL_ITEM_NAMES, check_build, invalid, shard_paths,
+};
 use crate::depot_manifest::Sha1;
 use crate::error::{FileError, XtaskError};
 use crate::files::write_line;
@@ -215,7 +217,11 @@ impl<'root> AssetStore<'root> {
         for (name, size) in &shards {
             self.verify_file(&snapshot, name, *size)?;
         }
-        if snapshot.files.len() != FIRST_FILES.len() + shards.len() {
+        let seasonal = snapshot.files.contains_key(SEASONAL_ITEM_NAMES);
+        if seasonal {
+            self.verify_file(&snapshot, SEASONAL_ITEM_NAMES, 1)?;
+        }
+        if snapshot.files.len() != FIRST_FILES.len() + shards.len() + usize::from(seasonal) {
             return Err(invalid(&path, "unexpected asset paths in version manifest"));
         }
         Ok(snapshot)

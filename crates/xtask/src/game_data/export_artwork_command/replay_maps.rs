@@ -8,15 +8,15 @@ use soular_game_data::{
     PresentationMember, ReplayMapArtwork, ShopItemArtwork, Value,
 };
 use soular_game_data::{METERS_PER_WORLD_UNIT, manifest_path};
-use soular_game_data::{decode_resource_data, english_localization, panorama_style};
+use soular_game_data::{decode_resource_data, panorama_style};
 use soular_ids::{GameVersion, Lane, Sha256};
 
 use super::abilities;
 use super::convert::run_converter;
 use crate::error::{FileError, XtaskError};
-use crate::files::{create_directory, read_text};
+use crate::files::create_directory;
 use crate::game_data::fetch_assets_command::{
-    AssetStore, ENGLISH_HERO_LOCALIZATION, ENGLISH_ITEM_NAMES, INDEX, invalid,
+    AssetStore, ENGLISH_HERO_LOCALIZATION, INDEX, invalid,
 };
 use crate::game_data::{MINIMAP_STYLE, minimap_style_rules};
 
@@ -62,12 +62,8 @@ impl ReplayImages {
         &mut self,
         catalog: &PresentationCatalog,
         path: &Path,
-        localization: &Path,
+        names: &BTreeMap<String, String>,
     ) -> Result<BTreeMap<String, ShopItemArtwork>, XtaskError> {
-        let names = english_localization(&read_text(localization)?, |name| {
-            catalog.bindings().definitions.contains_key(name)
-        })
-        .map_err(|error| invalid(localization, error.to_string()))?;
         let mut items = BTreeMap::new();
         for (name, roles) in &catalog.bindings().definitions {
             if let Some(binding) = roles.get(&DefinitionIcon::Shop) {
@@ -123,8 +119,9 @@ pub(super) fn collect(
         general.collect(&catalog, &path)?;
         let localization =
             super::localization_source(&mut archive, &assets, &path, ENGLISH_HERO_LOCALIZATION)?;
-        let item_names =
-            super::localization_source(&mut archive, &assets, &path, ENGLISH_ITEM_NAMES)?;
+        let item_names = super::item_names(&mut archive, &assets, &path, |name| {
+            catalog.bindings().definitions.contains_key(name)
+        })?;
         artwork.abilities.insert(
             build,
             abilities::collect(&catalog, &path, &localization, |member| sources.add(member))?,

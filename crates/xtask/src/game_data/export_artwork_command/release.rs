@@ -14,9 +14,7 @@ use soular_store::{ManifestKind, Stores};
 use super::replay_maps::{GENERIC_DATA, NPC_UNITS};
 use crate::error::{FileError, ProgramError, XtaskError};
 use crate::files::directory_entries;
-use crate::game_data::fetch_assets_command::{
-    ENGLISH_HERO_LOCALIZATION, ENGLISH_ITEM_NAMES, invalid,
-};
+use crate::game_data::fetch_assets_command::{ENGLISH_HERO_LOCALIZATION, invalid};
 
 pub(super) struct Recipe {
     pub build: GameVersion,
@@ -99,9 +97,11 @@ pub(in crate::game_data) fn inputs(
         AssetsManifest::open(root, build).map_err(|error| invalid(&path, error.to_string()))?;
     let presentation = archive
         .presentation
+        .as_ref()
         .ok_or_else(|| invalid(&path, "missing presentation sources"))?;
     let catalog = archive
         .catalog
+        .as_ref()
         .ok_or_else(|| invalid(&path, "missing gameplay catalog"))?;
     let mut resources = BTreeMap::new();
     for name in [
@@ -116,7 +116,8 @@ pub(in crate::game_data) fn inputs(
             .ok_or_else(|| invalid(&path, format!("missing {name}")))?;
         resources.insert(name, source.value_sha256);
     }
-    for name in [ENGLISH_HERO_LOCALIZATION, ENGLISH_ITEM_NAMES] {
+    for name in std::iter::once(ENGLISH_HERO_LOCALIZATION).chain(super::item_name_sources(&archive))
+    {
         let source = archive
             .files
             .get(name)
@@ -124,7 +125,7 @@ pub(in crate::game_data) fn inputs(
         resources.insert(name, source.sha256);
     }
     let receipt = canonical_json(&(
-        presentation.packages,
+        &presentation.packages,
         presentation.bindings_sha256,
         resources,
     ))?;

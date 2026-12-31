@@ -7,6 +7,7 @@ mod selection;
 #[cfg(test)]
 mod tests;
 
+use std::collections::BTreeMap;
 use std::fs;
 use std::io::Write;
 use std::path::{Path, PathBuf};
@@ -15,10 +16,10 @@ use soular_game_data::{ArtworkManifest, ArtworkRelease, AssetsManifest};
 use soular_store::Stores;
 
 use self::selection::SelectedArtwork;
-use super::fetch_assets_command::{AssetStore, invalid};
+use super::fetch_assets_command::{AssetStore, ENGLISH_ITEM_NAMES, SEASONAL_ITEM_NAMES, invalid};
 use crate::cli::ExportArtworkArguments;
 use crate::error::{FileError, XtaskError};
-use crate::files::{create_directory, write_line};
+use crate::files::{create_directory, read_text, write_line};
 use crate::schema_builder::refuse_if_steam_runs;
 
 pub(crate) fn export_artwork(
@@ -153,6 +154,39 @@ fn export_directory(
         }
         .into()
     })
+}
+
+fn item_name_sources(assets: &AssetsManifest) -> impl Iterator<Item = &'static str> {
+    std::iter::once(ENGLISH_ITEM_NAMES).chain(
+        assets
+            .files
+            .contains_key(SEASONAL_ITEM_NAMES)
+            .then_some(SEASONAL_ITEM_NAMES),
+    )
+}
+
+fn item_names(
+    archive: &mut AssetStore<'_>,
+    assets: &AssetsManifest,
+    path: &Path,
+    include: impl Fn(&str) -> bool,
+) -> Result<BTreeMap<String, String>, XtaskError> {
+    let mut names = BTreeMap::new();
+    for source in item_name_sources(assets) {
+        let file = localization_source(archive, assets, path, source)?;
+        let entries = soular_game_data::english_localization(&read_text(&file)?, &include)
+            .map_err(|error| invalid(&file, error.to_string()))?;
+        for (key, value) in entries {
+            if names.get(&key).is_some_and(|other| other != &value) {
+                return Err(invalid(
+                    &file,
+                    format!("conflicting English names for {key}"),
+                ));
+            }
+            names.insert(key, value);
+        }
+    }
+    Ok(names)
 }
 
 fn localization_source(
